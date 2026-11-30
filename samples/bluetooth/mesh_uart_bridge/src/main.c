@@ -40,7 +40,7 @@ static void attention_off(const struct bt_mesh_model *mod)
 }
 
 static int handle_payload(const struct bt_mesh_uart_bridge *uart_bridge,
-			  struct bt_mesh_msg_ctx *ctx, const uint8_t *payload)
+			  struct bt_mesh_msg_ctx *ctx, const uint8_t *payload, size_t len)
 {
 	uint16_t addr = bt_mesh_model_elem(uart_bridge->model)->rt->addr;
 
@@ -49,7 +49,7 @@ static int handle_payload(const struct bt_mesh_uart_bridge *uart_bridge,
 		return 0;
 	}
 
-	shell_print(uart_shell, "[0x%04x]: %s", ctx->addr, payload);
+	shell_print(uart_shell, "[0x%04x]: %.*s", ctx->addr, (int)len, payload);
 
 	return 0;
 }
@@ -166,7 +166,13 @@ static int cmd_bridge(const struct shell *sh, size_t argc, char **argv)
 
 static int cmd_payload_send(const struct shell *sh, size_t argc, char **argv)
 {
+	if (!uart_bridge.model) {
+		shell_error(sh, "Mesh is not initialized");
+		return -ENODEV;
+	}
+
 	uint16_t addr = bt_mesh_model_elem(uart_bridge.model)->rt->addr;
+
 	shell_print(sh, "[0x%04x]: %s", addr, argv[1]);
 
 	return bt_mesh_uart_bridge_payload_send(uart_bridge.model, argv[1]);

@@ -57,17 +57,19 @@ struct bt_mesh_uart_bridge_cb {
 	 *
 	 * @param uart_bridge Pointer to the bt_mesh_uart_bridge instance.
 	 * @param ctx         Message context for the incoming message.
-	 * @param payload     Payload of the incoming message.
+	 * @param payload     Payload of the incoming message (not NUL-terminated).
+	 * @param len         Length of the payload in bytes.
 	 */
 	int (*const payload)(const struct bt_mesh_uart_bridge *uart_bridge,
-			     struct bt_mesh_msg_ctx *ctx, const uint8_t *payload);
+			     struct bt_mesh_msg_ctx *ctx, const uint8_t *payload, size_t len);
 };
 
 /**
  * @brief Publish a payload to the UART Bridge Model.
  *
  * @param model   Pointer to the UART Bridge Model instance.
- * @param payload Pointer to the payload data.
+ * @param payload Pointer to a NUL-terminated string. It is truncated to
+ *                CONFIG_BT_MESH_UART_BRIDGE_PAYLOAD_LEN - 1 bytes and NUL-padded.
  *
  * @return 0 on success, or (negative) error code on failure.
  */
