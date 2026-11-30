@@ -11,16 +11,15 @@
 
 #define GPIO_PORT DT_NODELABEL(gpio0)
 
-#define BOARD_EXT_FLASH_SPI_CLK DT_PROP_BY_IDX(DT_NODELABEL(spi0_sck_default), pinmux, 0)
+#define BOARD_EXT_FLASH_SPI_CLK  DT_PROP_BY_IDX(DT_NODELABEL(spi0_sck_default), pinmux, 0)
 #define BOARD_EXT_FLASH_SPI_PICO DT_PROP_BY_IDX(DT_NODELABEL(spi0_mosi_default), pinmux, 0)
 #define BOARD_EXT_FLASH_SPI_POCI DT_PROP_BY_IDX(DT_NODELABEL(spi0_miso_default), pinmux, 0)
-#define BOARD_EXT_FLASH_SPI_CS DT_PROP_BY_IDX(DT_NODELABEL(spi0_flash_cs), pinmux, 0)
+#define BOARD_EXT_FLASH_SPI_CS   DT_PROP_BY_IDX(DT_NODELABEL(spi0_flash_cs), pinmux, 0)
 
 /*
  *  ======== CC23xx_sendExtFlashByte ========
  */
-void CC23xx_sendExtFlashByte(const struct device *dev,
-					uint8_t byte)
+void CC23xx_sendExtFlashByte(const struct device *dev, uint8_t byte)
 {
 	uint8_t i;
 
@@ -37,8 +36,8 @@ void CC23xx_sendExtFlashByte(const struct device *dev,
 		k_busy_wait(1);
 	}
 
-	gpio_pin_set(dev, BOARD_EXT_FLASH_SPI_CLK, 0);   /* CLK */
-	gpio_pin_set(dev, BOARD_EXT_FLASH_SPI_CS, 1);   /* CS */
+	gpio_pin_set(dev, BOARD_EXT_FLASH_SPI_CLK, 0); /* CLK */
+	gpio_pin_set(dev, BOARD_EXT_FLASH_SPI_CS, 1);  /* CS */
 
 	/*
 	 * Keep CS high at least 40 us

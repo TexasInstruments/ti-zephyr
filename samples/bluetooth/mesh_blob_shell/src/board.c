@@ -21,8 +21,8 @@
 #endif
 
 #if DT_NODE_EXISTS(LED0)
-#define LED0_DEV DT_PHANDLE(LED0, gpios)
-#define LED0_PIN DT_PHA(LED0, gpios, pin)
+#define LED0_DEV   DT_PHANDLE(LED0, gpios)
+#define LED0_PIN   DT_PHA(LED0, gpios, pin)
 #define LED0_FLAGS DT_PHA(LED0, gpios, flags)
 
 static const struct device *const led_dev = DEVICE_DT_GET(LED0_DEV);
@@ -37,8 +37,7 @@ static int led_init(void)
 		return -ENODEV;
 	}
 
-	err = gpio_pin_configure(led_dev, LED0_PIN,
-				 LED0_FLAGS | GPIO_OUTPUT_INACTIVE);
+	err = gpio_pin_configure(led_dev, LED0_PIN, LED0_FLAGS | GPIO_OUTPUT_INACTIVE);
 	if (err) {
 		return err;
 	}
@@ -49,7 +48,7 @@ static int led_init(void)
 	return 0;
 }
 
-int board_init()
+int board_init(void)
 {
 	int err;
 

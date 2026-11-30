@@ -1,3 +1,6 @@
+.. SPDX-License-Identifier: Apache-2.0
+.. Copyright (c) 2025 Texas Instruments Incorporated
+
 .. _ble_mesh_lpn:
 
 Bluetooth: Mesh LPN

@@ -24,16 +24,16 @@
 #define OP_ONOFF_SET_UNACK BT_MESH_MODEL_OP_2(0x82, 0x03)
 #define OP_ONOFF_STATUS    BT_MESH_MODEL_OP_2(0x82, 0x04)
 
-#define BT_MESH_OPCODE_SIZE 2         /* 2 bytes for the opcode */
-#define BT_MESH_ONOFF_PAYLOAD_SIZE 1  /* 1 byte for the OnOff value */
+#define BT_MESH_OPCODE_SIZE        2 /* 2 bytes for the opcode */
+#define BT_MESH_ONOFF_PAYLOAD_SIZE 1 /* 1 byte for the OnOff value */
 
 static bool client_onoff_val; /* Initial state for the client */
 
-static void lpn_established(uint16_t net_idx, uint16_t friend_addr,
-					uint8_t queue_size, uint8_t recv_win)
+static void lpn_established(uint16_t net_idx, uint16_t friend_addr, uint8_t queue_size,
+			    uint8_t recv_win)
 {
 	printk("LPN established: net_idx=0x%04x, friend_addr=0x%04x, queue_size=%u, recv_win=%u\n",
-		   net_idx, friend_addr, queue_size, recv_win);
+	       net_idx, friend_addr, queue_size, recv_win);
 }
 
 static void lpn_terminated(uint16_t net_idx, uint16_t friend_addr)
@@ -43,8 +43,8 @@ static void lpn_terminated(uint16_t net_idx, uint16_t friend_addr)
 
 static void lpn_polled(uint16_t net_idx, uint16_t friend_addr, bool retry)
 {
-	printk("LPN polled: net_idx=0x%04x, friend_addr=0x%04x, retry=%s\n",
-		   net_idx, friend_addr, retry ? "true" : "false");
+	printk("LPN polled: net_idx=0x%04x, friend_addr=0x%04x, retry=%s\n", net_idx, friend_addr,
+	       retry ? "true" : "false");
 }
 
 BT_MESH_LPN_CB_DEFINE(lpn_cb) = {
@@ -74,7 +74,7 @@ static struct bt_mesh_health_srv health_srv = {
 
 BT_MESH_HEALTH_PUB_DEFINE(health_pub, 0);
 
-static const char *const onoff_str[] = { "off", "on" };
+static const char *const onoff_str[] = {"off", "on"};
 
 /* OnOff messages' transition time and remaining time fields are encoded as an
  * 8 bit value with a 6 bit step field and a 2 bit resolution field.
@@ -104,18 +104,17 @@ static inline int32_t model_time_decode(uint8_t val)
 }
 
 /* Generic OnOff Client */
-static int gen_onoff_status(const struct bt_mesh_model *model,
-							struct bt_mesh_msg_ctx *ctx, struct net_buf_simple *buf)
+static int gen_onoff_status(const struct bt_mesh_model *model, struct bt_mesh_msg_ctx *ctx,
+			    struct net_buf_simple *buf)
 {
 	uint8_t present = net_buf_simple_pull_u8(buf);
 
 	if (buf->len) {
 		uint8_t target = net_buf_simple_pull_u8(buf);
-		int32_t remaining_time =
-			model_time_decode(net_buf_simple_pull_u8(buf));
+		int32_t remaining_time = model_time_decode(net_buf_simple_pull_u8(buf));
 
-		printk("OnOff status: %s -> %s: (%d ms)\n", onoff_str[present],
-			   onoff_str[target], remaining_time);
+		printk("OnOff status: %s -> %s: (%d ms)\n", onoff_str[present], onoff_str[target],
+		       remaining_time);
 		return 0;
 	}
 
@@ -144,8 +143,7 @@ static const struct bt_mesh_model_op gen_onoff_cli_op[] = {
 static const struct bt_mesh_model models[] = {
 	BT_MESH_MODEL_CFG_SRV,
 	BT_MESH_MODEL_HEALTH_SRV(&health_srv, &health_pub),
-	BT_MESH_MODEL(BT_MESH_MODEL_ID_GEN_ONOFF_CLI, gen_onoff_cli_op, &gen_onoff_cli_pub,
-				  NULL),
+	BT_MESH_MODEL(BT_MESH_MODEL_ID_GEN_ONOFF_CLI, gen_onoff_cli_op, &gen_onoff_cli_pub, NULL),
 };
 
 static const struct bt_mesh_elem elements[] = {
@@ -167,7 +165,7 @@ static int output_number(bt_mesh_output_action_t action, uint8_t *numeric, size_
 	for (size_t i = 0; i < size && i < sizeof(number); i++) {
 		number = (number << 8) | numeric[i];
 	}
-	
+
 	printk("OOB Number: %u\n", number);
 
 	board_output_number(action, number);
@@ -213,12 +211,12 @@ static int gen_onoff_send(bool val)
 
 	if (ctx.app_idx == BT_MESH_KEY_UNUSED) {
 		printk("The Generic OnOff Client must be bound to a key before "
-			   "sending.\n");
+		       "sending.\n");
 		return -ENOENT;
 	}
 
 	BT_MESH_MODEL_BUF_DEFINE(buf, OP_ONOFF_SET_UNACK,
-							 BT_MESH_OPCODE_SIZE + BT_MESH_ONOFF_PAYLOAD_SIZE);
+				 BT_MESH_OPCODE_SIZE + BT_MESH_ONOFF_PAYLOAD_SIZE);
 	bt_mesh_model_msg_init(&buf, OP_ONOFF_SET_UNACK);
 	net_buf_simple_add_u8(&buf, val);
 	net_buf_simple_add_u8(&buf, tid++);
