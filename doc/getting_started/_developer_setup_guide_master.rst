@@ -10,7 +10,8 @@ yourself. Once the workspace is ready, continue with
 :doc:`build_hello_world` and :doc:`flash_hello_world`.
 
 .. note::
-   This guide covers Ubuntu 22.04 LTS and later, other distributions may be supported.
+   This guide covers Ubuntu 24.04 LTS and later. Other versions and
+   distributions, such as Ubuntu 22.04 LTS, may also be supported.
 
 Install the host dependencies
 *****************************
