@@ -85,7 +85,8 @@ TI Zephyr SDK documentation can be build by running following commands.
  cd zephyrproject/ti-zephyr/doc
  make html SOC=am13
 
-Valid options for SOC are mspm0, mspm33, am13 and am62l.
+Valid options for SOC are the keys of ``doc/socs.json``: mspm0, mspm33, am13,
+am62l, cc23xx, cc27xx and cc35xx.
 The following page contains the live documents for all the SOCs
 
 https://texasinstruments.github.io/ti-zephyr/
