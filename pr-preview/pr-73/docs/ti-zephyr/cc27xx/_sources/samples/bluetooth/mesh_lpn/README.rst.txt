@@ -1,0 +1,61 @@
+.. SPDX-License-Identifier: Apache-2.0
+.. Copyright (c) 2025 Texas Instruments Incorporated
+
+.. _ble_mesh_lpn:
+
+Bluetooth: Mesh LPN
+###################
+
+Overview
+********
+
+This sample demonstrates Bluetooth Mesh Low Power Node (LPN) functionality.
+By default it supports the health server, configuration server and generic
+on/off client models, and supports provisioning over both the
+Advertising and the GATT Provisioning Bearers (i.e. PB-ADV and PB-GATT).
+The application is designed to achieve the lowest power consumption possible
+by default, therefore the serial interface, printk, etc have been disabled.
+These can be re-enabled if during development by adjusting the appropriate Kconfig
+options, but will increase power consumption.
+
+On boards with buttons, a Generic OnOff Client model will send OnOff messages
+to all nodes in the network when the button is pressed.
+
+Requirements
+************
+
+* A board with Bluetooth LE support acting as a Low Power Node (this sample)
+* A board with Bluetooth LE support to act as a friend (see ``samples/bluetooth/mesh`` in the Zephyr tree)
+
+Building and Running
+********************
+
+.. code-block:: console
+
+   west build -p always -b lp_em_cc2755p20 ti-zephyr/samples/bluetooth/mesh_lpn
+   west flash
+
+Provisioning
+************
+
+The sample can be provisioned into an existing mesh network with a
+provisioner device. The provisioner must give the device an Application Key and
+bind it to the Generic OnOff Client model.
+
+If using Texas Instrument's SimpleLink Connect Mobile App, refer to the
+`SimpleLink Mesh Guide <_simplelink_connect_mesh_guide_lpn>`_ for information on how
+to provision and configure a mesh device.
+
+Before getting started:
+* Add an Application Key
+* Create a group
+
+On both of the devices
+* Bind the Application Key to the Generic OnOff Client model
+* Add Publication to a unicast or group address
+
+Interacting with the sample
+***************************
+
+Once provisioned, button presses will be used to broadcast OnOff
+messages to all nodes in the same network.
