@@ -35,22 +35,10 @@ Terminal Emulator:
 Building and Running
 ********************
 
-This sample can be found under :zephyr_file:`samples/bluetooth/mesh_blob_shell` in the
-Zephyr tree.
+.. code-block:: console
 
-See :ref:`bluetooth samples section <bluetooth-samples>` for details on how
-to run the sample inside QEMU.
-
-For other boards, build and flash the application as follows:
-
-.. zephyr-app-commands::
-   :zephyr-app: samples/bluetooth/mesh_blob_shell
-   :board: <board>
-   :goals: flash
-   :compact:
-
-Refer to your :ref:`board's documentation <boards>` for alternative
-flash instructions if your board doesn't support the ``flash`` target.
+   west build -p always -b lp_em_cc2755p20 ti-zephyr/samples/bluetooth/mesh_blob_shell
+   west flash
 
 Interacting with the sample
 ***************************
