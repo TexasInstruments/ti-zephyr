@@ -75,9 +75,10 @@ License
 LicenseRef-TI-TFL License — see the `LICENSE file <LICENSE>`_.
 
 Documentation
-*******
+*************
 
-TI Zephyr SDK documentation can be build by running following commands. 
+TI Zephyr SDK documentation can be build by running following commands.
+
 .. code-block:: shell
 
  # Ubuntu
