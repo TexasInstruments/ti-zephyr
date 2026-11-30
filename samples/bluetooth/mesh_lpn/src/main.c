@@ -107,11 +107,24 @@ static inline int32_t model_time_decode(uint8_t val)
 static int gen_onoff_status(const struct bt_mesh_model *model, struct bt_mesh_msg_ctx *ctx,
 			    struct net_buf_simple *buf)
 {
+	/* Status is either {present} or {present, target, remaining time} */
+	if (buf->len != 1 && buf->len != 3) {
+		return -EMSGSIZE;
+	}
+
 	uint8_t present = net_buf_simple_pull_u8(buf);
+
+	if (present >= ARRAY_SIZE(onoff_str)) {
+		return -EINVAL;
+	}
 
 	if (buf->len) {
 		uint8_t target = net_buf_simple_pull_u8(buf);
 		int32_t remaining_time = model_time_decode(net_buf_simple_pull_u8(buf));
+
+		if (target >= ARRAY_SIZE(onoff_str)) {
+			return -EINVAL;
+		}
 
 		printk("OnOff status: %s -> %s: (%d ms)\n", onoff_str[present], onoff_str[target],
 		       remaining_time);
@@ -158,21 +171,6 @@ static const struct bt_mesh_comp comp = {
 
 /* Provisioning */
 
-static int output_number(bt_mesh_output_action_t action, uint8_t *numeric, size_t size)
-{
-	uint32_t number = 0;
-
-	for (size_t i = 0; i < size && i < sizeof(number); i++) {
-		number = (number << 8) | numeric[i];
-	}
-
-	printk("OOB Number: %u\n", number);
-
-	board_output_number(action, number);
-
-	return 0;
-}
-
 static void prov_complete(uint16_t net_idx, uint16_t addr)
 {
 	board_prov_complete();
@@ -187,9 +185,6 @@ static uint8_t dev_uuid[16];
 
 static const struct bt_mesh_prov prov = {
 	.uuid = dev_uuid,
-	.output_size = 4,
-	.output_actions = BT_MESH_DISPLAY_NUMBER,
-	.output_numeric = output_number,
 	.complete = prov_complete,
 	.reset = prov_reset,
 };
@@ -281,6 +276,9 @@ static void button_pressed(struct k_work *work)
 	 * it:
 	 */
 	models[2].keys[0] = 0;
+
+	/* Publish to all nodes so the button can send without further configuration */
+	elements[0].models[2].pub->addr = BT_MESH_ADDR_ALL_NODES;
 
 	printk("Provisioned and configured!\n");
 }

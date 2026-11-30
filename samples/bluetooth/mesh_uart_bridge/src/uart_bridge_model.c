@@ -3,6 +3,7 @@
  *
  * SPDX-License-Identifier: Apache-2.0
  */
+#include <string.h>
 #include <zephyr/bluetooth/mesh.h>
 #include "uart_bridge_model.h"
 
@@ -49,7 +50,7 @@ static int payload(const struct bt_mesh_model *model, struct bt_mesh_msg_ctx *ct
 		return -EMSGSIZE;
 	}
 
-	uart_bridge->cb->payload(uart_bridge, ctx, buf->data);
+	uart_bridge->cb->payload(uart_bridge, ctx, buf->data, buf->len);
 
 	return 0;
 }
@@ -83,10 +84,14 @@ int bt_mesh_uart_bridge_payload_send(const struct bt_mesh_model *model, const ui
 {
 	/* Set the message's opcode */
 	bt_mesh_model_msg_init(model->pub->msg, BT_MESH_UART_BRIDGE_OP_PAYLOAD);
-	/* Add the payload to the message buffer */
-	net_buf_simple_add_mem(model->pub->msg, payload, CONFIG_BT_MESH_UART_BRIDGE_PAYLOAD_LEN);
+	/* Copy at most PAYLOAD_LEN - 1 bytes of the string and zero-pad the rest, so the payload
+	 * is always NUL-terminated and never reads past the end of the source string.
+	 */
+	size_t len = strnlen(payload, CONFIG_BT_MESH_UART_BRIDGE_PAYLOAD_LEN - 1);
+	uint8_t *dst = net_buf_simple_add(model->pub->msg, CONFIG_BT_MESH_UART_BRIDGE_PAYLOAD_LEN);
 
-	model->pub->msg->data[CONFIG_BT_MESH_UART_BRIDGE_PAYLOAD_LEN - 1] = '\0';
+	memcpy(dst, payload, len);
+	memset(dst + len, 0, CONFIG_BT_MESH_UART_BRIDGE_PAYLOAD_LEN - len);
 
 	return bt_mesh_model_publish(model);
 }
