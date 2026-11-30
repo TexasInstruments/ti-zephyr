@@ -1,3 +1,6 @@
+.. SPDX-License-Identifier: Apache-2.0
+.. Copyright (c) 2025 Texas Instruments Incorporated
+
 .. _ble_mesh_uart_bridge:
 
 Bluetooth: Mesh UART Bridge
@@ -62,8 +65,8 @@ Provisioning
 
 The sample can be provisioned into an existing mesh network with an external
 provisioner device. The provisioner must give the device an Application Key and
-bind it to the UART Bridge Model. It may show up as `Vendor Model` on the
-provisioner, but it will have the ID of `0x0D0010`.
+bind it to the UART Bridge Model. It may show up as ``Vendor Model`` on the
+provisioner, but it will have the ID of ``0x0D0010``.
 
 If using Texas Instrument's SimpleLink Connect Mobile App, refer to the
 `SimpleLink Mesh Guide <_simplelink_connect_mesh_guide_uart_bridge>`_ for information on how

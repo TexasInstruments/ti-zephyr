@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2025 Texas Instruments Incorporated
 
 cmake_minimum_required(VERSION 3.20.0)
 set(QEMU_EXTRA_FLAGS -s)
@@ -10,7 +11,7 @@ target_sources(app PRIVATE src/main.c src/ext_flash.c)
 
 target_sources(app PRIVATE src/board.c)
 
-if (CONFIG_BUILD_WITH_TFM)
+if(CONFIG_BUILD_WITH_TFM)
   target_include_directories(app PRIVATE
     $<TARGET_PROPERTY:tfm,TFM_BINARY_DIR>/api_ns/interface/include
   )

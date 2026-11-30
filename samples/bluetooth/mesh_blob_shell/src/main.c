@@ -48,7 +48,6 @@ static struct bt_mesh_health_srv health_srv = {
 
 BT_MESH_HEALTH_PUB_DEFINE(health_pub, 0);
 
-
 /* This application only needs one element to contain its models */
 static const struct bt_mesh_model models[] = {
 	BT_MESH_MODEL_CFG_SRV,

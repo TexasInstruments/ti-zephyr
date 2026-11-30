@@ -33,23 +33,22 @@
 #endif
 
 #if DT_NODE_EXISTS(LED0)
-#define LED0_DEV DT_PHANDLE(LED0, gpios)
-#define LED0_PIN DT_PHA(LED0, gpios, pin)
+#define LED0_DEV   DT_PHANDLE(LED0, gpios)
+#define LED0_PIN   DT_PHA(LED0, gpios, pin)
 #define LED0_FLAGS DT_PHA(LED0, gpios, flags)
 
 static const struct device *const led_dev = DEVICE_DT_GET(LED0_DEV);
 #endif /* LED0 */
 
 #if DT_NODE_EXISTS(BUTTON0)
-#define BUTTON0_DEV DT_PHANDLE(BUTTON0, gpios)
-#define BUTTON0_PIN DT_PHA(BUTTON0, gpios, pin)
+#define BUTTON0_DEV   DT_PHANDLE(BUTTON0, gpios)
+#define BUTTON0_PIN   DT_PHA(BUTTON0, gpios, pin)
 #define BUTTON0_FLAGS DT_PHA(BUTTON0, gpios, flags)
 
 static const struct device *const button_dev = DEVICE_DT_GET(BUTTON0_DEV);
 static struct k_work *button_work;
 
-static void button_cb(const struct device *port, struct gpio_callback *cb,
-		      gpio_port_pins_t pins)
+static void button_cb(const struct device *port, struct gpio_callback *cb, gpio_port_pins_t pins)
 {
 	k_work_submit(button_work);
 }
@@ -64,8 +63,7 @@ static int led_init(void)
 		return -ENODEV;
 	}
 
-	err = gpio_pin_configure(led_dev, LED0_PIN,
-				 LED0_FLAGS | GPIO_OUTPUT_INACTIVE);
+	err = gpio_pin_configure(led_dev, LED0_PIN, LED0_FLAGS | GPIO_OUTPUT_INACTIVE);
 	if (err) {
 		return err;
 	}
@@ -81,16 +79,14 @@ static int button_init(struct k_work *button_pressed)
 #if DT_NODE_EXISTS(BUTTON0)
 	int err;
 
-	err = gpio_pin_configure(button_dev, BUTTON0_PIN,
-				 BUTTON0_FLAGS | GPIO_INPUT);
+	err = gpio_pin_configure(button_dev, BUTTON0_PIN, BUTTON0_FLAGS | GPIO_INPUT);
 	if (err) {
 		return err;
 	}
 
 	static struct gpio_callback gpio_cb;
 
-	err = gpio_pin_interrupt_configure(button_dev, BUTTON0_PIN,
-					   GPIO_INT_EDGE_TO_ACTIVE);
+	err = gpio_pin_interrupt_configure(button_dev, BUTTON0_PIN, GPIO_INT_EDGE_TO_ACTIVE);
 	if (err) {
 		return err;
 	}

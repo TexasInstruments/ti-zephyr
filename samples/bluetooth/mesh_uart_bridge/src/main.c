@@ -40,16 +40,14 @@ static void attention_off(const struct bt_mesh_model *mod)
 }
 
 static int handle_payload(const struct bt_mesh_uart_bridge *uart_bridge,
-						  struct bt_mesh_msg_ctx *ctx,
-						  const uint8_t *payload)
+			  struct bt_mesh_msg_ctx *ctx, const uint8_t *payload)
 {
 	uint16_t addr = bt_mesh_model_elem(uart_bridge->model)->rt->addr;
 
 	/* Do not print the payload if it came from this device */
-	if (addr == ctx->addr)
-    {
-        return 0;
-    }
+	if (addr == ctx->addr) {
+		return 0;
+	}
 
 	shell_print(uart_shell, "[0x%04x]: %s", ctx->addr, payload);
 
@@ -75,7 +73,6 @@ static struct bt_mesh_uart_bridge uart_bridge = {
 
 BT_MESH_HEALTH_PUB_DEFINE(health_pub, 0);
 
-
 /* This application only needs one element to contain its models */
 static const struct bt_mesh_model models[] = {
 	BT_MESH_MODEL_CFG_SRV,
@@ -84,13 +81,9 @@ static const struct bt_mesh_model models[] = {
 };
 
 /* Vendor models */
-static const struct bt_mesh_model vnd_models[] = {
-	BT_MESH_MODEL_UART_BRIDGE(&uart_bridge)
-};
+static const struct bt_mesh_model vnd_models[] = {BT_MESH_MODEL_UART_BRIDGE(&uart_bridge)};
 
-static const struct bt_mesh_elem elements[] = {
-	BT_MESH_ELEM(0, models, vnd_models)
-};
+static const struct bt_mesh_elem elements[] = {BT_MESH_ELEM(0, models, vnd_models)};
 
 static const struct bt_mesh_comp comp = {
 	.cid = CONFIG_BT_COMPANY_ID,
@@ -181,13 +174,11 @@ static int cmd_payload_send(const struct shell *sh, size_t argc, char **argv)
 
 /* UART shell commands */
 SHELL_STATIC_SUBCMD_SET_CREATE(bridge_cmds,
-	SHELL_CMD_ARG(payload, NULL, "Send payload", cmd_payload_send, 1, 1),
-	SHELL_SUBCMD_SET_END
-);
+			       SHELL_CMD_ARG(payload, NULL, "Send payload", cmd_payload_send, 1, 1),
+			       SHELL_SUBCMD_SET_END);
 
-SHELL_CMD_ARG_REGISTER(bridge, &bridge_cmds,
-					   "Bluetooth Mesh UART Bridge commands",
-					   cmd_bridge, 1, 1);
+SHELL_CMD_ARG_REGISTER(bridge, &bridge_cmds, "Bluetooth Mesh UART Bridge commands", cmd_bridge, 1,
+		       1);
 
 int main(void)
 {

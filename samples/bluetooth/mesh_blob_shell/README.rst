@@ -1,3 +1,6 @@
+.. SPDX-License-Identifier: Apache-2.0
+.. Copyright (c) 2025 Texas Instruments Incorporated
+
 .. _ble_mesh_blob_shell:
 
 Bluetooth: Mesh BLOB Shell
@@ -9,7 +12,7 @@ Overview
 This sample demonstrates Bluetooth Mesh's BLOB Models. It has the BLOB Client
 Model and the BLOB Server Model in addition to standard mesh models, and it
 supports provisioning over both the Advertising and the GATT Provisioning Bearers
-(i.e. PB-ADV and PB-GATT). The Mesh BLOB Shell sample is designed for transfering
+(i.e. PB-ADV and PB-GATT). The Mesh BLOB Shell sample is designed for transferring
 Binary Large OBjects (BLOB) in the mesh network using the standard BLOB Models.
 It includes a serial console built to allow sending of commands, such as to setup
 and start a BLOB transfer from a BLOB Client to a BLOB Server.
