@@ -620661,8 +620661,8 @@
       <type>struct bt_bap_bass_subgroup</type>
       <name>subgroups</name>
       <anchorfile>structbt__cap__commander__broadcast__reception__start__member__param.html</anchorfile>
-      <anchor>a2222f8ae46afed4760db56079779532d</anchor>
-      <arglist>[BT_BAP_BASS_MAX_SUBGROUPS]</arglist>
+      <anchor>a35c452d019f90988fe19402c6495cecc</anchor>
+      <arglist>[COND_CODE_1(CONFIG_BT_AUDIO,(CONFIG_BT_BAP_BASS_MAX_SUBGROUPS),(0))]</arglist>
     </member>
     <member kind="variable">
       <type>size_t</type>
@@ -877921,9 +877921,6 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-page</docanchor>
+__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-/compound>
-</tagfile>
->
