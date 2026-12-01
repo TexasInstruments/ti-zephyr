@@ -1,5 +1,6 @@
 var NAVTREEINDEX303 =
 {
+"structbt__hci__cp__le__iso__test__end.html":[3,0,371],
 "structbt__hci__cp__le__iso__test__end.html#ab792ec021319024828bd7609e0fe7e96":[3,0,371,0],
 "structbt__hci__cp__le__iso__transmit__test.html":[3,0,372],
 "structbt__hci__cp__le__iso__transmit__test.html#a0653c77af723cc43a6b911816a8db437":[3,0,372,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX303 =
 "structbt__hci__cp__le__set__path__loss__reporting__parameters.html":[3,0,430],
 "structbt__hci__cp__le__set__path__loss__reporting__parameters.html#a2289e8198eea1686030ffd3e225c8e7d":[3,0,430,5],
 "structbt__hci__cp__le__set__path__loss__reporting__parameters.html#a28f79bd4ccec4ed108e20a0080ec842d":[3,0,430,3],
-"structbt__hci__cp__le__set__path__loss__reporting__parameters.html#a2dec83b0269835538cf4bc5553483f19":[3,0,430,0],
-"structbt__hci__cp__le__set__path__loss__reporting__parameters.html#a79a53ca3a481e013a5ee892d779e7bfd":[3,0,430,4]
+"structbt__hci__cp__le__set__path__loss__reporting__parameters.html#a2dec83b0269835538cf4bc5553483f19":[3,0,430,0]
 };

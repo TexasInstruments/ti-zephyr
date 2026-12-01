@@ -1,5 +1,6 @@
 var NAVTREEINDEX295 =
 {
+"structarc__connect__bcr.html#a071473060cc797f07597a4ca045aef45":[3,0,30,2],
 "structarc__connect__bcr.html#a0b8c138e13adbdc8b52f1175695de118":[3,0,30,1],
 "structarc__connect__bcr.html#a54c7c0f5a72bacf8cd3d75a3cc72e97f":[3,0,30,5],
 "structarc__connect__bcr.html#a64144525d109f4b425b0814352f7e46f":[3,0,30,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX295 =
 "structauxdisplay__character.html":[2,3,5,5],
 "structauxdisplay__character.html#a217dd562886158efec238649fb4ade04":[2,3,5,5,0],
 "structauxdisplay__character.html#a4b011716576201818278aa853bfe542e":[2,3,5,5,1],
-"structauxdisplay__character.html#a9f0bb424b9918e0f0c07c12eb4235677":[2,3,5,5,2],
-"structauxdisplay__custom__data.html":[2,3,5,4]
+"structauxdisplay__character.html#a9f0bb424b9918e0f0c07c12eb4235677":[2,3,5,5,2]
 };

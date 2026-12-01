@@ -1,5 +1,6 @@
 var NAVTREEINDEX288 =
 {
+"stm32f1-pinctrl_8h.html":[4,0,5,18,32,85],
 "stm32f1-pinctrl_8h.html#a0fa09fe492147c76a6b2f191e39d3b9f":[4,0,5,18,32,85,9],
 "stm32f1-pinctrl_8h.html#a12472016d6448c797707d2d062d6011d":[4,0,5,18,32,85,6],
 "stm32f1-pinctrl_8h.html#a195e89eb01366f50937857a014a8c780":[4,0,5,18,32,85,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX288 =
 "stm32g0__b1x__c1x__clock_8h.html#ab92e31fc0923b1d21f3c4cee7a4a356e":[4,0,5,18,4,109,7],
 "stm32g0__b1x__c1x__clock_8h_source.html":[4,0,5,18,4,109],
 "stm32g0__clock_8h.html":[4,0,5,18,4,110],
-"stm32g0__clock_8h.html#a00a15803773ade4655e63cc48b8e59ea":[4,0,5,18,4,110,10],
-"stm32g0__clock_8h.html#a042804bf8a52b3dd28033f8814442bfb":[4,0,5,18,4,110,11]
+"stm32g0__clock_8h.html#a00a15803773ade4655e63cc48b8e59ea":[4,0,5,18,4,110,10]
 };

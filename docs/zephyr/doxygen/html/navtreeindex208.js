@@ -1,5 +1,6 @@
 var NAVTREEINDEX208 =
 {
+"numaker-m46x-pinctrl_8h.html#af77d7de136d4f68a93c3857c87c10925":[4,0,5,18,32,58,256],
 "numaker-m46x-pinctrl_8h.html#af793d735a8f9c7e9653902c36c9d21e7":[4,0,5,18,32,58,794],
 "numaker-m46x-pinctrl_8h.html#af7e1557a26fe5d15c77ef2ed82b24e19":[4,0,5,18,32,58,1796],
 "numaker-m46x-pinctrl_8h.html#af830ebf0f803ee1980f402f726fe7750":[4,0,5,18,32,58,1763],
@@ -248,6 +249,5 @@ var NAVTREEINDEX208 =
 "numaker__m2l31x__clock_8h.html#aa6dbc85be07f392f38a88bc074f11046":[4,0,5,18,4,64,262],
 "numaker__m2l31x__clock_8h.html#aa751a53c366beda2ac9b3f5169cd4ace":[4,0,5,18,4,64,268],
 "numaker__m2l31x__clock_8h.html#aa8fea6d4d392fbb12385bd3dc3d7e41d":[4,0,5,18,4,64,108],
-"numaker__m2l31x__clock_8h.html#aab0736b90fb0fd5d56c3918b4d2e6648":[4,0,5,18,4,64,118],
-"numaker__m2l31x__clock_8h.html#aac77daf4ae27aeab8c73177be5acdbe8":[4,0,5,18,4,64,183]
+"numaker__m2l31x__clock_8h.html#aab0736b90fb0fd5d56c3918b4d2e6648":[4,0,5,18,4,64,118]
 };

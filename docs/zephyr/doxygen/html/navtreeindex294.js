@@ -1,5 +1,6 @@
 var NAVTREEINDEX294 =
 {
+"stm32wba__clock_8h.html#adb7becb609763568b91303041c9cd4db":[4,0,5,18,4,128,42],
 "stm32wba__clock_8h.html#adf2625b4cceede7fc3ba63f688a4e4e9":[4,0,5,18,4,128,22],
 "stm32wba__clock_8h.html#af4cce65567b57af5b512a97d3aadbbc9":[4,0,5,18,4,128,48],
 "stm32wba__clock_8h_source.html":[4,0,5,18,4,128],
@@ -248,6 +249,5 @@ var NAVTREEINDEX294 =
 "structapds9960__gesture__setup.html#ac3155594bf1f359140ec04f9835c1d80":[3,0,29,0],
 "structarc__connect__bcr.html":[3,0,30],
 "structarc__connect__bcr.html#a003fa1c240a59c8f71da9db4b9a3479f":[3,0,30,10],
-"structarc__connect__bcr.html#a00ec9d596b6b1e508321907e59060f8e":[3,0,30,14],
-"structarc__connect__bcr.html#a071473060cc797f07597a4ca045aef45":[3,0,30,2]
+"structarc__connect__bcr.html#a00ec9d596b6b1e508321907e59060f8e":[3,0,30,14]
 };

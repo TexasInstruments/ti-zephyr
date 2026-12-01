@@ -1,5 +1,6 @@
 var NAVTREEINDEX137 =
 {
+"group__poll__apis.html#gac236074cd43f59f28b803fe2c4a4f6f7":[2,14,21,8],
 "group__poll__apis.html#gac550dc93662ce164fb22a5a91d6830db":[2,14,21,21],
 "group__poll__apis.html#gad0bf3825f828ec3ca37481bf3cbd6723":[2,14,21,25],
 "group__poll__apis.html#gada2366896d913dc916b3c28642648b63":[2,14,21,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX137 =
 "group__queue__apis.html#ga0236222d42768c2bf00942f328146c21":[2,14,6,7],
 "group__queue__apis.html#ga0a77d8556e7d253319275de034f01619":[2,14,6,6],
 "group__queue__apis.html#ga27a460c42836d8b093ad9274c14bb176":[2,14,6,12],
-"group__queue__apis.html#ga287a2d81e2e3041be1cd45164e72f127":[2,14,6,15],
-"group__queue__apis.html#ga4bff929ed1d366a06e00865a5bbe2544":[2,14,6,14]
+"group__queue__apis.html#ga287a2d81e2e3041be1cd45164e72f127":[2,14,6,15]
 };

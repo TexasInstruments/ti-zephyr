@@ -1,5 +1,6 @@
 var NAVTREEINDEX145 =
 {
+"group__st-morpho-header.html#gac52077e3239059f4288cfc20fc33e1ae":[2,5,16,0,6,35],
 "group__st-morpho-header.html#gaccfb22345c4491c61857d6e06be16d58":[2,3,32,0,0,6,128],
 "group__st-morpho-header.html#gaccfb22345c4491c61857d6e06be16d58":[2,5,16,0,6,128],
 "group__st-morpho-header.html#gad29c759f058a7604043cc542ac7d921d":[2,3,32,0,0,6,112],
@@ -60,10 +61,10 @@ var NAVTREEINDEX145 =
 "group__st87mxx__gnss__configuration.html#gae9089b6e0aafd2f90510267771d84421":[2,11,10],
 "group__st87mxx__gnss__configuration.html#gae9e5cd8119ca22dcfca38e80eb9e67b5":[2,11,6],
 "group__st87mxx__gnss__configuration.html#gae9e75d7eddd291e5bf44e73196f7214e":[2,11,9],
-"group__st87mxx__wscan__configuration.html":[2,24],
-"group__st87mxx__wscan__configuration.html#ga468e1c5d4d85203d0d644dd0e022dec3":[2,24,0],
-"group__st87mxx__wscan__configuration.html#ga9e38942a920e3dbb9101c0388fdf137d":[2,24,1],
-"group__st87mxx__wscan__configuration.html#gac67a00c5b9b85afbb2c76a3b44d04f9d":[2,24,2],
+"group__st87mxx__wscan__configuration.html":[2,22],
+"group__st87mxx__wscan__configuration.html#ga468e1c5d4d85203d0d644dd0e022dec3":[2,22,0],
+"group__st87mxx__wscan__configuration.html#ga9e38942a920e3dbb9101c0388fdf137d":[2,22,1],
+"group__st87mxx__wscan__configuration.html#gac67a00c5b9b85afbb2c76a3b44d04f9d":[2,22,2],
 "group__stack__apis.html":[2,14,11],
 "group__stack__apis.html#ga36ce6ceb9ea3d5c36d22b10430789480":[2,14,11,4],
 "group__stack__apis.html#ga4400a39ef48289305cf66a092d5c6c7d":[2,14,11,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX145 =
 "group__subsys__pm__states.html#gga20e2f5ea9027a3653e5b9cc5aa1e21d5a383b8ef562f50d7a3d18914d3c950743":[2,16,18,5,11,0],
 "group__subsys__pm__states.html#gga20e2f5ea9027a3653e5b9cc5aa1e21d5a73c76572bc04e999d22a3bded9c54b19":[2,16,18,5,11,1],
 "group__subsys__pm__states.html#gga20e2f5ea9027a3653e5b9cc5aa1e21d5a781f940d30738d746eb2523155950fc0":[2,16,18,5,11,2],
-"group__subsys__pm__states.html#gga20e2f5ea9027a3653e5b9cc5aa1e21d5a97c44ed1a8b6873243d6bbd76a382737":[2,16,18,5,11,7],
-"group__subsys__pm__states.html#gga20e2f5ea9027a3653e5b9cc5aa1e21d5acc7f38698db1ae08365115f8407c9695":[2,16,18,5,11,5]
+"group__subsys__pm__states.html#gga20e2f5ea9027a3653e5b9cc5aa1e21d5a97c44ed1a8b6873243d6bbd76a382737":[2,16,18,5,11,7]
 };

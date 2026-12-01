@@ -1,5 +1,6 @@
 var NAVTREEINDEX154 =
 {
+"group__usb__type__c.html#ga5bb2cfcf3ab60423048db38103657197":[2,3,1,3,50],
 "group__usb__type__c.html#ga5ccab8bbe9c386d47f705551c3b5f918":[2,3,1,3,19],
 "group__usb__type__c.html#ga62662057432f68c48dd59be8b28297d4":[2,3,1,3,20],
 "group__usb__type__c.html#ga64e32ec2da97f70fd5b96975317cb92c":[2,3,1,3,51],
@@ -248,6 +249,5 @@ var NAVTREEINDEX154 =
 "group__usbd__api.html#gab023ab276eb68c644895483344d33948":[2,2,0,10,68],
 "group__usbd__api.html#gab4a0d05a8f183f7479ad33ee29e8a611":[2,2,0,10,35],
 "group__usbd__api.html#gacb704bd4f396887c859932b2ab6b4991":[2,2,0,10,45],
-"group__usbd__api.html#gae5b1ba785fb89b129096c255b4084da1":[2,2,0,10,24],
-"group__usbd__api.html#gaec816a27118bcb289ab4840fcd22888e":[2,2,0,10,18]
+"group__usbd__api.html#gae5b1ba785fb89b129096c255b4084da1":[2,2,0,10,24]
 };

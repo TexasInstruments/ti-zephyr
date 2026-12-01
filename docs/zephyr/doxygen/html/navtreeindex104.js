@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"group__dvp-20pin-connector.html#ga9385baa7efeb3b0bd9014a62a89f100c":[2,3,32,0,0,4,9],
 "group__dvp-20pin-connector.html#ga9385baa7efeb3b0bd9014a62a89f100c":[2,5,16,0,4,9],
 "group__dvp-20pin-connector.html#ga99957525e3e2ff645c46a49dd3aac6b1":[2,3,32,0,0,4,1],
 "group__dvp-20pin-connector.html#ga99957525e3e2ff645c46a49dd3aac6b1":[2,5,16,0,4,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "group__espi__interface.html#ggad00b6a22843e5df9c6d6945d0d82310eaa9135a5ea9a5ebd9d25660c37983c5d6":[2,3,25,25,2],
 "group__espi__interface.html#ggad00b6a22843e5df9c6d6945d0d82310eaaef0649f867424ec0c7889acb7354911":[2,3,25,25,3],
 "group__espi__interface.html#ggad00b6a22843e5df9c6d6945d0d82310eab70684413d736c8583f3dc53f14b7c7a":[2,3,25,25,1],
-"group__espi__interface.html#ggad00b6a22843e5df9c6d6945d0d82310eac172afb38cb38970ef6242a4f45132f9":[2,3,25,25,0],
-"group__espi__interface.html#ggad00b6a22843e5df9c6d6945d0d82310eac5b666b3319dc2ef0fc571684c2ea198":[2,3,25,25,4]
+"group__espi__interface.html#ggad00b6a22843e5df9c6d6945d0d82310eac172afb38cb38970ef6242a4f45132f9":[2,3,25,25,0]
 };

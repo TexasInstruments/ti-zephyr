@@ -1,5 +1,6 @@
 var NAVTREEINDEX192 =
 {
+"mcux__lpc__syscon__clock_8h.html#a8f9a7fd32383756f1c13e0e3c95723b2":[4,0,5,18,4,57,78],
 "mcux__lpc__syscon__clock_8h.html#a91cdcd2da25b5a48485708b5d0265277":[4,0,5,18,4,57,66],
 "mcux__lpc__syscon__clock_8h.html#a93c91ed481c6029670f11b47ffa3bce0":[4,0,5,18,4,57,81],
 "mcux__lpc__syscon__clock_8h.html#a94328a748738aa7599c54178320a4270":[4,0,5,18,4,57,31],
@@ -248,6 +249,5 @@ var NAVTREEINDEX192 =
 "mfd_2max31790_8h.html#a0de3d55bc6a52f0b2a2dee30c70c28a3":[4,0,5,16,29,8,7],
 "mfd_2max31790_8h.html#a11e8be09ed8e55d36aa2e58d944b9b8c":[4,0,5,16,29,8,24],
 "mfd_2max31790_8h.html#a236623c229d9c55e67ed4192ff81952a":[4,0,5,16,29,8,27],
-"mfd_2max31790_8h.html#a31a38a4d45793b9078f2dd5bbd9fa6b4":[4,0,5,16,29,8,38],
-"mfd_2max31790_8h.html#a3483de4d41712dcefb96f4ce3c4edb0e":[4,0,5,16,29,8,25]
+"mfd_2max31790_8h.html#a31a38a4d45793b9078f2dd5bbd9fa6b4":[4,0,5,16,29,8,38]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX331 =
 {
+"structlog__link__config.html#a84950437c5613a095620f6f5d2d20972":[2,16,15,0,4,0,1],
 "structlog__link__ctrl__blk.html":[2,16,15,0,4,2],
 "structlog__link__ctrl__blk.html#a3352b5f8f8ee8b78825db1216c60aa0d":[2,16,15,0,4,2,2],
 "structlog__link__ctrl__blk.html#a5c443cba449be55477220dcd350c6a68":[2,16,15,0,4,2,3],
@@ -187,14 +188,14 @@ var NAVTREEINDEX331 =
 "structmaxim__ds3231__syncpoint.html":[2,3,0,7,1],
 "structmaxim__ds3231__syncpoint.html#adb649c698084d6dbb83915aa6e6079b8":[2,3,0,7,1,1],
 "structmaxim__ds3231__syncpoint.html#aff4219f350140cb6a53e73bb91815452":[2,3,0,7,1,0],
-"structmb__image.html":[2,22,1,0],
-"structmb__image.html#a044fee7be7fb1e5b3e2c2dab74011d9a":[2,22,1,0,0],
-"structmb__image.html#a158f0bdbb7d135da0dcf5c6b997d0ff5":[2,22,1,0,6],
-"structmb__image.html#a2af8f97c0ddc8cf463cf83a483e3025b":[2,22,1,0,4],
-"structmb__image.html#a506e5ac82c7229ba7e89f67de8fbcbe2":[2,22,1,0,3],
-"structmb__image.html#a88455e59017a73533e727671019f6ea0":[2,22,1,0,2],
-"structmb__image.html#a93ec1bb1c0cdc09de75d00976bd23eeb":[2,22,1,0,5],
-"structmb__image.html#ad7eb096bb15a0bb8378bae32804fe6c6":[2,22,1,0,1],
+"structmb__image.html":[2,20,1,0],
+"structmb__image.html#a044fee7be7fb1e5b3e2c2dab74011d9a":[2,20,1,0,0],
+"structmb__image.html#a158f0bdbb7d135da0dcf5c6b997d0ff5":[2,20,1,0,6],
+"structmb__image.html#a2af8f97c0ddc8cf463cf83a483e3025b":[2,20,1,0,4],
+"structmb__image.html#a506e5ac82c7229ba7e89f67de8fbcbe2":[2,20,1,0,3],
+"structmb__image.html#a88455e59017a73533e727671019f6ea0":[2,20,1,0,2],
+"structmb__image.html#a93ec1bb1c0cdc09de75d00976bd23eeb":[2,20,1,0,5],
+"structmb__image.html#ad7eb096bb15a0bb8378bae32804fe6c6":[2,20,1,0,1],
 "structmbox__dt__spec.html":[2,3,43,3],
 "structmbox__dt__spec.html#a672422e5d38633b5e2d238bf22a20a52":[2,3,43,3,1],
 "structmbox__dt__spec.html#aa72163f47124446dab00d93f239b70e7":[2,3,43,3,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX331 =
 "structmcp7940n__rtc__date.html":[3,0,1643],
 "structmcp7940n__rtc__date.html#a57cb56d3480895702813791d5a1cd572":[3,0,1643,2],
 "structmcp7940n__rtc__date.html#a9cbb6bdad4518b4be7cc4b4a54566558":[3,0,1643,0],
-"structmcp7940n__rtc__date.html#ae9907ab46390955454466c75367e026b":[3,0,1643,1],
-"structmcp7940n__rtc__hours.html":[3,0,1644]
+"structmcp7940n__rtc__date.html#ae9907ab46390955454466c75367e026b":[3,0,1643,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX194 =
 {
+"microchip-xec-gpio_8h.html#a98b7317c7d523db4627a2de0560cdeca":[4,0,5,18,14,19,5],
 "microchip-xec-gpio_8h.html#a98cdd5de0fcfee8728fd441ce2673531":[4,0,5,18,14,19,84],
 "microchip-xec-gpio_8h.html#a9afb687008113c5cfe3a7a4d9eab3176":[4,0,5,18,14,19,184],
 "microchip-xec-gpio_8h.html#a9bbf8ea2fe678eac14837dda24455ee1":[4,0,5,18,14,19,111],
@@ -248,6 +249,5 @@ var NAVTREEINDEX194 =
 "mmustructs_8h_source.html":[4,0,5,2,10,10],
 "modbus_8h.html":[4,0,5,35,0],
 "modbus_8h_source.html":[4,0,5,35,0],
-"modem_2backend_2tty_8h.html":[4,0,5,36,1,0],
-"modem_2backend_2tty_8h.html#a507f79d94144e3e4a75ec7fed1501f80":[4,0,5,36,1,0,2]
+"modem_2backend_2tty_8h.html":[4,0,5,36,1,0]
 };

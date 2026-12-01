@@ -1,5 +1,6 @@
 var NAVTREEINDEX368 =
 {
+"x86_2arch_8h.html#a5f1c7486a4a76135dcec432198238167":[4,0,5,2,10,2,10],
 "x86_2arch_8h.html#a63b36c1442f805db4d1bc5a51a035c42":[4,0,5,2,10,2,22],
 "x86_2arch_8h.html#a6547612936cc24eae4ff0217ea654c4d":[4,0,5,2,10,2,4],
 "x86_2arch_8h.html#a7167fa52e3fb5416c93527fea091c446":[4,0,5,2,10,2,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX368 =
 "xg22-clock_8h.html#acf6f54d61368bab9ce995f5110043a16":[4,0,5,18,4,0,3,11],
 "xg22-clock_8h.html#ad1d5a0b0076aff81cd72a83bea2401c6":[4,0,5,18,4,0,3,35],
 "xg22-clock_8h.html#ad2c27e5766fc2d7d458b62cfd7670d94":[4,0,5,18,4,0,3,50],
-"xg22-clock_8h.html#ad2d432d8875b83c61dc68cdd4af502eb":[4,0,5,18,4,0,3,23],
-"xg22-clock_8h.html#ad870dd62c2096ad2900ef45e6712fb49":[4,0,5,18,4,0,3,22]
+"xg22-clock_8h.html#ad2d432d8875b83c61dc68cdd4af502eb":[4,0,5,18,4,0,3,23]
 };

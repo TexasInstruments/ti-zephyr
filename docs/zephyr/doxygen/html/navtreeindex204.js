@@ -1,5 +1,6 @@
 var NAVTREEINDEX204 =
 {
+"numaker-m46x-pinctrl_8h.html#a68f325289d428efa7d5a2ea96ab095b2":[4,0,5,18,32,58,439],
 "numaker-m46x-pinctrl_8h.html#a68f8d4868b9da576e72221fe7c9dc6a0":[4,0,5,18,32,58,1754],
 "numaker-m46x-pinctrl_8h.html#a690eceab4f0583d1e23b27d98f2b52f4":[4,0,5,18,32,58,1447],
 "numaker-m46x-pinctrl_8h.html#a695ab712b9176820138bf1193145ee57":[4,0,5,18,32,58,1044],
@@ -248,6 +249,5 @@ var NAVTREEINDEX204 =
 "numaker-m46x-pinctrl_8h.html#a884d305936f5b789ece85224cba1c49a":[4,0,5,18,32,58,1162],
 "numaker-m46x-pinctrl_8h.html#a89040b48f58984607db70de3397946a2":[4,0,5,18,32,58,939],
 "numaker-m46x-pinctrl_8h.html#a895ad7ab43bf543d30713acc7acd265b":[4,0,5,18,32,58,676],
-"numaker-m46x-pinctrl_8h.html#a89602fdc90b4b00568f923af91cec86b":[4,0,5,18,32,58,1538],
-"numaker-m46x-pinctrl_8h.html#a8964dca39b2014219c939cb5c78a39be":[4,0,5,18,32,58,1438]
+"numaker-m46x-pinctrl_8h.html#a89602fdc90b4b00568f923af91cec86b":[4,0,5,18,32,58,1538]
 };

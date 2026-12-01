@@ -1,5 +1,6 @@
 var NAVTREEINDEX313 =
 {
+"structbt__mcc__cb.html#a00a0ba5ed665ef7fc2ca861d985ccd64":[2,2,2,15,0,36],
 "structbt__mcc__cb.html#a00acb676c73ebbad2b0180b3e8373150":[2,2,2,15,0,13],
 "structbt__mcc__cb.html#a054e0cfb27c01f43d499a2c44788cb73":[2,2,2,15,0,4],
 "structbt__mcc__cb.html#a0e7757b6f911456feaca931cd33f117f":[2,2,2,15,0,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX313 =
 "structbt__mesh__cfg__cli__hb__pub.html#a90a79d8b7ea91c6ba872dca15d87b356":[2,2,2,47,9,4,3],
 "structbt__mesh__cfg__cli__hb__pub.html#a94598c9b733075abe22d70f62293b5a1":[2,2,2,47,9,4,2],
 "structbt__mesh__cfg__cli__hb__pub.html#ac7f24f7bf942587ef83ca47d9ee4e7fb":[2,2,2,47,9,4,5],
-"structbt__mesh__cfg__cli__hb__sub.html":[2,2,2,47,9,3],
-"structbt__mesh__cfg__cli__hb__sub.html#a01ec0c3cab7bb7ed76d7728390eb4f25":[2,2,2,47,9,3,5]
+"structbt__mesh__cfg__cli__hb__sub.html":[2,2,2,47,9,3]
 };

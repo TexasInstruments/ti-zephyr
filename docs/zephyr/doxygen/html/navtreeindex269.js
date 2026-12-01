@@ -1,5 +1,6 @@
 var NAVTREEINDEX269 =
 {
+"rpi-pico-pinctrl-common_8h.html#a7ceaae716d415c0f61f73fbe56d0381f":[4,0,5,18,32,66,46],
 "rpi-pico-pinctrl-common_8h.html#a7d3f6f2babb16a57add6b4e3db36aef9":[4,0,5,18,32,66,103],
 "rpi-pico-pinctrl-common_8h.html#a7dc8d12507da0de0da66b7975b9265a3":[4,0,5,18,32,66,199],
 "rpi-pico-pinctrl-common_8h.html#a7fdd710bbfbb284379372197c70c10ea":[4,0,5,18,32,66,232],
@@ -248,6 +249,5 @@ var NAVTREEINDEX269 =
 "rpi-pico-rp2350b-pinctrl_8h.html#a4120bf4319505653ca2196d004c86749":[4,0,5,18,32,70,125],
 "rpi-pico-rp2350b-pinctrl_8h.html#a42a37f64c1b4b7f28fab48b2f410f6c7":[4,0,5,18,32,70,129],
 "rpi-pico-rp2350b-pinctrl_8h.html#a460cb689dcaef60f5cdfce840eb3a177":[4,0,5,18,32,70,34],
-"rpi-pico-rp2350b-pinctrl_8h.html#a4884bb98b842809559c5dfda7e2c9885":[4,0,5,18,32,70,159],
-"rpi-pico-rp2350b-pinctrl_8h.html#a492498fa258b232c78487fe951996f79":[4,0,5,18,32,70,95]
+"rpi-pico-rp2350b-pinctrl_8h.html#a4884bb98b842809559c5dfda7e2c9885":[4,0,5,18,32,70,159]
 };

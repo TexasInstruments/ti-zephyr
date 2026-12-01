@@ -1,5 +1,6 @@
 var NAVTREEINDEX278 =
 {
+"sd__spec_8h.html#ae82da8038d71cf36ce2237504b498930a7b6cef084cb3b83a91c05964951b05a6":[4,0,5,48,2,119,2],
 "sd__spec_8h.html#ae82da8038d71cf36ce2237504b498930a88f373b6ac9335667eb8adab49a04e10":[4,0,5,48,2,119,6],
 "sd__spec_8h.html#ae82da8038d71cf36ce2237504b498930aa858c50e3f53d635857084ab5801a204":[4,0,5,48,2,119,0],
 "sd__spec_8h.html#ae82da8038d71cf36ce2237504b498930aad980a4d433ffcf189a2e77b5d765861":[4,0,5,48,2,119,5],
@@ -215,7 +216,7 @@ var NAVTREEINDEX278 =
 "server_8h_source.html":[4,0,5,38,2,7],
 "service_8h.html":[4,0,5,38,2,8],
 "service_8h_source.html":[4,0,5,38,2,8],
-"set_8h.html":[2,23,0,8,0],
+"set_8h.html":[2,21,0,8,0],
 "settings_8h.html":[4,0,5,50,0],
 "settings_8h.html#a282c5c2c25ae5a375c51150a87869f14":[4,0,5,50,0,34],
 "settings_8h_source.html":[4,0,5,50,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX278 =
 "sf32lb-dma-config_8h.html#a57cb9fa7037fea14edc0ea0648945cdc":[4,0,5,18,10,23,0],
 "sf32lb-dma-config_8h.html#a5c877ea1426b186d33f616abb4dd27a5":[4,0,5,18,10,23,5],
 "sf32lb-dma-config_8h.html#aaaf3765f31f27b20208ad88358b92a54":[4,0,5,18,10,23,4],
-"sf32lb-dma-config_8h.html#ae3ed3098ef89e7ece241ba2f40169cc3":[4,0,5,18,10,23,1],
-"sf32lb-dma-config_8h.html#afa1686a35d73e60d00fb4df3282c5863":[4,0,5,18,10,23,2]
+"sf32lb-dma-config_8h.html#ae3ed3098ef89e7ece241ba2f40169cc3":[4,0,5,18,10,23,1]
 };

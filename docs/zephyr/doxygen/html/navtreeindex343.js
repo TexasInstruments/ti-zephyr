@@ -1,5 +1,6 @@
 var NAVTREEINDEX343 =
 {
+"structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#acb44311f2b7bc97dae7b26a8256905cf":[3,0,2132,0,6],
 "structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#ad5fcab0aaca689606cbfacb7f6b13887":[3,0,2132,0,3],
 "structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#af453e301f5d1fdacf86daddc0c683498":[3,0,2132,0,0],
 "structsensor__occurrence__data.html":[3,0,2133],
@@ -122,9 +123,9 @@ var NAVTREEINDEX343 =
 "structsettings__store__itf.html#ae3492100b922be0ef0f44022044ed151":[2,16,22,3,0,2,2],
 "structsettings__store__itf.html#af6aae0b06cdc935975f19eb4c56eb991":[2,16,22,3,0,2,5],
 "structsettings__store__itf.html#af97b8a3e2bdac663dd3872117251f0d2":[2,16,22,3,0,2,3],
-"structsf32lb__clock__dt__spec.html":[2,3,12,3,0],
-"structsf32lb__clock__dt__spec.html#a42c0ab2e23e96efad24e27c7d490818f":[2,3,12,3,0,1],
-"structsf32lb__clock__dt__spec.html#af16b29caf2839be48eb2da372177a614":[2,3,12,3,0,0],
+"structsf32lb__clock__dt__spec.html":[2,3,12,4,0],
+"structsf32lb__clock__dt__spec.html#a42c0ab2e23e96efad24e27c7d490818f":[2,3,12,4,0,1],
+"structsf32lb__clock__dt__spec.html#af16b29caf2839be48eb2da372177a614":[2,3,12,4,0,0],
 "structsf32lb__dma__dt__spec.html":[2,3,21,1,0],
 "structsf32lb__dma__dt__spec.html#a4dd872374ab38aa659293c3f9c7a59ce":[2,3,21,1,0,2],
 "structsf32lb__dma__dt__spec.html#a801de8d8db3db6879f1c36a2d0bd0d3b":[2,3,21,1,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX343 =
 "structshell__log__backend.html#aa04574a9aa9a1268850555f8c9756402":[3,0,2170,4],
 "structshell__log__backend.html#ad535b0244a1936cce72c10e14c3ca605":[3,0,2170,2],
 "structshell__log__backend.html#af6439c070382d4376d347328ed942695":[3,0,2170,1],
-"structshell__log__backend__control__block.html":[3,0,2171],
-"structshell__log__backend__control__block.html#a244df3aac60b84d1e5ef7bbdc360c807":[3,0,2171,1]
+"structshell__log__backend__control__block.html":[3,0,2171]
 };

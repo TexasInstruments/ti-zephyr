@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"group__i3c__interface.html#ga14ec397e1c82b79302f7eff6022660ae":[2,3,38,63],
 "group__i3c__interface.html#ga16b9ba6480ac807ff8b9268d6cffa577":[2,3,38,94],
 "group__i3c__interface.html#ga221ab7abe735ddee881c002b934ee138":[2,3,38,103],
 "group__i3c__interface.html#ga25721c9963040c84b7f5bbb48bb87b44":[2,3,38,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "group__ieee802154__driver.html#gaf5d7bdde2a9774f9d90604a6e203bb07":[2,2,6,2,69],
 "group__ieee802154__driver.html#gaf69d2b65aa46ec4483c6bab419413ba5":[2,2,6,2,63],
 "group__ieee802154__driver.html#gaf99cda89c29df3c0088fc57ec09cbcd4":[2,2,6,2,57],
-"group__ieee802154__driver.html#gafc449a0c9d4ce8f128fd716b2a537f68":[2,2,6,2,21],
-"group__ieee802154__driver.html#gaff3d58945d53e824f1fb1ca11dd9997b":[2,2,6,2,43]
+"group__ieee802154__driver.html#gafc449a0c9d4ce8f128fd716b2a537f68":[2,2,6,2,21]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"group__hwspinlock__interface.html":[2,3,35],
 "group__hwspinlock__interface.html#ga25702da647115d7340684fbd864db2d7":[2,3,35,6],
 "group__hwspinlock__interface.html#ga375ab115d2a85d952da56c2483e68d21":[2,3,35,19],
 "group__hwspinlock__interface.html#ga7ebca1a434a848ece68bd1eb1bb5ddea":[2,3,35,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "group__i3c__ccc.html#ga364bcd9863f82fcc13aeb59ca7ad6504":[2,3,38,2,164],
 "group__i3c__ccc.html#ga364ce54e30957f7871e56cd82c1f825c":[2,3,38,2,33],
 "group__i3c__ccc.html#ga382e8db432a701a8b2f6c8be6aba81a8":[2,3,38,2,96],
-"group__i3c__ccc.html#ga3a49b8a44676888fe600aa6b42cc52c6":[2,3,38,2,84],
-"group__i3c__ccc.html#ga3adea01f66748ae2b153bf7eb9eab1eb":[2,3,38,2,35]
+"group__i3c__ccc.html#ga3a49b8a44676888fe600aa6b42cc52c6":[2,3,38,2,84]
 };

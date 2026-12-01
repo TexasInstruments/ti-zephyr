@@ -1,5 +1,6 @@
 var NAVTREEINDEX218 =
 {
+"nxp__s32k146__clock_8h.html#a0b7d5641dd840045a5c5c5dfc5642edf":[4,0,5,18,4,70,26],
 "nxp__s32k146__clock_8h.html#a0d581a4df52c36546fe58e947d6b62ae":[4,0,5,18,4,70,47],
 "nxp__s32k146__clock_8h.html#a11db7a17fe6729120064ff68491aa99d":[4,0,5,18,4,70,44],
 "nxp__s32k146__clock_8h.html#a1637b000e817e50ef4fd8c55b2327e1f":[4,0,5,18,4,70,72],
@@ -248,6 +249,5 @@ var NAVTREEINDEX218 =
 "nxp__s32k344__clock_8h.html#a696e0636cc8a6c3b6c7158f2fe221a80":[4,0,5,18,4,72,97],
 "nxp__s32k344__clock_8h.html#a6a6963b78096148b569b9e07cf82faaf":[4,0,5,18,4,72,136],
 "nxp__s32k344__clock_8h.html#a6cf084d9263d934093becb8348b83cd9":[4,0,5,18,4,72,9],
-"nxp__s32k344__clock_8h.html#a708913d2bb71ec975caad705a10b8421":[4,0,5,18,4,72,16],
-"nxp__s32k344__clock_8h.html#a74842614cadb4868a08a71932a6eb60a":[4,0,5,18,4,72,118]
+"nxp__s32k344__clock_8h.html#a708913d2bb71ec975caad705a10b8421":[4,0,5,18,4,72,16]
 };

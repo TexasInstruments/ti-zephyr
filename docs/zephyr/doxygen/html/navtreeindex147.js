@@ -1,5 +1,6 @@
 var NAVTREEINDEX147 =
 {
+"group__subsys__tracing__apis__queue.html#ga9fe7ee8315505734bf33d71083190533":[2,16,35,0,9,24],
 "group__subsys__tracing__apis__queue.html#gaad04f21122c554c33ef0cb394abf6df1":[2,16,35,0,9,13],
 "group__subsys__tracing__apis__queue.html#gaae4196d40be1a74439a1b7010626da17":[2,16,35,0,9,2],
 "group__subsys__tracing__apis__queue.html#gac28c33f0457d7e8f99e20d0fc55427ee":[2,16,35,0,9,19],
@@ -244,10 +245,9 @@ var NAVTREEINDEX147 =
 "group__symtab__apis.html":[2,16,0,4],
 "group__symtab__apis.html#ga2f1c4fa3cc113c2e5f47c5bbcd337e32":[2,16,0,4,2],
 "group__symtab__apis.html#gac5927cf3f4e0bf3e1b27b397290e44c5":[2,16,0,4,1],
-"group__sys-util.html":[2,23,12],
-"group__sys-util.html#ga01e1dc9b92e5be6895528d1da5f0c88b":[2,23,12,37],
-"group__sys-util.html#ga0325a11d188ce0d7f2fddc4b74947478":[2,23,12,16],
-"group__sys-util.html#ga04e8e3eede9e473bd18f298fddd67b46":[2,23,12,14],
-"group__sys-util.html#ga069f709e18eeafb8d276b5ff4fc09d31":[2,23,12,29],
-"group__sys-util.html#ga0934fcb26ff1b8678673e67d8b557f0f":[2,23,12,65]
+"group__sys-util.html":[2,21,12],
+"group__sys-util.html#ga01e1dc9b92e5be6895528d1da5f0c88b":[2,21,12,37],
+"group__sys-util.html#ga0325a11d188ce0d7f2fddc4b74947478":[2,21,12,16],
+"group__sys-util.html#ga04e8e3eede9e473bd18f298fddd67b46":[2,21,12,14],
+"group__sys-util.html#ga069f709e18eeafb8d276b5ff4fc09d31":[2,21,12,29]
 };

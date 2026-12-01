@@ -1,5 +1,6 @@
 var NAVTREEINDEX146 =
 {
+"group__subsys__pm__states.html#gga20e2f5ea9027a3653e5b9cc5aa1e21d5acc7f38698db1ae08365115f8407c9695":[2,16,18,5,11,5],
 "group__subsys__pm__sys.html":[2,16,18,4],
 "group__subsys__pm__sys.html#ga066945118b8f287ee56aacf41b677a78":[2,16,18,4,3],
 "group__subsys__pm__sys.html#ga075be307983f4efdcc93252a31a4258a":[2,16,18,4,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX146 =
 "group__subsys__tracing__apis__queue.html#ga888a4a39d0c33fab4243c64e42011856":[2,16,35,0,9,16],
 "group__subsys__tracing__apis__queue.html#ga8afd074bab6b31d60169a72db51ef76c":[2,16,35,0,9,11],
 "group__subsys__tracing__apis__queue.html#ga8df6412be1cd3350c2b1976c7f7c8f4c":[2,16,35,0,9,8],
-"group__subsys__tracing__apis__queue.html#ga90f15dc66fffd87e2b4fb66fb8bae4b1":[2,16,35,0,9,20],
-"group__subsys__tracing__apis__queue.html#ga9fe7ee8315505734bf33d71083190533":[2,16,35,0,9,24]
+"group__subsys__tracing__apis__queue.html#ga90f15dc66fffd87e2b4fb66fb8bae4b1":[2,16,35,0,9,20]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX337 =
 {
+"structnet__mgmt__msghdr.html#a09e1bc6f985b8fcc3397aa447b1d8e94":[2,2,7,62,0,0],
 "structnet__mgmt__msghdr.html#a6867379b1ab13c504ee9884cc386c05e":[2,2,7,62,0,2],
 "structnet__mgmt__msghdr.html#ad7f4caefa6b3d8d93a480cd8210d7a4d":[2,2,7,62,0,1],
 "structnet__msghdr.html":[2,2,7,42,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX337 =
 "structnet__stats__wifi.html#adbcdb2dd8733f2917c00a0b2d365393b":[2,2,7,49,26,5],
 "structnet__stats__wifi.html#ae0149e64a94a9f96eb6680f94793c8c4":[2,2,7,49,26,2],
 "structnet__stats__wifi.html#ae80dcd73a3c5ce3ec3282d1ae827b338":[2,2,7,49,26,7],
-"structnet__timeout.html":[2,2,7,51,0],
-"structnet__timeout.html#a05142cac2404dc31bf068a439ed309e1":[2,2,7,51,0,2]
+"structnet__timeout.html":[2,2,7,51,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX318 =
 {
+"structcipher__ctx.html#a5745811b9b08e6df51f9b8f8b14ceae7":[2,16,8,0,5,7],
 "structcipher__ctx.html#a624cf985cf35b3aa8681c3892fd67429":[2,16,8,0,5,6],
 "structcipher__ctx.html#a81dfa0793e62065a247bd3d5b5bdc903":[2,16,8,0,5,9],
 "structcipher__ctx.html#a8a7b59087bd474eaad8d996e1600e757":[2,16,8,0,5,4],
@@ -25,14 +26,14 @@ var NAVTREEINDEX318 =
 "structcipher__pkt.html#ab95bae428d3d3c80b1b8ee6ea03a05d0":[2,16,8,0,6,3],
 "structcipher__pkt.html#abc9588a5f84f9daa13ce4aec965f0a91":[2,16,8,0,6,5],
 "structcipher__pkt.html#ac5c98e7edafb4b61e01f707c785afbea":[2,16,8,0,6,2],
-"structclock__control__driver__api.html":[2,3,12,1,0],
-"structclock__control__driver__api.html#a15e5eb98d0684a0afdb51f46d4e3fb5c":[2,3,12,1,0,6],
-"structclock__control__driver__api.html#a3b267856bdde2be0e679a9d1b16b3b4f":[2,3,12,1,0,5],
-"structclock__control__driver__api.html#a64461593304fad858b6d8f8292ef62f9":[2,3,12,1,0,3],
-"structclock__control__driver__api.html#a92385c0e0c7bbf8fe955ad2281b7ccc3":[2,3,12,1,0,4],
-"structclock__control__driver__api.html#a9a4a9a2ed1f0b80e48ee0f50469c72dc":[2,3,12,1,0,0],
-"structclock__control__driver__api.html#ab19c4aa8f48dfa33e8bce3189ea3c332":[2,3,12,1,0,2],
-"structclock__control__driver__api.html#adfe1458a9b6fcca1c052ddfae1d311b3":[2,3,12,1,0,1],
+"structclock__control__driver__api.html":[2,3,12,2,0],
+"structclock__control__driver__api.html#a15e5eb98d0684a0afdb51f46d4e3fb5c":[2,3,12,2,0,6],
+"structclock__control__driver__api.html#a3b267856bdde2be0e679a9d1b16b3b4f":[2,3,12,2,0,5],
+"structclock__control__driver__api.html#a64461593304fad858b6d8f8292ef62f9":[2,3,12,2,0,3],
+"structclock__control__driver__api.html#a92385c0e0c7bbf8fe955ad2281b7ccc3":[2,3,12,2,0,4],
+"structclock__control__driver__api.html#a9a4a9a2ed1f0b80e48ee0f50469c72dc":[2,3,12,2,0,0],
+"structclock__control__driver__api.html#ab19c4aa8f48dfa33e8bce3189ea3c332":[2,3,12,2,0,2],
+"structclock__control__driver__api.html#adfe1458a9b6fcca1c052ddfae1d311b3":[2,3,12,2,0,1],
 "structclock__control__ra__pclk__cfg.html":[2,17,2],
 "structclock__control__ra__pclk__cfg.html#a2ce24e482ea7557d197c87230eba0361":[2,17,2,0],
 "structclock__control__ra__pclk__cfg.html#a7e4090da84776edb0db7f0eec18767a3":[2,17,2,1],
@@ -221,8 +222,8 @@ var NAVTREEINDEX318 =
 "structcoap__transmission__parameters.html#a3a9b8bf0f2e00fc0981acdd86d404190":[2,2,7,1,4,3],
 "structcoap__transmission__parameters.html#a74c91235bf64fab5e7abc0c9f581e44c":[2,2,7,1,4,2],
 "structcoap__transmission__parameters.html#aca76954d785d04312fb834dc524f102c":[2,2,7,1,4,1],
-"structcobs__decoder.html":[2,23,1,1],
-"structcobs__encoder.html":[2,23,1,0],
+"structcobs__decoder.html":[2,21,1,1],
+"structcobs__encoder.html":[2,21,1,0],
 "structcomp__mcux__acmp__dac__config.html":[3,0,1099],
 "structcomp__mcux__acmp__dac__config.html#a31d46163b5bd50e7da085ede0b15401b":[3,0,1099,3],
 "structcomp__mcux__acmp__dac__config.html#a68003c7de53d9caedf6f2eafebab8092":[3,0,1099,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX318 =
 "structcomp__mcux__acmp__mode__config.html":[3,0,1103],
 "structcomp__mcux__acmp__mode__config.html#a29ea0aa9a9cb6917a439e14e8885bad2":[3,0,1103,2],
 "structcomp__mcux__acmp__mode__config.html#a2dbf53606d7d7768fa257fa7a63eb9fc":[3,0,1103,5],
-"structcomp__mcux__acmp__mode__config.html#a640d6a9458545003da53a2793dbacd17":[3,0,1103,1],
-"structcomp__mcux__acmp__mode__config.html#ab53147aa215e4fa7659fab56ed8562e6":[3,0,1103,3]
+"structcomp__mcux__acmp__mode__config.html#a640d6a9458545003da53a2793dbacd17":[3,0,1103,1]
 };

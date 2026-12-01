@@ -1,5 +1,6 @@
 var NAVTREEINDEX339 =
 {
+"structos__mgmt__bootloader__info__data.html":[2,16,1,0,1,3,1],
 "structos__mgmt__bootloader__info__data.html":[2,16,1,0,3,3,0,1],
 "structos__mgmt__bootloader__info__data.html#a0509ede3b6d0b40c0b93700a738f54cf":[2,16,1,0,1,3,1,3],
 "structos__mgmt__bootloader__info__data.html#a0509ede3b6d0b40c0b93700a738f54cf":[2,16,1,0,3,3,0,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX339 =
 "structpm__notifier.html#ab84353bcc32f4262ea1a34f316d21278":[2,16,18,4,2,1],
 "structpm__notifier.html#ac4e86624ef88da3b9021af43461bdcb3":[2,16,18,4,2,4],
 "structpm__notifier.html#aeb6bcf67d2d4c5342d8d81cea3728ec5":[2,16,18,4,2,2],
-"structpm__policy__event.html":[2,16,18,4,1,2],
-"structpm__policy__latency__request.html":[2,16,18,4,1,1]
+"structpm__policy__event.html":[2,16,18,4,1,2]
 };

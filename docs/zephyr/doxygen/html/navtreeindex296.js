@@ -1,5 +1,6 @@
 var NAVTREEINDEX296 =
 {
+"structauxdisplay__custom__data.html":[2,3,5,4],
 "structauxdisplay__custom__data.html#aa9c3b2af7c07e71e8cc5cd3eae058729":[2,3,5,4,2],
 "structauxdisplay__custom__data.html#ac995ecff9634acbc535a47b37134c6e1":[2,3,5,4,1],
 "structauxdisplay__custom__data.html#acfd41be1569cc43bd09824c5e46b8d51":[2,3,5,4,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX296 =
 "structbt__avrcp__cover__art__ct__cb.html#a5ff5e206b4ace7e9a1c95a7f77a82591":[2,2,2,29,0,2,5],
 "structbt__avrcp__cover__art__ct__cb.html#a763a5bae17a8273b2c472315cdbed153":[2,2,2,29,0,2,0],
 "structbt__avrcp__cover__art__ct__cb.html#a856c77a333c623e42203c62bafd0cb01":[2,2,2,29,0,2,1],
-"structbt__avrcp__cover__art__ct__cb.html#a875ccc914eefb93e0e30228fb7ca6f9a":[2,2,2,29,0,2,4],
-"structbt__avrcp__cover__art__ct__cb.html#a9e3c5f78b0b187ac7a4d14a7af7f8b9d":[2,2,2,29,0,2,6]
+"structbt__avrcp__cover__art__ct__cb.html#a875ccc914eefb93e0e30228fb7ca6f9a":[2,2,2,29,0,2,4]
 };

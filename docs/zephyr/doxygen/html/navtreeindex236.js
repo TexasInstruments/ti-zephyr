@@ -1,5 +1,6 @@
 var NAVTREEINDEX236 =
 {
+"pinctrl-rzg2-common_8h.html#aa9fff44f99e434f31b19ed55462b45d4":[4,0,5,18,32,0,11,58],
 "pinctrl-rzg2-common_8h.html#aaa8265b3c46500752b85644e535692a2":[4,0,5,18,32,0,11,7],
 "pinctrl-rzg2-common_8h.html#ab2912aeb54c92971e0590ff3282e775b":[4,0,5,18,32,0,11,48],
 "pinctrl-rzg2-common_8h.html#ab404c31fb4de4e9c80ffd9cd3d93b7ca":[4,0,5,18,32,0,11,37],
@@ -248,6 +249,5 @@ var NAVTREEINDEX236 =
 "pinctrl-rzv-common_8h.html#ace27a9fee40fcee657b3aff941b3ac6b":[4,0,5,18,32,0,15,100],
 "pinctrl-rzv-common_8h.html#acf9b257ce3e3a66bcfa8d4aca427c0bf":[4,0,5,18,32,0,15,0],
 "pinctrl-rzv-common_8h.html#ad1e144b7c5bf2d735a74f4bf84a58561":[4,0,5,18,32,0,15,91],
-"pinctrl-rzv-common_8h.html#ad2e37f140ebdb92bb4ee94f6a8032737":[4,0,5,18,32,0,15,41],
-"pinctrl-rzv-common_8h.html#ad61d120b88812e3c41a600414f553325":[4,0,5,18,32,0,15,32]
+"pinctrl-rzv-common_8h.html#ad2e37f140ebdb92bb4ee94f6a8032737":[4,0,5,18,32,0,15,41]
 };

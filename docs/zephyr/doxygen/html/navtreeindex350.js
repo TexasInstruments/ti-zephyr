@@ -1,5 +1,6 @@
 var NAVTREEINDEX350 =
 {
+"structusbd__vreq__node.html#a91fe4c5cf5ccad89e81380a332a8f955":[2,2,0,10,1,0],
 "structusbd__vreq__node.html#a976d236a26a47cd17316c8174e2ad04a":[2,2,0,10,1,3],
 "structusbd__vreq__node.html#ae69e3dd3b4cdc7deb1ccdd9d9ebe4ec3":[2,2,0,10,1,2],
 "structusbh__class__api.html":[2,2,0,12,3],
@@ -39,7 +40,7 @@ var NAVTREEINDEX350 =
 "structutsname.html#abe146e9be86c55a25881e6c58ba3ddf0":[3,0,2409,4],
 "structutsname.html#afc4ee8a38fc0d85ac4f8fe1b669c3f74":[3,0,2409,1],
 "structutsname.html#afcc31cc768b481d10c887dcf56d64a1c":[3,0,2409,2],
-"structuuid.html":[2,23,13,0],
+"structuuid.html":[2,21,13,0],
 "structvcpu__info.html":[3,0,2411],
 "structvcpu__info.html#a2f48138d80da05071cbf64a7d334eefe":[3,0,2411,3],
 "structvcpu__info.html#a34f154443856775657a7ce8ef77a7156":[3,0,2411,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX350 =
 "structwdt__timeout__cfg.html#a0a3bcc1a3f2785b44c0196a7d3223aa0":[2,3,75,3,0],
 "structwdt__timeout__cfg.html#a325fe7146a922f5f266537307dba6c63":[2,3,75,3,2],
 "structwdt__timeout__cfg.html#a71aa1ffb4f9937cce8197278cc0c61ee":[2,3,75,3,1],
-"structwdt__timeout__cfg.html#a7942c675aacd228e38ea3cde383aab41":[2,3,75,3,3],
-"structwdt__window.html":[2,3,75,2]
+"structwdt__timeout__cfg.html#a7942c675aacd228e38ea3cde383aab41":[2,3,75,3,3]
 };

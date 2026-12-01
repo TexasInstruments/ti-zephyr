@@ -1,5 +1,6 @@
 var NAVTREEINDEX125 =
 {
+"group__mcumgr__enum__mgmt.html#ga03edf25ed33ccdf00b0a21ee574e1b4d":[2,16,1,0,3,0,2],
 "group__mcumgr__enum__mgmt.html#ga5b08e51b1e32c27da5597fab4f68f94e":[2,16,1,0,3,0,4],
 "group__mcumgr__enum__mgmt.html#ga9b6c5a3021a30f8f6a83694ff9a07bf4":[2,16,1,0,3,0,3],
 "group__mcumgr__enum__mgmt.html#gab16f2823b9bb4140a2fc336af5d16d2b":[2,16,1,0,3,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX125 =
 "group__mcumgr__transport.html":[2,16,1,0,0],
 "group__mcumgr__transport__bt.html":[2,16,1,0,0,2],
 "group__mcumgr__transport__bt.html#ga35a151d8a3e9fb6f5e2e355c0c23f17c":[2,16,1,0,0,2,4],
-"group__mcumgr__transport__bt.html#ga3f75f06a2f437008ecbe87474971a4ec":[2,16,1,0,0,2,2],
-"group__mcumgr__transport__bt.html#ga8f52f0fda08b308dd7f1272b5ce5ba84":[2,16,1,0,0,2,5]
+"group__mcumgr__transport__bt.html#ga3f75f06a2f437008ecbe87474971a4ec":[2,16,1,0,0,2,2]
 };

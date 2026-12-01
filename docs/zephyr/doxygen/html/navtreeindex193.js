@@ -1,5 +1,6 @@
 var NAVTREEINDEX193 =
 {
+"mfd_2max31790_8h.html#a3483de4d41712dcefb96f4ce3c4edb0e":[4,0,5,16,29,8,25],
 "mfd_2max31790_8h.html#a424bfe56954395beb60beb1d67d7ae8f":[4,0,5,16,29,8,20],
 "mfd_2max31790_8h.html#a49f9da4e5e7756385a36562d03d1cf59":[4,0,5,16,29,8,26],
 "mfd_2max31790_8h.html#a4ce5f929c130ff08fa1d898501b8e003":[4,0,5,16,29,8,35],
@@ -248,6 +249,5 @@ var NAVTREEINDEX193 =
 "microchip-xec-gpio_8h.html#a967f91e5988e3bfceca1a30a5c49d57d":[4,0,5,18,14,19,11],
 "microchip-xec-gpio_8h.html#a96a74b9c8017a426b6cdb6fc13be0698":[4,0,5,18,14,19,119],
 "microchip-xec-gpio_8h.html#a973028ac061f6e4d165bb31e3dfcd885":[4,0,5,18,14,19,24],
-"microchip-xec-gpio_8h.html#a988e250d5022d88189bfc15208fa92a0":[4,0,5,18,14,19,38],
-"microchip-xec-gpio_8h.html#a98b7317c7d523db4627a2de0560cdeca":[4,0,5,18,14,19,5]
+"microchip-xec-gpio_8h.html#a988e250d5022d88189bfc15208fa92a0":[4,0,5,18,14,19,38]
 };

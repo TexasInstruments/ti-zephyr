@@ -1,5 +1,6 @@
 var NAVTREEINDEX324 =
 {
+"structflash__ra__cf__block__map.html#abcbb9236f45d28a4c00b65f2a836b506":[2,3,28,1,5,1,74],
 "structflash__ra__cf__block__map.html#abfcb1a394afba0f928a752514b53bf16":[2,3,28,1,5,1,102],
 "structflash__ra__cf__block__map.html#ac0a4b33efd9c4bf4ddf705000a566830":[2,3,28,1,5,1,1],
 "structflash__ra__cf__block__map.html#ac6f2969063187429f296f00ddee15dc5":[2,3,28,1,5,1,34],
@@ -248,6 +249,5 @@ var NAVTREEINDEX324 =
 "structgnss__time.html#a4daa514f38a7b7d88bf49cb5d664b2ac":[2,3,31,3,0],
 "structgnss__time.html#a5c8a280736741d8d07dacba30d48ed6f":[2,3,31,3,1],
 "structgnss__time.html#a766744149009588f83cca930ef53ff10":[2,3,31,3,5],
-"structgnttab__map__grant__ref.html":[3,0,1312],
-"structgnttab__map__grant__ref.html#a0db5af518a433b4441729019e65e1e3d":[3,0,1312,2]
+"structgnttab__map__grant__ref.html":[3,0,1312]
 };

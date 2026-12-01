@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"group__cpu__load.html#gabc95920fb1a666b1496618cf5afbfbff":[2,16,0,2,3],
 "group__cpu__load.html#gaec80c70d8dd6ea130edde48618ed2463":[2,16,0,2,1],
 "group__cpu__load.html#gaf44501a292aeef7749b68c706b34119f":[2,16,0,2,2],
 "group__crc.html":[2,16,27,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "group__dai__interface.html#gga3fa4c114ad6a3dd6a6015b6ab3d119a2a3235bf6888b65c9c6e3a0d2f95fc0758":[2,3,18,11,5],
 "group__dai__interface.html#gga3fa4c114ad6a3dd6a6015b6ab3d119a2a6ffdc334c0f64feeb95297293f747bc3":[2,3,18,11,3],
 "group__dai__interface.html#gga3fa4c114ad6a3dd6a6015b6ab3d119a2a9ed5273ee9ea0761ccf9cbc7f7295a3f":[2,3,18,11,1],
-"group__dai__interface.html#gga3fa4c114ad6a3dd6a6015b6ab3d119a2adf515857c95ea685a32bf18c0ebb9af2":[2,3,18,11,0],
-"group__dai__interface.html#gga3fa4c114ad6a3dd6a6015b6ab3d119a2aea1fd67c47f7d8d7e3ca18b2f2e806a0":[2,3,18,11,4]
+"group__dai__interface.html#gga3fa4c114ad6a3dd6a6015b6ab3d119a2adf515857c95ea685a32bf18c0ebb9af2":[2,3,18,11,0]
 };

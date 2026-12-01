@@ -1,5 +1,6 @@
 var NAVTREEINDEX344 =
 {
+"structshell__log__backend__control__block.html#a244df3aac60b84d1e5ef7bbdc360c807":[3,0,2171,1],
 "structshell__log__backend__control__block.html#abade26ad804e1f890f33e26290e10ea2":[3,0,2171,0],
 "structshell__log__backend__msg.html":[3,0,2172],
 "structshell__log__backend__msg.html#a5384e4abed0cc4f7799eb957da4d47c5":[3,0,2172,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX344 =
 "structsip__svc__request.html#a3b41176de28f042510d5ca5fc9c4678e":[3,0,2206,1],
 "structsip__svc__request.html#a67c7626f24035b9cdfef24193e2442c6":[3,0,2206,5],
 "structsip__svc__request.html#a6cd5c3cf895daad0c600544a903f2eb8":[3,0,2206,3],
-"structsip__svc__request.html#a8d827ae174a2b8f11b50c7e6f31c3708":[3,0,2206,4],
-"structsip__svc__request.html#a95e4d0bb03bfca90ea78fc19c581ef7f":[3,0,2206,0]
+"structsip__svc__request.html#a8d827ae174a2b8f11b50c7e6f31c3708":[3,0,2206,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX298 =
 {
+"structbt__avrcp__tg__cb.html#ae5a45a624cf6d9224aca975260e954c8":[2,2,2,29,53,14],
 "structbt__avrcp__tg__cb.html#af07da9dc841518013c6f6a1796f957f1":[2,2,2,29,53,20],
 "structbt__avrcp__unit__info__rsp.html":[2,2,2,29,1],
 "structbt__avrcp__unit__info__rsp.html#a0225755bf457bc6d4046d8172af49217":[2,2,2,29,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX298 =
 "structbt__bip__client__cb.html#a3ead32fbbe46d4ec0e73d0a840dc30b0":[2,2,2,30,5,16],
 "structbt__bip__client__cb.html#a3f6e8efdbdee62d23532bff52850ddb3":[2,2,2,30,5,4],
 "structbt__bip__client__cb.html#a5bb82c50c8e535457c17726e6133b4ef":[2,2,2,30,5,2],
-"structbt__bip__client__cb.html#a6ad152e72050d05eb8b47ba00237b6c4":[2,2,2,30,5,17],
-"structbt__bip__client__cb.html#a7228b45ce57155f308d6a9b983074997":[2,2,2,30,5,18]
+"structbt__bip__client__cb.html#a6ad152e72050d05eb8b47ba00237b6c4":[2,2,2,30,5,17]
 };

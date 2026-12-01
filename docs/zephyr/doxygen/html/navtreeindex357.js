@@ -1,5 +1,6 @@
 var NAVTREEINDEX357 =
 {
+"tcpci_8h.html#a601725f09f99ac7f8c015ba6259b6308":[4,0,5,61,0,36],
 "tcpci_8h.html#a6082284d3bbe7a6be544bcd2d0287aa1":[4,0,5,61,0,67],
 "tcpci_8h.html#a6204b3b3f8df72131d2bd1fef0be7261":[4,0,5,61,0,163],
 "tcpci_8h.html#a63e57b4638e0a221cc1a5d0ad0c5daf9":[4,0,5,61,0,252],
@@ -248,6 +249,5 @@ var NAVTREEINDEX357 =
 "ti-cc13xx-cc26xx-gpio_8h.html#a7fd876bbceee04263d760146333d3b56":[4,0,5,18,14,43,0],
 "ti-cc13xx-cc26xx-gpio_8h_source.html":[4,0,5,18,14,43],
 "ti-cc27xx-i2s_8h.html":[4,0,5,18,16,0],
-"ti-cc27xx-i2s_8h.html#a10c425d12b2031abf5b63b099d2a4cc9":[4,0,5,18,16,0,3],
-"ti-cc27xx-i2s_8h.html#a1e16d6e0b3f475b6f46274d54e7eaa3c":[4,0,5,18,16,0,8]
+"ti-cc27xx-i2s_8h.html#a10c425d12b2031abf5b63b099d2a4cc9":[4,0,5,18,16,0,3]
 };

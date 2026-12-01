@@ -1,5 +1,6 @@
 var NAVTREEINDEX267 =
 {
+"renesas__rzv__clock_8h.html#a55ab8413b73bfe6a7de0b5eef4c9575f":[4,0,5,18,4,84,46],
 "renesas__rzv__clock_8h.html#a566a4e447745ff7d5ed3b4d0dd0fa666":[4,0,5,18,4,84,24],
 "renesas__rzv__clock_8h.html#a622f3e70a5fe08a61474322492130319":[4,0,5,18,4,84,33],
 "renesas__rzv__clock_8h.html#a637295af9157f6757bed145911ca2a3a":[4,0,5,18,4,84,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX267 =
 "rp2040__reset_8h.html#a832e0aabb3bdca804e610e2386c9f835":[4,0,5,18,39,23,23],
 "rp2040__reset_8h.html#a8d9aed2655b0d64f8b33bfe49fa41570":[4,0,5,18,39,23,1],
 "rp2040__reset_8h.html#a93dd0019f4744adff5718bcfdd3e527c":[4,0,5,18,39,23,15],
-"rp2040__reset_8h.html#a99b09965f0053aefad10961d95dac77c":[4,0,5,18,39,23,2],
-"rp2040__reset_8h.html#abac5947197d81eb0dfb2e4490b191ff1":[4,0,5,18,39,23,0]
+"rp2040__reset_8h.html#a99b09965f0053aefad10961d95dac77c":[4,0,5,18,39,23,2]
 };

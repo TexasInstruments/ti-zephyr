@@ -1,5 +1,6 @@
 var NAVTREEINDEX311 =
 {
+"structbt__hfp__hf__cb.html#afdf28b8d8f9598ee2f6fa826aba4fbba":[2,2,2,33,1,6],
 "structbt__hfp__hf__current__call.html":[2,2,2,33,0],
 "structbt__hfp__hf__current__call.html#a69968974df79327c5dabd58f1804df2e":[2,2,2,33,0,0],
 "structbt__hfp__hf__current__call.html#a6cefa6a215650f8380a54cda44ce5f19":[2,2,2,33,0,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX311 =
 "structbt__l2cap__server.html":[2,2,2,46,9],
 "structbt__l2cap__server.html#a07925dda8566ee7518b1809725e1b110":[2,2,2,46,9,2],
 "structbt__l2cap__server.html#a76b478140d6a57038eb389eac91442c0":[2,2,2,46,9,1],
-"structbt__l2cap__server.html#a9f082abf679a397264a7b51fa4400852":[2,2,2,46,9,3],
-"structbt__l2cap__server.html#ad31a1908f7dc733f9497164ccabba2af":[2,2,2,46,9,0]
+"structbt__l2cap__server.html#a9f082abf679a397264a7b51fa4400852":[2,2,2,46,9,3]
 };

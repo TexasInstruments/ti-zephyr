@@ -1,5 +1,6 @@
 var NAVTREEINDEX274 =
 {
+"rts5817__pinctrl_8h.html#ada97ecb5a1d5a96d284ab3a8504fe5a0":[4,0,5,18,32,73,44],
 "rts5817__pinctrl_8h.html#adaac95e264f8e1731088778ebd2785c9":[4,0,5,18,32,73,55],
 "rts5817__pinctrl_8h.html#ae051a3e37c4f9221ee582830b6a80227":[4,0,5,18,32,73,12],
 "rts5817__pinctrl_8h.html#ae613d7ae922cdda329e394247acfcedf":[4,0,5,18,32,73,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX274 =
 "rts5912__clock_8h.html#aabc957e7abaaa839cce5aa1bf746a904":[4,0,5,18,4,91,285],
 "rts5912__clock_8h.html#aac6daa9bbff0e8bae9d5f3e7c053daac":[4,0,5,18,4,91,20],
 "rts5912__clock_8h.html#aafb98c01f008dd4f4306aa1d0428f249":[4,0,5,18,4,91,126],
-"rts5912__clock_8h.html#ab01dd898b26198ef80c19fa47c3b5fd5":[4,0,5,18,4,91,39],
-"rts5912__clock_8h.html#ab03c840314363cd437339b27f90e5a82":[4,0,5,18,4,91,203]
+"rts5912__clock_8h.html#ab01dd898b26198ef80c19fa47c3b5fd5":[4,0,5,18,4,91,39]
 };

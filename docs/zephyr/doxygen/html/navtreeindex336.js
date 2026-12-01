@@ -1,5 +1,6 @@
 var NAVTREEINDEX336 =
 {
+"structnet__buf__pool.html#a3fdf83b4c0b5acefbb761da285791ad2":[2,16,17,3,5],
 "structnet__buf__pool.html#a4718ecec19d7e2ccaf04b6ff61120975":[2,16,17,3,6],
 "structnet__buf__pool.html#a55b57f4f573c7e752c3ccf2f92f25626":[2,16,17,3,1],
 "structnet__buf__pool.html#a617bd8f77e55481d97183da8c0c62cc5":[2,16,17,3,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX336 =
 "structnet__mgmt__event__callback.html#a7403d98fe528c492a4b1b449b43c10d3":[2,2,7,45,8,4],
 "structnet__mgmt__event__callback.html#a99e3174c1052488877b3db6349de61e8":[2,2,7,45,8,0],
 "structnet__mgmt__event__callback.html#ada57aabc8acc3e9be93fb2726321f1b2":[2,2,7,45,8,1],
-"structnet__mgmt__msghdr.html":[2,2,7,62,0],
-"structnet__mgmt__msghdr.html#a09e1bc6f985b8fcc3397aa447b1d8e94":[2,2,7,62,0,0]
+"structnet__mgmt__msghdr.html":[2,2,7,62,0]
 };

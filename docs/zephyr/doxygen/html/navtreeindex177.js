@@ -1,5 +1,6 @@
 var NAVTREEINDEX177 =
 {
+"intel__socfpga__reset_8h.html#abacded7d156188a657baccef36dc8352":[4,0,5,18,39,11,102],
 "intel__socfpga__reset_8h.html#abc19e710d19fa723ed961d603c0ee481":[4,0,5,18,39,11,91],
 "intel__socfpga__reset_8h.html#abfb876a63a51e4af7c3e41595c49f95e":[4,0,5,18,39,11,78],
 "intel__socfpga__reset_8h.html#ac33b56c9e2df3e00e926f0f61fa54790":[4,0,5,18,39,11,75],
@@ -248,6 +249,5 @@ var NAVTREEINDEX177 =
 "ism330dhcx_8h.html#a1b177f90f4b9fb03303891a604374ead":[4,0,5,18,40,19,6],
 "ism330dhcx_8h.html#a3ebda7f972a93b3983e6b999424a101c":[4,0,5,18,40,19,4],
 "ism330dhcx_8h.html#a67a0d381f9856c2b13de67c2e75393d9":[4,0,5,18,40,19,3],
-"ism330dhcx_8h.html#a7af183f35760d8e5846f27ba6772a8de":[4,0,5,18,40,19,0],
-"ism330dhcx_8h.html#a841dc019b9d82260918954574732f2e2":[4,0,5,18,40,19,7]
+"ism330dhcx_8h.html#a7af183f35760d8e5846f27ba6772a8de":[4,0,5,18,40,19,0]
 };

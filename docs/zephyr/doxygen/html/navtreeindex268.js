@@ -1,5 +1,6 @@
 var NAVTREEINDEX268 =
 {
+"rp2040__reset_8h.html#abac5947197d81eb0dfb2e4490b191ff1":[4,0,5,18,39,23,0],
 "rp2040__reset_8h.html#acf3cd72b20163e803165f8950b343fdc":[4,0,5,18,39,23,24],
 "rp2040__reset_8h.html#ad6664574a797fa6a2aeabb63755bcb7e":[4,0,5,18,39,23,12],
 "rp2040__reset_8h.html#adc3511168398819c01afba241f866fb3":[4,0,5,18,39,23,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX268 =
 "rpi-pico-pinctrl-common_8h.html#a77866140a8312d66f413b62aa227f12d":[4,0,5,18,32,66,37],
 "rpi-pico-pinctrl-common_8h.html#a7c6c38dc56f295c72e32f3f24e5ede54":[4,0,5,18,32,66,147],
 "rpi-pico-pinctrl-common_8h.html#a7c79ac48e47448326a391f06958e881c":[4,0,5,18,32,66,114],
-"rpi-pico-pinctrl-common_8h.html#a7cde6cc86d718356349dc5270c3155c1":[4,0,5,18,32,66,241],
-"rpi-pico-pinctrl-common_8h.html#a7ceaae716d415c0f61f73fbe56d0381f":[4,0,5,18,32,66,46]
+"rpi-pico-pinctrl-common_8h.html#a7cde6cc86d718356349dc5270c3155c1":[4,0,5,18,32,66,241]
 };

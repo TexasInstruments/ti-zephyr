@@ -1,5 +1,6 @@
 var NAVTREEINDEX319 =
 {
+"structcomp__mcux__acmp__mode__config.html#ab53147aa215e4fa7659fab56ed8562e6":[3,0,1103,3],
 "structcomp__mcux__acmp__mode__config.html#ada307019451f3d5f84c96e28aa7b9f1e":[3,0,1103,0],
 "structcomp__mcux__acmp__mode__config.html#ada67419325548375d8614b12381a5a53":[3,0,1103,4],
 "structcomp__nrf__comp__diff__config.html":[3,0,1104],
@@ -248,6 +249,5 @@ var NAVTREEINDEX319 =
 "structdfu__runtime__descriptor.html#aa8d5f353530adf846b14e88c97095a50":[3,0,1146,3],
 "structdfu__runtime__descriptor.html#adaf32d218daf9fc74a6639845355cd9b":[3,0,1146,4],
 "structdirent.html":[3,0,1147],
-"structdirent.html#a493ff210982a02728c1b177139bfdb47":[3,0,1147,1],
-"structdirent.html#ae4afde6b22d291bf27193ad4fe20b0bf":[3,0,1147,0]
+"structdirent.html#a493ff210982a02728c1b177139bfdb47":[3,0,1147,1]
 };

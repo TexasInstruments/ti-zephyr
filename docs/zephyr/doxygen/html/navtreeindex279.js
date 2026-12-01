@@ -1,5 +1,6 @@
 var NAVTREEINDEX279 =
 {
+"sf32lb-dma-config_8h.html#afa1686a35d73e60d00fb4df3282c5863":[4,0,5,18,10,23,2],
 "sf32lb-dma-config_8h_source.html":[4,0,5,18,10,23],
 "sf32lb52x-clocks_8h.html":[4,0,5,18,4,95],
 "sf32lb52x-clocks_8h.html#a0011b9818e9da8c50d71af12a5d8f30d":[4,0,5,18,4,95,31],
@@ -248,6 +249,5 @@ var NAVTREEINDEX279 =
 "shell__types_8h.html#a6dcf569be711db32286fb1ef2dcf36d2aab87d1e19b4d687eb1fee07c73a33bd4":[4,0,5,51,12,3,9],
 "shell__types_8h.html#a6dcf569be711db32286fb1ef2dcf36d2ac6fce9bc89ceb0043697b26cca380c8a":[4,0,5,51,12,3,2],
 "shell__types_8h.html#a6dcf569be711db32286fb1ef2dcf36d2ace5b01755eec4567f0dc65e48143e33d":[4,0,5,51,12,3,4],
-"shell__types_8h.html#a6dcf569be711db32286fb1ef2dcf36d2adb8fbc39eddceb95f523eed8d5c5bf7d":[4,0,5,51,12,3,3],
-"shell__types_8h_source.html":[4,0,5,51,12]
+"shell__types_8h.html#a6dcf569be711db32286fb1ef2dcf36d2adb8fbc39eddceb95f523eed8d5c5bf7d":[4,0,5,51,12,3,3]
 };

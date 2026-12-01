@@ -1,5 +1,6 @@
 var NAVTREEINDEX352 =
 {
+"structwifi__scan__params.html#a8e7a37ccda8de635e7b7066d7943e814":[2,2,7,71,5,3],
 "structwifi__scan__params.html#aa5ddbd6bc97b7598288d4b0d38521681":[2,2,7,71,5,0],
 "structwifi__scan__params.html#aac11ee8e0ec8a4fa24668f4820bd1a12":[2,2,7,71,5,6],
 "structwifi__scan__result.html":[2,2,7,71,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX352 =
 "structxen__dm__op__track__dirty__vram.html#a970924a1de0653b768565a141557e155":[3,0,2514,0],
 "structxen__dm__op__track__dirty__vram.html#ad625bb412eb4e89006830d071da5657f":[3,0,2514,1],
 "structxen__domctl.html":[3,0,2515],
-"structxen__domctl.html#a07d169fc24c634686e986b9dc2ed0079":[3,0,2515,2],
-"structxen__domctl.html#a111bee61edfc780955a58994fb3ba060":[3,0,2515,5]
+"structxen__domctl.html#a07d169fc24c634686e986b9dc2ed0079":[3,0,2515,2]
 };

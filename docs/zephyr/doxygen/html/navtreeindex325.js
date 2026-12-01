@@ -1,5 +1,6 @@
 var NAVTREEINDEX325 =
 {
+"structgnttab__map__grant__ref.html#a0db5af518a433b4441729019e65e1e3d":[3,0,1312,2],
 "structgnttab__map__grant__ref.html#a14efe928545333fb0f3544cdf98dc0ab":[3,0,1312,1],
 "structgnttab__map__grant__ref.html#a2c811c2986d6d7d5236a261c50c3492c":[3,0,1312,4],
 "structgnttab__map__grant__ref.html#a6c0ce65e16e117c0678d635a2ee1d3f0":[3,0,1312,3],
@@ -135,12 +136,12 @@ var NAVTREEINDEX325 =
 "structhash__pkt.html#ab5b3ffd87a11ce3838178b2e652d49b9":[2,16,8,1,1,0],
 "structhash__pkt.html#ac86c2221c6ebe7c3e568c6d72b91ff43":[2,16,8,1,1,3],
 "structhash__pkt.html#ae61b4e2101c820f89ddb6fba547dcc7a":[2,16,8,1,1,1],
-"structhawkbit__runtime__config.html":[2,22,3,1,0],
-"structhawkbit__runtime__config.html#a1fb0307aaeb6107428ae279108057af3":[2,22,3,1,0,4],
-"structhawkbit__runtime__config.html#a33343e076372adca50c1bab528881565":[2,22,3,1,0,3],
-"structhawkbit__runtime__config.html#a3efc42d340461934b96a55ec6d5b91d2":[2,22,3,1,0,2],
-"structhawkbit__runtime__config.html#a519e5dbc87d0b472b87cb3dbf01a7807":[2,22,3,1,0,0],
-"structhawkbit__runtime__config.html#aee3966a3387498d726ca960663b0b291":[2,22,3,1,0,1],
+"structhawkbit__runtime__config.html":[2,20,3,1,0],
+"structhawkbit__runtime__config.html#a1fb0307aaeb6107428ae279108057af3":[2,20,3,1,0,4],
+"structhawkbit__runtime__config.html#a33343e076372adca50c1bab528881565":[2,20,3,1,0,3],
+"structhawkbit__runtime__config.html#a3efc42d340461934b96a55ec6d5b91d2":[2,20,3,1,0,2],
+"structhawkbit__runtime__config.html#a519e5dbc87d0b472b87cb3dbf01a7807":[2,20,3,1,0,0],
+"structhawkbit__runtime__config.html#aee3966a3387498d726ca960663b0b291":[2,20,3,1,0,1],
 "structhci__cp__le__conn__update.html":[3,0,1338],
 "structhci__cp__le__conn__update.html#a3ae86fccacf462463fe520eb1e06fa62":[3,0,1338,5],
 "structhci__cp__le__conn__update.html#a401169ccc5dbf6cf0abd6154738f00dc":[3,0,1338,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX325 =
 "structhttp__client__ctx.html#a4ae7f83d0e28944a2bcc858d096cb620":[2,2,7,25,12,9],
 "structhttp__client__ctx.html#a4d91f65c886527e68c1251b7eb0f3847":[2,2,7,25,12,20],
 "structhttp__client__ctx.html#a4fb9cbcf7c631ccf2625c8625a484b49":[2,2,7,25,12,15],
-"structhttp__client__ctx.html#a56f376d84aadb40a914b1f52e1216cc6":[2,2,7,25,12,28],
-"structhttp__client__ctx.html#a62c8f1d67b941a1e4cdc61b3a7aa9ffd":[2,2,7,25,12,24]
+"structhttp__client__ctx.html#a56f376d84aadb40a914b1f52e1216cc6":[2,2,7,25,12,28]
 };

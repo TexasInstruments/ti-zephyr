@@ -1,5 +1,6 @@
 var NAVTREEINDEX99 =
 {
+"group__dai__interface.html#gga3fa4c114ad6a3dd6a6015b6ab3d119a2aea1fd67c47f7d8d7e3ca18b2f2e806a0":[2,3,18,11,4],
 "group__dai__interface.html#gga840116b8b56fd0263a17791e7156975da347440e41adadd2b6a91076f53abe2e3":[2,3,18,9,0],
 "group__dai__interface.html#gga840116b8b56fd0263a17791e7156975da4baee3a3ab87e540b5f4caf26e8d8c4b":[2,3,18,9,2],
 "group__dai__interface.html#gga840116b8b56fd0263a17791e7156975da9f8f99d63e607d9603f54d535bd89f84":[2,3,18,9,3],
@@ -43,7 +44,7 @@ var NAVTREEINDEX99 =
 "group__dap__link__interface.html#ga6748c204c222c52155263592713e2291":[2,3,3,3],
 "group__dap__link__interface.html#gaa2057dca6fdac21d4fe7dd919c37af1b":[2,3,3,5],
 "group__dap__link__interface.html#gaebd8b888c2befaa8674247850f040145":[2,3,3,4],
-"group__datastructure__apis.html":[2,23,0],
+"group__datastructure__apis.html":[2,21,0],
 "group__debug.html":[2,16,0],
 "group__demand__paging.html":[2,14,24,0],
 "group__demux__interface.html":[2,3,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX99 =
 "group__devicetree-generic-exist.html#ga3b769d8105c7679e1d0575a1e7f1f653":[2,5,8,9],
 "group__devicetree-generic-exist.html#ga45c268d7f0d604a72dc0bcf5cd0733b0":[2,5,8,11],
 "group__devicetree-generic-exist.html#ga6a3e848e0851897a2e346562925e9581":[2,5,8,2],
-"group__devicetree-generic-exist.html#ga84462a6c20b611984f476ab28b51ee61":[2,5,8,16],
-"group__devicetree-generic-exist.html#ga892a725b14d3e7c67b36e6d687808ae1":[2,5,8,13]
+"group__devicetree-generic-exist.html#ga84462a6c20b611984f476ab28b51ee61":[2,5,8,16]
 };

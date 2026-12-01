@@ -1,6 +1,7 @@
 var group__clock__control__interface =
 [
     [ "Devicetree Clocks API", "group__devicetree-clocks.html", "group__devicetree-clocks" ],
+    [ "Device-specific Clock Control API extensions", "group__clock__control__interface__ext.html", "group__clock__control__interface__ext" ],
     [ "Clock Control Driver Backend API", "group__clock__control__interface__backend.html", "group__clock__control__interface__backend" ],
     [ "LiteX Clock Control driver interface", "group__clock__control__litex__interface.html", "group__clock__control__litex__interface" ],
     [ "Clock Control (SF32LB specifics)", "group__clock__control__sf32lb.html", "group__clock__control__sf32lb" ],

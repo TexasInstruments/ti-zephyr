@@ -1,5 +1,6 @@
 var NAVTREEINDEX355 =
 {
+"sy1xx-pinctrl_8h.html#ac6fa6736e2d16b2a8f7fdebb335b5105":[4,0,5,18,32,86,4],
 "sy1xx-pinctrl_8h.html#ac7d17056cdeceb0e829ad72a06ef9d09":[4,0,5,18,32,86,38],
 "sy1xx-pinctrl_8h.html#ad75005e085a8960d58f6d092b36a3457":[4,0,5,18,32,86,21],
 "sy1xx-pinctrl_8h.html#adc483e38c6c02d891a22b9bf84935b56":[4,0,5,18,32,86,42],
@@ -248,6 +249,5 @@ var NAVTREEINDEX355 =
 "sys__bitops_8h.html#accf2bc65402198dda9d43ccd788163c6":[4,0,5,2,3,6,9],
 "sys__bitops_8h.html#ad82b2448d5695f2f8ea4fc03bdb761f1":[4,0,5,2,3,6,0],
 "sys__bitops_8h.html#aed49e233b8996739c7c7cefcfee7aada":[4,0,5,2,3,6,8],
-"sys__bitops_8h_source.html":[4,0,5,2,3,6],
-"sys__clock_8h.html":[4,0,5,88]
+"sys__bitops_8h_source.html":[4,0,5,2,3,6]
 };

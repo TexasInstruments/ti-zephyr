@@ -1,5 +1,6 @@
 var NAVTREEINDEX351 =
 {
+"structwdt__window.html":[2,3,75,2],
 "structwdt__window.html#a21195de2e42f9a183a1aba0fb0732572":[2,3,75,2,0],
 "structwdt__window.html#a4e5be19373804f900aa9c1d925f0aace":[2,3,75,2,1],
 "structwebsocket__request.html":[2,2,7,70,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX351 =
 "structwifi__scan__params.html#a12d5dea7d8fa8ad03ac2366720c46243":[2,2,7,71,5,4],
 "structwifi__scan__params.html#a2453a75c23e04e3572559c0e7199c1b4":[2,2,7,71,5,2],
 "structwifi__scan__params.html#a645acc54603cd4692527c1a028933078":[2,2,7,71,5,5],
-"structwifi__scan__params.html#a6b571d960ed9d7419e31530e5fb6f97a":[2,2,7,71,5,1],
-"structwifi__scan__params.html#a8e7a37ccda8de635e7b7066d7943e814":[2,2,7,71,5,3]
+"structwifi__scan__params.html#a6b571d960ed9d7419e31530e5fb6f97a":[2,2,7,71,5,1]
 };

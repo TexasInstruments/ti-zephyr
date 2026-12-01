@@ -1,5 +1,6 @@
 var NAVTREEINDEX195 =
 {
+"modem_2backend_2tty_8h.html#a507f79d94144e3e4a75ec7fed1501f80":[4,0,5,36,1,0,2],
 "modem_2backend_2tty_8h_source.html":[4,0,5,36,1,0],
 "modem_2backend_2uart_8h.html":[4,0,5,36,1,1],
 "modem_2backend_2uart_8h.html#a7f7550ddcf3a7ea1493c788b635862ba":[4,0,5,36,1,1,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX195 =
 "modules_2openthread_2include_2openthread_8h.html#a558165d2e49e9335649c94ac0be53392":[4,0,3,0,0,0,7],
 "modules_2openthread_2include_2openthread_8h.html#a76aff0a483b1462707f80de5185b17e4":[4,0,3,0,0,0,8],
 "modules_2openthread_2include_2openthread_8h.html#a8f95392e11afa85e9bd80569c1793e76":[4,0,3,0,0,0,1],
-"modules_2openthread_2include_2openthread_8h.html#a9499c4c69a0094f0b7ef803ac05fb19a":[4,0,3,0,0,0,13],
-"modules_2openthread_2include_2openthread_8h.html#ab5669622dfd83d3a5175fa47325dade3":[4,0,3,0,0,0,5]
+"modules_2openthread_2include_2openthread_8h.html#a9499c4c69a0094f0b7ef803ac05fb19a":[4,0,3,0,0,0,13]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX101 =
 {
+"group__devicetree-interrupts-prop.html#ga061a34529fb2bbac9fe8615056d71ea4":[2,5,5,8],
 "group__devicetree-interrupts-prop.html#ga11d2680614de65fd8cb4a3909e93e9c9":[2,5,5,7],
 "group__devicetree-interrupts-prop.html#ga1c757ff5e4d15f1b3020b30f72c0dd5d":[2,5,5,6],
 "group__devicetree-interrupts-prop.html#ga238a290dc6cea9479104ff8f95de1c4c":[2,5,5,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX101 =
 "group__devicetree-pwms.html#gad871b89fd1b2d62aae84dc35a0819032":[2,5,29,3],
 "group__devicetree-pwms.html#gae66d3e710496bff9789996ddb72e1ebe":[2,3,56,0,8],
 "group__devicetree-pwms.html#gae66d3e710496bff9789996ddb72e1ebe":[2,5,29,8],
-"group__devicetree-pwms.html#gaeb0a10ad37fdfd3dcc75bd379908acdc":[2,3,56,0,18],
-"group__devicetree-pwms.html#gaeb0a10ad37fdfd3dcc75bd379908acdc":[2,5,29,18]
+"group__devicetree-pwms.html#gaeb0a10ad37fdfd3dcc75bd379908acdc":[2,3,56,0,18]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX338 =
 {
+"structnet__timeout.html#a05142cac2404dc31bf068a439ed309e1":[2,2,7,51,0,2],
 "structnet__timeout.html#a35b1f793d3f1432123093ca48220426b":[2,2,7,51,0,3],
 "structnet__timeout.html#aad22be1aa3cdc73fbb14a436fc778282":[2,2,7,51,0,0],
 "structnet__timeout.html#af4cdf7a22fea4da9bb68105850c2f1ad":[2,2,7,51,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX338 =
 "structopenthread__state__changed__cb.html":[2,2,6,3,0],
 "structopenthread__state__changed__cb.html#a362bd80c0be9bc5d5fb27a8912c91b8b":[2,2,6,3,0,0],
 "structopenthread__state__changed__cb.html#a79ddff2e80e29fd5f931c81902d4b740":[2,2,6,3,0,1],
-"structopenthread__state__changed__cb.html#afdcd1fd3a9604bfe7754a66d5e446745":[2,2,6,3,0,2],
-"structos__mgmt__bootloader__info__data.html":[2,16,1,0,1,3,1]
+"structopenthread__state__changed__cb.html#afdcd1fd3a9604bfe7754a66d5e446745":[2,2,6,3,0,2]
 };

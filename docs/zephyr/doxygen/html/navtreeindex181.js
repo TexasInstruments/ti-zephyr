@@ -1,5 +1,6 @@
 var NAVTREEINDEX181 =
 {
+"lis2du12_8h.html#a421b54616308f44cd796b4553ccbd93d":[4,0,5,18,40,27,5],
 "lis2du12_8h.html#a5b1ec0132ce400ce9207b100a1926687":[4,0,5,18,40,27,16],
 "lis2du12_8h.html#a64606f40cd014eae9d89c929168c5e0f":[4,0,5,18,40,27,9],
 "lis2du12_8h.html#aa728d2f438efffdcd6eb607efa5db714":[4,0,5,18,40,27,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX181 =
 "log__frontend__stmesp__demux_8h_source.html":[4,0,5,29,13],
 "log__instance_8h.html":[4,0,5,29,14],
 "log__instance_8h.html#a224e4a75dca6d1b363ef49e96730dcfd":[4,0,5,29,14,3],
-"log__instance_8h.html#a7389934373419d74129407ffba7ea3e3":[4,0,5,29,14,4],
-"log__instance_8h.html#a88d644c0d8e7b8985a37dca7f467ad9b":[4,0,5,29,14,6]
+"log__instance_8h.html#a7389934373419d74129407ffba7ea3e3":[4,0,5,29,14,4]
 };

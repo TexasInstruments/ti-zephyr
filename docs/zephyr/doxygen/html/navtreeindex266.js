@@ -1,5 +1,6 @@
 var NAVTREEINDEX266 =
 {
+"renesas__rz__pwm_8h_source.html":[4,0,5,18,34,5],
 "renesas__rza2m__clock_8h.html":[4,0,5,18,4,80],
 "renesas__rza2m__clock_8h.html#a010acbedd3ee21d7ebe19ec2390f854b":[4,0,5,18,4,80,10],
 "renesas__rza2m__clock_8h.html#a019467d06f81cb91987afe816707c4e0":[4,0,5,18,4,80,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX266 =
 "renesas__rzv__clock_8h.html#a4854f76eb8144726dcc49da30bb49494":[4,0,5,18,4,84,38],
 "renesas__rzv__clock_8h.html#a4a59be937c0f15abe16a793be0af3d0a":[4,0,5,18,4,84,13],
 "renesas__rzv__clock_8h.html#a4d01bb6e25a7d8f0cc520efd1693f6b0":[4,0,5,18,4,84,47],
-"renesas__rzv__clock_8h.html#a545f1dab775039d3e00320f4c2fa2266":[4,0,5,18,4,84,43],
-"renesas__rzv__clock_8h.html#a55ab8413b73bfe6a7de0b5eef4c9575f":[4,0,5,18,4,84,46]
+"renesas__rzv__clock_8h.html#a545f1dab775039d3e00320f4c2fa2266":[4,0,5,18,4,84,43]
 };

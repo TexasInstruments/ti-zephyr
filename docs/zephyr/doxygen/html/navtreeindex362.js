@@ -1,5 +1,6 @@
 var NAVTREEINDEX362 =
 {
+"ti-unicomm-i2c_8h.html#ad34179d235d9da289c3d431196020cd5":[4,0,5,18,15,4,12],
 "ti-unicomm-i2c_8h.html#ad36d2372d4fc958d231ea9d7407a7f4f":[4,0,5,18,15,4,4],
 "ti-unicomm-i2c_8h.html#ad57f038f59e138953f5e586caaf48864":[4,0,5,18,15,4,1],
 "ti-unicomm-i2c_8h.html#ae4de96f695665749176dbce5545e0f72":[4,0,5,18,15,4,7],
@@ -187,7 +188,7 @@ var NAVTREEINDEX362 =
 "tisci_8h.html#af9ff6eee5bca675c50c28fbc4af3048c":[4,0,5,16,17,2,0,37],
 "tisci_8h.html#afe30856eaa98b6f30b11ab99daf1dc91":[4,0,5,16,17,2,0,26],
 "tisci_8h_source.html":[4,0,5,16,17,2,0],
-"tisci__clock__control_8h.html":[2,21,0],
+"tisci__clock__control_8h.html":[2,3,12,1,1,0],
 "tlc5971_8h.html":[2,3,41,0,0,0],
 "tls__credentials_8h.html":[4,0,5,38,89],
 "tls__credentials_8h_source.html":[4,0,5,38,89],
@@ -248,6 +249,5 @@ var NAVTREEINDEX362 =
 "tpidrro__el0_8h_source.html":[4,0,5,2,2,26],
 "tpidruro_8h.html":[4,0,5,2,1,0,7],
 "tpidruro_8h.html#a2df1f988f05d98a639935e8cf014a6d1":[4,0,5,2,1,0,7,0],
-"tpidruro_8h_source.html":[4,0,5,2,1,0,7],
-"tracing_8h.html":[2,16,35,4]
+"tpidruro_8h_source.html":[4,0,5,2,1,0,7]
 };

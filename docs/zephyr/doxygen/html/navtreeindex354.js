@@ -1,5 +1,6 @@
 var NAVTREEINDEX354 =
 {
+"structzbus__channel.html#a5588983f2aefce2dd7cffad564c68d16":[2,16,36,2,0],
 "structzbus__channel.html#a90558613c362e75aa621cb240b178138":[2,16,36,2,6],
 "structzbus__channel.html#ab7f330f3d70774afeebb74cc03f90d34":[2,16,36,2,3],
 "structzbus__channel.html#ab8e66cdcfd2429058ca86e6af3813e03":[2,16,36,2,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX354 =
 "sy1xx-pinctrl_8h.html#aadd9f2a4ae588a04d9fb6ecdd0e23814":[4,0,5,18,32,86,33],
 "sy1xx-pinctrl_8h.html#ab2806c2b057c0e3fbf067f51a2c44f1a":[4,0,5,18,32,86,35],
 "sy1xx-pinctrl_8h.html#ab2fa82fdb2937f3609fa750cde52e31a":[4,0,5,18,32,86,36],
-"sy1xx-pinctrl_8h.html#ab4c601da01a0e39445cf963e07ac29e0":[4,0,5,18,32,86,1],
-"sy1xx-pinctrl_8h.html#ac6fa6736e2d16b2a8f7fdebb335b5105":[4,0,5,18,32,86,4]
+"sy1xx-pinctrl_8h.html#ab4c601da01a0e39445cf963e07ac29e0":[4,0,5,18,32,86,1]
 };

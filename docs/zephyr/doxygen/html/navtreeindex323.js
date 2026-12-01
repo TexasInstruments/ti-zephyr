@@ -1,5 +1,6 @@
 var NAVTREEINDEX323 =
 {
+"structfake__can__send__Fake.html#afe78e6d75712abd6113ce1a7bc259404":[3,0,1251,7],
 "structfake__can__set__mode__Fake.html":[3,0,1252],
 "structfake__can__set__mode__Fake.html#a0edd30a604d0b6806e7a62f4eed2de8b":[3,0,1252,14],
 "structfake__can__set__mode__Fake.html#a1af80f4fe410a6983bdb9baf54284400":[3,0,1252,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX323 =
 "structflash__ra__cf__block__map.html#aa149c469d2afab259d0b8713901dbdc1":[2,3,28,1,5,1,46],
 "structflash__ra__cf__block__map.html#aa8b5ecbd829ac2eb63a467c388a25bfd":[2,3,28,1,5,1,78],
 "structflash__ra__cf__block__map.html#aab665bbc1e9ff1a7daa74acb6dc191c0":[2,3,28,1,5,1,0],
-"structflash__ra__cf__block__map.html#aac819746680655ef6badfcb7153a541c":[2,3,28,1,5,1,75],
-"structflash__ra__cf__block__map.html#abcbb9236f45d28a4c00b65f2a836b506":[2,3,28,1,5,1,74]
+"structflash__ra__cf__block__map.html#aac819746680655ef6badfcb7153a541c":[2,3,28,1,5,1,75]
 };

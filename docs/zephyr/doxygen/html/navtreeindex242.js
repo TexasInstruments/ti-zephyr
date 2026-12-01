@@ -1,5 +1,6 @@
 var NAVTREEINDEX242 =
 {
+"quicklogic-eos-s3-pinctrl_8h.html#ab345030af28df16546437382d1c935a9":[4,0,5,18,32,63,1],
 "quicklogic-eos-s3-pinctrl_8h.html#ac3cce2e16d9678b674a6b73e9675cb56":[4,0,5,18,32,63,5],
 "quicklogic-eos-s3-pinctrl_8h.html#ac814f848b3db7d98dada168dad9e0b74":[4,0,5,18,32,63,7],
 "quicklogic-eos-s3-pinctrl_8h.html#ac8ede25f5a027513c1815e1ecd59f8b7":[4,0,5,18,32,63,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX242 =
 "ra2a1-elc_8h.html#ae1ed91479f405ac965da868e86bce533":[4,0,5,18,29,0,0,0,36],
 "ra2a1-elc_8h.html#ae2373b571584dae4d1c7fc57142ecb3c":[4,0,5,18,29,0,0,0,109],
 "ra2a1-elc_8h.html#ae36d99e765f1bd11ff42c37ec75d6f6a":[4,0,5,18,29,0,0,0,154],
-"ra2a1-elc_8h.html#ae5c28618f4e68eef6ca83bdcec515abb":[4,0,5,18,29,0,0,0,32],
-"ra2a1-elc_8h.html#ae845a850ab730c651badc5c857e28ee9":[4,0,5,18,29,0,0,0,113]
+"ra2a1-elc_8h.html#ae5c28618f4e68eef6ca83bdcec515abb":[4,0,5,18,29,0,0,0,32]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX348 =
 {
+"structubx__cfg__nav5.html#ae0ecd871977ad119009cf1a2ac617327":[3,0,2330,18],
 "structubx__cfg__nav5.html#af915a692066df1855c270e106c1981ca":[3,0,2330,7],
 "structubx__cfg__prt.html":[3,0,2331],
 "structubx__cfg__prt.html#a1d4df224a3a9e7e6031a418745ee4e95":[3,0,2331,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX348 =
 "structusb__association__descriptor.html#aa2ad28cdb50d50627ef16d29bfba5a88":[3,0,2360,1],
 "structusb__association__descriptor.html#ac7c1237aafde77115977bd05b1b8b0ff":[3,0,2360,0],
 "structusb__audio__fu__evt.html":[3,0,2361],
-"structusb__audio__fu__evt.html#a1cb4849aae8b9a4e667ed126e9bce26b":[3,0,2361,1],
-"structusb__audio__fu__evt.html#a47c6c7c00fac32a04bffd251d715dc39":[3,0,2361,3]
+"structusb__audio__fu__evt.html#a1cb4849aae8b9a4e667ed126e9bce26b":[3,0,2361,1]
 };

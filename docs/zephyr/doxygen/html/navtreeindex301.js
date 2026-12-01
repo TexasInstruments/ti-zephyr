@@ -1,5 +1,6 @@
 var NAVTREEINDEX301 =
 {
+"structbt__csip__set__member__cb.html#a30b2f68aff4b75ffcc8e9d7e2de2afd9":[2,2,2,10,0,1],
 "structbt__csip__set__member__cb.html#a46e18120caf78788f0928ada2c92ca5c":[2,2,2,10,0,0],
 "structbt__csip__set__member__register__param.html":[2,2,2,10,1],
 "structbt__csip__set__member__register__param.html#a1878a8d50ab190920435aaef611b69f1":[2,2,2,10,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX301 =
 "structbt__has__preset__ops.html":[2,2,2,13,3],
 "structbt__has__preset__ops.html#a7f0069639eb3b1f8b0d290a752b68770":[2,2,2,13,3,0],
 "structbt__has__preset__ops.html#aec9d0f01c03f02f0a6f124527b72235e":[2,2,2,13,3,1],
-"structbt__has__preset__record.html":[2,2,2,13,1],
-"structbt__has__preset__record.html#a68484827708a19a75f2cdf922f01e677":[2,2,2,13,1,0]
+"structbt__has__preset__record.html":[2,2,2,13,1]
 };

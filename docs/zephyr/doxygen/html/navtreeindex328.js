@@ -1,5 +1,6 @@
 var NAVTREEINDEX328 =
 {
+"structieee802154__header__ie__csl__reduced.html#a967fe59ea8da123bf07d9184195d00d3":[2,2,6,2,2,0],
 "structieee802154__header__ie__rendezvous__time.html":[2,2,6,2,7],
 "structieee802154__header__ie__rendezvous__time.html#a620857d35fb7dd3a56d193c7f056e4b5":[2,2,6,2,7,1],
 "structieee802154__header__ie__rendezvous__time.html#ad977678922a3cecd1159a9089c5d41b5":[2,2,6,2,7,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX328 =
 "structintr__handle__data__t.html#a54ce22a2f0818180fbe25d0e9edf2036":[3,0,1480,1],
 "structintr__handle__data__t.html#a86785e459328fac2f0758d588159bf3e":[3,0,1480,0],
 "structioreq.html":[3,0,1481],
-"structioreq.html#a1f6ff509845527457cbbcab11c229cc6":[3,0,1481,4],
-"structioreq.html#a515abc05e8cbabf5e457984ef882f6f1":[3,0,1481,8]
+"structioreq.html#a1f6ff509845527457cbbcab11c229cc6":[3,0,1481,4]
 };

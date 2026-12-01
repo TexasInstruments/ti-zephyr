@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"group__sensor__interface.html#ggaaa1b502bc029b10d7b23b0a25ef4e934a0613c39397f06d11f4350f8cbcc24cf6":[2,3,62,46,65],
 "group__sensor__interface.html#ggaaa1b502bc029b10d7b23b0a25ef4e934a0893cbc829c2a3b896f12874cc96c872":[2,3,62,46,24],
 "group__sensor__interface.html#ggaaa1b502bc029b10d7b23b0a25ef4e934a08f0c21c33008292b0b58defe5c06815":[2,3,62,46,27],
 "group__sensor__interface.html#ggaaa1b502bc029b10d7b23b0a25ef4e934a0a8828f51fe15335ad857d136f197ee1":[2,3,62,46,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "group__shell__api.html#gafa6d91c36c36eb68d3f241ed0c7e7131":[2,16,23,25],
 "group__shell__api.html#gafc042f32bac2fdd4cbde9f943e29b008":[2,16,23,49],
 "group__shell__api.html#gga56bf30741f9ec7a6d94e5c18c2858948a343ee559d6259111dbab529a283b23ab":[2,16,23,52,0],
-"group__shell__api.html#gga56bf30741f9ec7a6d94e5c18c2858948ab6fec7b615b6de79e1d00d4117615446":[2,16,23,52,1],
-"group__shell__api.html#gga5cd015de5e7295483fa2cff7d54c2d21a7962ab077b49c816bb9337a9b1b343ed":[2,16,23,53,3]
+"group__shell__api.html#gga56bf30741f9ec7a6d94e5c18c2858948ab6fec7b615b6de79e1d00d4117615446":[2,16,23,52,1]
 };

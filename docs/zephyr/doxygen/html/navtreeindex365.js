@@ -1,5 +1,6 @@
 var NAVTREEINDEX365 =
 {
+"unistd_8h.html#a59715f1a0a2ee4dc75e8343aca15c1dd":[4,0,5,43,23,4],
 "unistd_8h.html#a599f55d9eaa01b6921367233437b9b13":[4,0,5,43,23,3],
 "unistd_8h.html#a5d88641f86c8a447fefd1e531758a3c0":[4,0,5,43,23,0],
 "unistd_8h.html#aaa1de6debea33c41fbfaa909e813c2f4":[4,0,5,43,23,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX365 =
 "usb__ch9_8h.html#a9f6e306632b56036d4dd7cc2430bcec9":[4,0,5,60,3,28],
 "usb__ch9_8h.html#aa021c46e7c0e127c513adbac04bc77ba":[4,0,5,60,3,27],
 "usb__ch9_8h.html#aa080957f00a9459f9f7c533da893b31f":[4,0,5,60,3,71],
-"usb__ch9_8h.html#aa1fa7548e67cc2755d91b68fd1545088":[4,0,5,60,3,83],
-"usb__ch9_8h.html#aa39f04e0a9ad954389f19ba55ca16954":[4,0,5,60,3,108]
+"usb__ch9_8h.html#aa1fa7548e67cc2755d91b68fd1545088":[4,0,5,60,3,83]
 };

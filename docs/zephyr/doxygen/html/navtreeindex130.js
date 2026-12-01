@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"group__mqtt__sn__socket.html#ggaab8c9d8ddbaa2af542fdcd3e4178ea9ea94471cce989efc2514bf37b54848cee7":[2,2,7,36,11,1],
 "group__mqtt__sn__socket.html#ggaab8c9d8ddbaa2af542fdcd3e4178ea9eaa612db276815fadc5b379f13e7eb78f5":[2,2,7,36,11,3],
 "group__mqtt__sn__socket.html#ggaab8c9d8ddbaa2af542fdcd3e4178ea9eac6de6a7f4b8becc11e83fb60e30e2ef3":[2,2,7,36,11,2],
 "group__mqtt__sn__socket.html#ggabca9262da31b09086b0f802d15eea3fda18ad286ee41092116dd734faba7f3e9b":[2,2,7,36,12,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "group__mspi__interface.html#gga904dfc1c800fb9832f7c6200f767f9a5a63cf9def8dea959ebfb0f5f19c9235bd":[2,3,46,24,0],
 "group__mspi__interface.html#gga904dfc1c800fb9832f7c6200f767f9a5a8225b99a3943f35b1c713af462a2d5da":[2,3,46,24,2],
 "group__mspi__interface.html#gga904dfc1c800fb9832f7c6200f767f9a5a9826a30dc94c734cdad9f91148cb8673":[2,3,46,24,1],
-"group__mspi__interface.html#gga904dfc1c800fb9832f7c6200f767f9a5a9f726ce3043c03703d48bcdc45edcbdb":[2,3,46,24,13],
-"group__mspi__interface.html#gga904dfc1c800fb9832f7c6200f767f9a5aaee80ab69881b09ec6b85dbaaa9e8663":[2,3,46,24,3]
+"group__mspi__interface.html#gga904dfc1c800fb9832f7c6200f767f9a5a9f726ce3043c03703d48bcdc45edcbdb":[2,3,46,24,13]
 };

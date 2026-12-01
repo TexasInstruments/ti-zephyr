@@ -1,5 +1,6 @@
 var NAVTREEINDEX333 =
 {
+"structmipi__dsi__device.html#af22eab1f95d8865fe7a67e49d6e36f8c":[2,3,20,7,2,1],
 "structmipi__dsi__device.html#af9ec42cd1fcb16cf63060b0097180f3f":[2,3,20,7,2,3],
 "structmipi__dsi__driver__api.html":[2,3,20,7,4],
 "structmipi__dsi__driver__api.html#a17ebe7832179f0f57d6bf89d631ba16c":[2,3,20,7,4,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX333 =
 "structmpl__cmd.html#a5cb29ca9e5a6b8249c69cc975b345e2f":[2,2,2,17,0,0],
 "structmpl__cmd.html#aca5e50b9f883a3c81f10ad51032a31f9":[2,2,2,17,0,2],
 "structmpl__cmd.html#ade5ed4d0ff2aeb192b8ed6b586c9bc9e":[2,2,2,17,0,1],
-"structmpl__cmd__ntf.html":[2,2,2,17,1],
-"structmpl__cmd__ntf.html#a776bd9459d320e609697905067c0b284":[2,2,2,17,1,1]
+"structmpl__cmd__ntf.html":[2,2,2,17,1]
 };

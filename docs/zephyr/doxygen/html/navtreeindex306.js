@@ -1,5 +1,6 @@
 var NAVTREEINDEX306 =
 {
+"structbt__hci__evt__le__biginfo__adv__report.html#a084c13c4b0c9c8dca0653b56e53a0c74":[3,0,545,6],
 "structbt__hci__evt__le__biginfo__adv__report.html#a12a000c049e85d2b24720d1a362d28df":[3,0,545,5],
 "structbt__hci__evt__le__biginfo__adv__report.html#a2301112acf22cf68d6495ff85f0f29bf":[3,0,545,9],
 "structbt__hci__evt__le__biginfo__adv__report.html#a81e236ceb24012bc267f656f20f1f8c4":[3,0,545,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX306 =
 "structbt__hci__evt__le__direct__adv__info.html":[3,0,568],
 "structbt__hci__evt__le__direct__adv__info.html#a013e5d53ed53e4cd0b923a55c68e20bc":[3,0,568,3],
 "structbt__hci__evt__le__direct__adv__info.html#a66bbb3e53d84e8c39b216edf91ad131d":[3,0,568,0],
-"structbt__hci__evt__le__direct__adv__info.html#ad4ca2d5395bc4c5b95527ac1491c940e":[3,0,568,1],
-"structbt__hci__evt__le__direct__adv__info.html#aed957c96860c5f92f9485ab743ce832b":[3,0,568,2]
+"structbt__hci__evt__le__direct__adv__info.html#ad4ca2d5395bc4c5b95527ac1491c940e":[3,0,568,1]
 };

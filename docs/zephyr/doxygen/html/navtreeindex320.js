@@ -1,5 +1,6 @@
 var NAVTREEINDEX320 =
 {
+"structdirent.html#ae4afde6b22d291bf27193ad4fe20b0bf":[3,0,1147,0],
 "structdisk__info.html":[2,3,19,2],
 "structdisk__info.html#a329a571f988718fd4737b8974d4f7ada":[2,3,19,2,3],
 "structdisk__info.html#ab3413d8809d5181c671e1890a4662ba2":[2,3,19,2,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX320 =
 "structec__host__cmd__handler__args.html#a7d6d622f7dd9e3b8faf928befa72f36a":[2,16,1,1,3,2],
 "structec__host__cmd__handler__args.html#a8c7fcd1d310b0622f45458388462c9ef":[2,16,1,1,3,6],
 "structec__host__cmd__handler__args.html#ab3eaef25fd80d0ac38b8d2eb9e40ebd4":[2,16,1,1,3,4],
-"structec__host__cmd__handler__args.html#ad346a4c196ee5e48c67640232a828745":[2,16,1,1,3,7],
-"structec__host__cmd__request__header.html":[2,16,1,1,5]
+"structec__host__cmd__handler__args.html#ad346a4c196ee5e48c67640232a828745":[2,16,1,1,3,7]
 };

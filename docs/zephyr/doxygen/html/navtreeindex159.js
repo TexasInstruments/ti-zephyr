@@ -1,5 +1,6 @@
 var NAVTREEINDEX159 =
 {
+"group__wifi__nm.html#gafea087a6c50d6ad05933ef62546868d6":[2,2,7,73,9],
 "group__wifi__nm.html#ggadba91c7f3ef5027f7d2a01229372a1a1aa2aa21793c3c19fd559e469d63ed1468":[2,2,7,73,2,0],
 "group__wifi__nm.html#ggadba91c7f3ef5027f7d2a01229372a1a1adf2032231c71212f10a5e2da2345e345":[2,2,7,73,2,1],
 "group__workqueue__apis.html":[2,14,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX159 =
 "group__ztest__assert.html#gade40e2ec78ec813739e7725524fae7f0":[2,19,3,0,11],
 "group__ztest__assert.html#gaeebddde19012223e3d5e853a1dac3ac5":[2,19,3,0,13],
 "group__ztest__assert.html#gafe0e2609f77906ab0caddc31448a4fc8":[2,19,3,0,10],
-"group__ztest__assume.html":[2,19,3,1],
-"group__ztest__assume.html#ga0d90bb874c3135ffee870a4b61607853":[2,19,3,1,7]
+"group__ztest__assume.html":[2,19,3,1]
 };

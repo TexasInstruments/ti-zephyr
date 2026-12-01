@@ -1,5 +1,6 @@
 var NAVTREEINDEX356 =
 {
+"sys__clock_8h.html":[4,0,5,88],
 "sys__clock_8h_source.html":[4,0,5,88],
 "sys__getopt_8h.html":[4,0,5,55,63],
 "sys__getopt_8h.html#a091f245c08065a360b765b06a4bb3ec8":[4,0,5,55,63,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX356 =
 "tcpci_8h.html#a5ca6c7232aa8706cada5485028a14109":[4,0,5,61,0,189],
 "tcpci_8h.html#a5da3d67228275a828efb9fca1862e7c2":[4,0,5,61,0,176],
 "tcpci_8h.html#a5f14456afefb9f4067c60f6b56a4fc5f":[4,0,5,61,0,274],
-"tcpci_8h.html#a5fad6cf61808e3d348febefaff8e143b":[4,0,5,61,0,276],
-"tcpci_8h.html#a601725f09f99ac7f8c015ba6259b6308":[4,0,5,61,0,36]
+"tcpci_8h.html#a5fad6cf61808e3d348febefaff8e143b":[4,0,5,61,0,276]
 };

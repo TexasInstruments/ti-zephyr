@@ -1,5 +1,6 @@
 var NAVTREEINDEX158 =
 {
+"group__wifi__mgmt.html#gga0cc87c00cbee0d0aca833119dbf0d74eab3fea1a0ef90043699cb7d8ab064be7e":[2,2,7,71,128,3],
 "group__wifi__mgmt.html#gga0cc87c00cbee0d0aca833119dbf0d74ead92795c629fe828e7efde485eb2761c0":[2,2,7,71,128,0],
 "group__wifi__mgmt.html#gga0cc87c00cbee0d0aca833119dbf0d74eaea74f039e6a5abe976e9956b5a01ff1a":[2,2,7,71,128,6],
 "group__wifi__mgmt.html#gga0cc87c00cbee0d0aca833119dbf0d74eafdf99a461cf5878240cc40ae4ea7e113":[2,2,7,71,128,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX158 =
 "group__wifi__nm.html#ga813b6b6cc227115e83b8e632dd39e6f3":[2,2,7,73,4],
 "group__wifi__nm.html#ga963f646981e9a64c9e61659e40c9880e":[2,2,7,73,6],
 "group__wifi__nm.html#gaa89e5acfa5eebc9267aa7ed2ce3adc39":[2,2,7,73,7],
-"group__wifi__nm.html#gadba91c7f3ef5027f7d2a01229372a1a1":[2,2,7,73,2],
-"group__wifi__nm.html#gafea087a6c50d6ad05933ef62546868d6":[2,2,7,73,9]
+"group__wifi__nm.html#gadba91c7f3ef5027f7d2a01229372a1a1":[2,2,7,73,2]
 };

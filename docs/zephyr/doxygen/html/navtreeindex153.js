@@ -1,5 +1,6 @@
 var NAVTREEINDEX153 =
 {
+"group__usb__hid__mk__report__desc.html#gga4f2bb15109c64695f852afd6bd99e3bfa24c2c93a1c895745828311affc011dea":[2,2,0,2,1,2,52],
 "group__usb__hid__mk__report__desc.html#gga4f2bb15109c64695f852afd6bd99e3bfa25ba5457bc128593b1624d95ec536182":[2,2,0,2,1,2,45],
 "group__usb__hid__mk__report__desc.html#gga4f2bb15109c64695f852afd6bd99e3bfa2a78196208c634941d63429cd1e1df7a":[2,2,0,2,1,2,9],
 "group__usb__hid__mk__report__desc.html#gga4f2bb15109c64695f852afd6bd99e3bfa2cb7852467d2ebd785e2f7556383a883":[2,2,0,2,1,2,83],
@@ -248,6 +249,5 @@ var NAVTREEINDEX153 =
 "group__usb__type__c.html#ga46e03b71bd69657786755bd716383fe7":[2,3,1,3,23],
 "group__usb__type__c.html#ga4e0eec97f7c5c97b87eff9561deea2d5":[2,3,1,3,55],
 "group__usb__type__c.html#ga50a154595c40bba3e46751f6f46df848":[2,3,1,3,41],
-"group__usb__type__c.html#ga56ece8323bd0a8e4ce0755e0e9e06f96":[2,3,1,3,44],
-"group__usb__type__c.html#ga5bb2cfcf3ab60423048db38103657197":[2,3,1,3,50]
+"group__usb__type__c.html#ga56ece8323bd0a8e4ce0755e0e9e06f96":[2,3,1,3,44]
 };

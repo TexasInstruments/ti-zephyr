@@ -1,5 +1,6 @@
 var NAVTREEINDEX270 =
 {
+"rpi-pico-rp2350b-pinctrl_8h.html#a492498fa258b232c78487fe951996f79":[4,0,5,18,32,70,95],
 "rpi-pico-rp2350b-pinctrl_8h.html#a49ea5f7c29273d1ec5c41d4baf5077aa":[4,0,5,18,32,70,139],
 "rpi-pico-rp2350b-pinctrl_8h.html#a4c9f1c7222c093b8d5edf6309449b01a":[4,0,5,18,32,70,141],
 "rpi-pico-rp2350b-pinctrl_8h.html#a4d2750f9bf77de85a9f0bada2a4505e9":[4,0,5,18,32,70,126],
@@ -248,6 +249,5 @@ var NAVTREEINDEX270 =
 "rtl8752h-pinctrl_8h.html#a1c8d22ab98b90553b8ab5e25464e345b":[4,0,5,18,32,71,94],
 "rtl8752h-pinctrl_8h.html#a2207ba441c0defde698d2d1a49cb744d":[4,0,5,18,32,71,132],
 "rtl8752h-pinctrl_8h.html#a234c776bffcb0087f4d9d2cb412a1db9":[4,0,5,18,32,71,95],
-"rtl8752h-pinctrl_8h.html#a2386911ec69b7416028fab5537243bee":[4,0,5,18,32,71,51],
-"rtl8752h-pinctrl_8h.html#a24e82e85a07c80d7e390185f67726756":[4,0,5,18,32,71,49]
+"rtl8752h-pinctrl_8h.html#a2386911ec69b7416028fab5537243bee":[4,0,5,18,32,71,51]
 };

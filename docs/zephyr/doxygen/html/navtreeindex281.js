@@ -1,5 +1,6 @@
 var NAVTREEINDEX281 =
 {
+"silabs-adc_8h.html#a8a4444973af60ea0f50d24126056f781":[4,0,5,18,1,17,71],
 "silabs-adc_8h.html#a8ac4ba4b0ac3c7d2fc330b65c89e8d5b":[4,0,5,18,1,17,18],
 "silabs-adc_8h.html#a8f923038d52f9c3e398ce48e4f9bb5fa":[4,0,5,18,1,17,60],
 "silabs-adc_8h.html#a9079872ea673c06f1b5a230b03bf20be":[4,0,5,18,1,17,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX281 =
 "sip__svc__agilex__smc_8h.html#a0ac21d31ae06d1fa1fd86253526baff2":[4,0,5,16,49,1,9],
 "sip__svc__agilex__smc_8h.html#a0f21a71f1245c31ef3a3a468901a7fe3":[4,0,5,16,49,1,17],
 "sip__svc__agilex__smc_8h.html#a149c807c9429c49b48febb7493ded05a":[4,0,5,16,49,1,15],
-"sip__svc__agilex__smc_8h.html#a14cf7302d786ab126a18abbd0e757fed":[4,0,5,16,49,1,13],
-"sip__svc__agilex__smc_8h.html#a1b99b2307df8b02a1f3dd36614077269":[4,0,5,16,49,1,19]
+"sip__svc__agilex__smc_8h.html#a14cf7302d786ab126a18abbd0e757fed":[4,0,5,16,49,1,13]
 };

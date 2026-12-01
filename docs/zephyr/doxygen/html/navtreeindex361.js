@@ -1,5 +1,6 @@
 var NAVTREEINDEX361 =
 {
+"ti-cc35xx-pinctrl_8h.html#acaa4a49235b7a635a638cc145ef9b1c7":[4,0,5,18,32,89,465],
 "ti-cc35xx-pinctrl_8h.html#acb1268710ee56b18a5c9e624ef6d4766":[4,0,5,18,32,89,708],
 "ti-cc35xx-pinctrl_8h.html#acc3afa6dbd393e666296016f9f330918":[4,0,5,18,32,89,109],
 "ti-cc35xx-pinctrl_8h.html#acc664d7777d5ba73c6a643c53c6994f2":[4,0,5,18,32,89,582],
@@ -248,6 +249,5 @@ var NAVTREEINDEX361 =
 "ti-unicomm-i2c_8h.html#a94c7348f2cb3b1b9149c12cbe833e89a":[4,0,5,18,15,4,2],
 "ti-unicomm-i2c_8h.html#aa059d0e51755351597a64ced86583dcb":[4,0,5,18,15,4,8],
 "ti-unicomm-i2c_8h.html#aaab18cf4adf16a583fdad33777a5c907":[4,0,5,18,15,4,13],
-"ti-unicomm-i2c_8h.html#aae692798174b0c491f449cf0a68e4a96":[4,0,5,18,15,4,0],
-"ti-unicomm-i2c_8h.html#ad34179d235d9da289c3d431196020cd5":[4,0,5,18,15,4,12]
+"ti-unicomm-i2c_8h.html#aae692798174b0c491f449cf0a68e4a96":[4,0,5,18,15,4,0]
 };

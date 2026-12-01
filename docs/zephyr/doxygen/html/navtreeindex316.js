@@ -1,5 +1,6 @@
 var NAVTREEINDEX316 =
 {
+"structbt__obex__server.html":[2,2,2,35,4],
 "structbt__obex__server.html#a3aa4c23ecfea67698b6739b670a77aae":[2,2,2,35,4,0],
 "structbt__obex__server.html#a5c269e150790f383e653f92d2adab5c2":[2,2,2,35,4,4],
 "structbt__obex__server.html#ac3acbf06e1dfa787507bba076be85e14":[2,2,2,35,4,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX316 =
 "structbt__uuid__16.html#a08f8a5e0eadf1ef2c4c917a5dd3db191":[2,2,2,55,1,0],
 "structbt__uuid__16.html#a13ee02ec58cf5fdede249aa8b20a1a9a":[2,2,2,55,1,1],
 "structbt__uuid__32.html":[2,2,2,55,2],
-"structbt__uuid__32.html#a56e991966643c9a1ca689986e57e6bfc":[2,2,2,55,2,1],
-"structbt__uuid__32.html#ae37fff06890b200895d559ef42d454e2":[2,2,2,55,2,0]
+"structbt__uuid__32.html#a56e991966643c9a1ca689986e57e6bfc":[2,2,2,55,2,1]
 };

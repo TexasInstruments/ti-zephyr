@@ -1,5 +1,6 @@
 var NAVTREEINDEX191 =
 {
+"mcp356xr-adc_8h.html#a39d249b2ad6f4577e16761ff4bf45dec":[4,0,5,18,1,11,19],
 "mcp356xr-adc_8h.html#a3a6331b37edde2ae896cd1d46b71fed7":[4,0,5,18,1,11,14],
 "mcp356xr-adc_8h.html#a4f6bd8f7228c541b17cf9b521a29d0e1":[4,0,5,18,1,11,18],
 "mcp356xr-adc_8h.html#a6a5d6d4051a27377326c11d01196f1a8":[4,0,5,18,1,11,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX191 =
 "mcux__lpc__syscon__clock_8h.html#a8b97a63331bea56aa3973ab693e34cab":[4,0,5,18,4,57,62],
 "mcux__lpc__syscon__clock_8h.html#a8d885aa6f70d151eb321622ed59235a0":[4,0,5,18,4,57,56],
 "mcux__lpc__syscon__clock_8h.html#a8e6f9ed025abd7d842f624df4bae8fe3":[4,0,5,18,4,57,48],
-"mcux__lpc__syscon__clock_8h.html#a8f064dcf75db9a88930a09f8f100c0fd":[4,0,5,18,4,57,47],
-"mcux__lpc__syscon__clock_8h.html#a8f9a7fd32383756f1c13e0e3c95723b2":[4,0,5,18,4,57,78]
+"mcux__lpc__syscon__clock_8h.html#a8f064dcf75db9a88930a09f8f100c0fd":[4,0,5,18,4,57,47]
 };

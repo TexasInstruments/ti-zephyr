@@ -1,5 +1,6 @@
 var NAVTREEINDEX342 =
 {
+"structsd__cid.html#a7d97bc0f58c766abd2501d923e163d40":[3,0,2102,2],
 "structsd__cid.html#aba79f6a5bdf963772ac3c77ac209faf2":[3,0,2102,5],
 "structsd__cid.html#ace04f0f28cb7e058e69fbbc643f66052":[3,0,2102,4],
 "structsd__csd.html":[3,0,2103],
@@ -248,6 +249,5 @@ var NAVTREEINDEX342 =
 "structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#a3ff5782e8544602eb858e034a67667b6":[3,0,2132,0,4],
 "structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#a44471cf8b4de7faa0f4abf94e9fbb36e":[3,0,2132,0,1],
 "structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#a7e34b93a4d3393b0c7c5918e6f6acb93":[3,0,2132,0,2],
-"structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#a8631568f550497620734f27f2a96553d":[3,0,2132,0,5],
-"structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#acb44311f2b7bc97dae7b26a8256905cf":[3,0,2132,0,6]
+"structsensor__game__rotation__vector__data_1_1sensor__game__rotation__vector__sample__data.html#a8631568f550497620734f27f2a96553d":[3,0,2132,0,5]
 };

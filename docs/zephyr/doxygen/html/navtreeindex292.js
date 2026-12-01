@@ -1,5 +1,6 @@
 var NAVTREEINDEX292 =
 {
+"stm32n6__clock_8h.html#a3d76a5bd14d0e0f5a61e38ae33190223":[4,0,5,18,4,122,126],
 "stm32n6__clock_8h.html#a3e7bf66713ac3a485e415ff3635fff0e":[4,0,5,18,4,122,33],
 "stm32n6__clock_8h.html#a3fbef8f2542fc6921236bd2709acf64c":[4,0,5,18,4,122,26],
 "stm32n6__clock_8h.html#a3fcb658bb097cce8697024fe6b7b44c3":[4,0,5,18,4,122,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX292 =
 "stm32u3__clock_8h.html#aac31ca48bf87a722f6e0519f25f764dd":[4,0,5,18,4,124,29],
 "stm32u3__clock_8h.html#ab4fbef7389ea2e9b7efea46c3bd5735c":[4,0,5,18,4,124,10],
 "stm32u3__clock_8h.html#ab8e49f6309adb53edd9ad3d051d451db":[4,0,5,18,4,124,43],
-"stm32u3__clock_8h.html#abdd79c9ce90458b53e81123d181fed98":[4,0,5,18,4,124,21],
-"stm32u3__clock_8h.html#abfff4355a498febbcf4ebcb237930a57":[4,0,5,18,4,124,41]
+"stm32u3__clock_8h.html#abdd79c9ce90458b53e81123d181fed98":[4,0,5,18,4,124,21]
 };

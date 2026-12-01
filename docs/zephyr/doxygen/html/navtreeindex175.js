@@ -1,5 +1,6 @@
 var NAVTREEINDEX175 =
 {
+"include_2zephyr_2types_8h_source.html":[4,0,5,91],
 "index.html":[],
 "index.html":[0],
 "index.html#autotoc_md1":[0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX175 =
 "intc__nxp__siul2__eirq_8h.html":[4,0,5,16,25,12],
 "intc__nxp__siul2__eirq_8h.html#a6fbebceceeaaf6f46be6bba383b2dd6c":[4,0,5,16,25,12,2],
 "intc__nxp__siul2__eirq_8h.html#ab54c32d27a6250745a2360a5bccc962d":[4,0,5,16,25,12,4],
-"intc__nxp__siul2__eirq_8h.html#ad8e4a39add66c073c73c58a37f347e6f":[4,0,5,16,25,12,0],
-"intc__nxp__siul2__eirq_8h.html#ae8a16d2e88c75e823638169b467f7d29":[4,0,5,16,25,12,1]
+"intc__nxp__siul2__eirq_8h.html#ad8e4a39add66c073c73c58a37f347e6f":[4,0,5,16,25,12,0]
 };

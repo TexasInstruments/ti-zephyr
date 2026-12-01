@@ -20,8 +20,6 @@ var topics =
     [ "Renesas RA Clock Divider Generators", "group__ra__cgc__div.html", "group__ra__cgc__div" ],
     [ "ST87Mxx Constants", "group__st87mxx__constants.html", "group__st87mxx__constants" ],
     [ "Testing", "group__testing.html", "group__testing" ],
-    [ "Texas Instruments MSPM0", "group__clock__control__mspm0.html", "group__clock__control__mspm0" ],
-    [ "Texas Instruments TISCI", "group__clock__control__tisci.html", "group__clock__control__tisci" ],
     [ "Third-party", "group__third__party.html", "group__third__party" ],
     [ "Utilities", "group__utilities.html", "group__utilities" ],
     [ "WIFI scanning configuration", "group__st87mxx__wscan__configuration.html", "group__st87mxx__wscan__configuration" ]

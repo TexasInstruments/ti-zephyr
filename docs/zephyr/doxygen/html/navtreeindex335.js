@@ -1,5 +1,6 @@
 var NAVTREEINDEX335 =
 {
+"structmqtt__sn__transport.html#a3486cb5d56fb42db4c1f62ef9a6bb75b":[2,2,7,36,3,1],
 "structmqtt__sn__transport.html#abe102ec52b34f767d0b231e93bedd0a9":[2,2,7,36,3,2],
 "structmqtt__sn__transport.html#af51e433970bed12b5217c63416d0ec4c":[2,2,7,36,3,0],
 "structmqtt__sn__transport.html#af92bfdb3f4a3850a7389a4f048bb12ec":[2,2,7,36,3,3],
@@ -195,8 +196,8 @@ var NAVTREEINDEX335 =
 "structmspi__xfer__packet.html#a2717e86b7fbb01be65a4955a8e26ebc0":[2,3,46,1,1,2],
 "structmspi__xfer__packet.html#aedc8eadfb3a0737c3984b130ec21d96c":[2,3,46,1,1,1],
 "structmspi__xfer__packet.html#afb408ea48ff8863c9714d39c4f7c8a2c":[2,3,46,1,1,4],
-"structmspm0__sys__clock.html":[2,20,1],
-"structmspm0__sys__clock.html#ac48292bef828c08f7da17a376e491c79":[2,20,1,0],
+"structmspm0__sys__clock.html":[2,3,12,1,0,1],
+"structmspm0__sys__clock.html#ac48292bef828c08f7da17a376e491c79":[2,3,12,1,0,1,0],
 "structmultiboot__info.html":[3,0,1794],
 "structmultiboot__info.html#a0a5bc6718a8cae87416553fa6100b013":[3,0,1794,3],
 "structmultiboot__info.html#a1a412fb3d3f792b173787a65f32450d6":[3,0,1794,6],
@@ -230,12 +231,12 @@ var NAVTREEINDEX335 =
 "structmux__state.html":[2,3,47,2],
 "structmux__state.html#a89ec6f427ae2b928694d953178cfc284":[2,3,47,2,0],
 "structmux__state.html#af1b91ac4571fd44b8138ca6b226d3812":[2,3,47,2,1],
-"structnavigation__data.html":[2,23,3,0],
-"structnavigation__data.html#a02d9f8cea5fe68810123bb2bf554d59c":[2,23,3,0,2],
-"structnavigation__data.html#a530eb9c4e3750bbb03b26256794d0914":[2,23,3,0,3],
-"structnavigation__data.html#a5fd501c07c21e66217a7634d7d607d1d":[2,23,3,0,4],
-"structnavigation__data.html#addd80254be4619c4ea7707f9c9bc434e":[2,23,3,0,0],
-"structnavigation__data.html#af9887a29823fc3e083dbd14d1f6cfce1":[2,23,3,0,1],
+"structnavigation__data.html":[2,21,3,0],
+"structnavigation__data.html#a02d9f8cea5fe68810123bb2bf554d59c":[2,21,3,0,2],
+"structnavigation__data.html#a530eb9c4e3750bbb03b26256794d0914":[2,21,3,0,3],
+"structnavigation__data.html#a5fd501c07c21e66217a7634d7d607d1d":[2,21,3,0,4],
+"structnavigation__data.html#addd80254be4619c4ea7707f9c9bc434e":[2,21,3,0,0],
+"structnavigation__data.html#af9887a29823fc3e083dbd14d1f6cfce1":[2,21,3,0,1],
 "structnet__buf.html":[2,16,17,2],
 "structnet__buf.html#a1522d81a002804223e25300a6961f527":[2,16,17,2,7],
 "structnet__buf.html#a1fa032cc23854c35eae013020823fa88":[2,16,17,2,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX335 =
 "structnet__buf.html#ade8055f804d5a1fea13e55d71d92a5e7":[2,16,17,2,8],
 "structnet__buf.html#ae75b7ca728fb7440ea483be8bf88bc38":[2,16,17,2,3],
 "structnet__buf__pool.html":[2,16,17,3],
-"structnet__buf__pool.html#a2a9141d7cd20cd98818a92dc5bc99f56":[2,16,17,3,2],
-"structnet__buf__pool.html#a3fdf83b4c0b5acefbb761da285791ad2":[2,16,17,3,5]
+"structnet__buf__pool.html#a2a9141d7cd20cd98818a92dc5bc99f56":[2,16,17,3,2]
 };

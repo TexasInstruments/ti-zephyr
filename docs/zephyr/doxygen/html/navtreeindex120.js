@@ -1,5 +1,6 @@
 var NAVTREEINDEX120 =
 {
+"group__llext__elf.html#ga4bff22edbae51353ba9b3572d424b91a":[2,16,14,0,44],
 "group__llext__elf.html#ga4f4d0360fcb960e31e119973a472010e":[2,16,14,0,54],
 "group__llext__elf.html#ga51aeadee885873fec9a218c058fe9e09":[2,16,14,0,16],
 "group__llext__elf.html#ga5370d61077b153ba6b515994e185b9f8":[2,16,14,0,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX120 =
 "group__log__frontend__stpesp__demux__apis.html#gaf2b7019394d33a082fec5ab2d2785257":[2,16,15,1,0,8],
 "group__log__frontend__stpesp__demux__apis.html#gaf7b66578311278e6d58312ea239c9c0c":[2,16,15,1,0,17],
 "group__log__link.html":[2,16,15,0,4],
-"group__log__link.html#ga2fc15a236cdf8dd0193df9754394d5db":[2,16,15,0,4,10],
-"group__log__link.html#ga3aa0a15b8dbb52fb3550826277801835":[2,16,15,0,4,9]
+"group__log__link.html#ga2fc15a236cdf8dd0193df9754394d5db":[2,16,15,0,4,10]
 };

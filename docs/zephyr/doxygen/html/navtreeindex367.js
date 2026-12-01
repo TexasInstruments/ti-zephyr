@@ -1,5 +1,6 @@
 var NAVTREEINDEX367 =
 {
+"util__listify_8h.html":[4,0,5,55,74],
 "util__listify_8h_source.html":[4,0,5,55,74],
 "util__loops_8h.html":[4,0,5,55,75],
 "util__loops_8h_source.html":[4,0,5,55,75],
@@ -248,6 +249,5 @@ var NAVTREEINDEX367 =
 "x86_2arch_8h.html#a3a7b18493a4a34f82c9409453277265d":[4,0,5,2,10,2,12],
 "x86_2arch_8h.html#a42dcd1878309a82246dbfa26510f868a":[4,0,5,2,10,2,13],
 "x86_2arch_8h.html#a43a2682b576dd69995dfdd203134f2a6":[4,0,5,2,10,2,27],
-"x86_2arch_8h.html#a4eb1822b6af401aef41646d01f900733":[4,0,5,2,10,2,20],
-"x86_2arch_8h.html#a5f1c7486a4a76135dcec432198238167":[4,0,5,2,10,2,10]
+"x86_2arch_8h.html#a4eb1822b6af401aef41646d01f900733":[4,0,5,2,10,2,20]
 };
