@@ -22064,7 +22064,7 @@
       <type>#define</type>
       <name>BT_COD_MINOR_DEVICE_CLASS_LAN_NETWORK_SERVICE_83_99_UTILIZED</name>
       <anchorfile>group__bt__assigned__numbers.html</anchorfile>
-      <anchor>ga7a7756ba4dbc8770f4cdf5af2d1fa5</anchor>
+      <anchor>ga7a740756ba4dbc8770f4cdf5af2d1fa5</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -22823,7 +22823,7 @@
     </member>
     <member kind="enumvalue">
       <name>BT_AUDIO_CODEC_CFG_FREQ_44KHZ</name>
-      <anchorfile>group__bt__assigned__numbers__aududio.html</anchorfile>
+      <anchorfile>group__bt__assigned__numbers__audio.html</anchorfile>
       <anchor>gga8e99fb678cc011bb8c9f6e1858bae0d7aa701e855c950fdcdd66d4dbaaf75fb84</anchor>
       <arglist></arglist>
     </member>
@@ -23968,7 +23968,7 @@
       <name>BT_APPEARANCE_SENSOR_CARBON_DIOXIDE</name>
       <anchorfile>group__bt__assigned__numbers__core.html</anchorfile>
       <anchor>ga34ed8c9aefe34d5030209f073c9ecd24</anchor>
-      <arglt></arglist>
+      <arglist></arglist>
     </member>
     <member kind="define">
       <type>#define</type>
@@ -24814,7 +24814,7 @@
       <type>#define</type>
       <name>BT_APPEARANCE_AUDIO_SOURCE_ALARM</name>
       <anchorfile>group__bt__assigned__numbers__core.html</anchorfile>
-      <anchor>gaa8d5a95cb181e27efb2409d5dce3da57<7</anchor>
+      <anchor>gaa8d5a95cb181e27efb2409d5dce3da57</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -25129,7 +25129,7 @@
       <type>#define</type>
       <name>BT_APPEARANCE_GENERIC_AIRCRAFT</name>
       <anchorfile>group__bt__assigned__numbers__core.html</anchorfile>
-      <anchor>ga24c9bcf9646ec5049abf310b31a55e</anchor>
+      <anchor>ga24c9bcf9646ec5049abf310b31ab355e</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -31357,7 +31357,7 @@
       <type></type>
       <name>bt_gmap_role</name>
       <anchorfile>group__bt__gmap.html</anchorfile>
-      <anchor>ga55ecab78bcbcd6de6c294abdc20ad10e56</anchor>
+      <anchor>ga55ecab78bcd6de6c294abdc20ad10e56</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -31647,7 +31647,7 @@
     <includes id="stdint_8h" name="stdint.h" local="no" import="no" module="no" objc="no">stdint.h</includes>
     <includes id="stdbool_8h" name="stdbool.h" local="no" import="no" module="no" objc="no">stdbool.h</includes>
     <includes id="bluetooth_2bluetooth_8h" name="bluetooth.h" local="no" import="no" module="no" objc="no">zephyr/bluetooth/bluetooth.h</includes>
-    <includes id="sys_2uti8h" name="util.h" local="no" import="no" module="no" objc="no">zephyr/sys/util.h</includes>
+    <includes id="sys_2util_8h" name="util.h" local="no" import="no" module="no" objc="no">zephyr/sys/util.h</includes>
     <includes id="util__macro_8h" name="util_macro.h" local="no" import="no" module="no" objc="no">zephyr/sys/util_macro.h</includes>
     <class kind="struct">bt_has_features_param</class>
     <class kind="struct">bt_has_preset_record</class>
@@ -33098,7 +33098,7 @@
       <type>#define</type>
       <name>BT_MCS_OPC_NTF_CANNOT_BE_COMPLETED</name>
       <anchorfile>group__bt__mcs.html</anchorfile>
-      <anchor>gafafe5d0665ae8b33428bce16c427eabcc1</anchor>
+      <anchor>gafe5d0665ae8b33428bce16c427eabcc1</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -35683,7 +35683,7 @@
       <name>BT_MICP_MUTE_DISABLED</name>
       <anchorfile>group__bt__micp.html</anchorfile>
       <anchor>gafc7ed719d471ca27aeb96aaa638c05cb</anchor>
-      <arglist>arglist>
+      <arglist></arglist>
     </member>
   </compound>
   <compound kind="file">
@@ -50935,7 +50935,7 @@
     <member kind="define">
       <type>#define</type>
       <name>BT_GAP_PER_ADV_SLOW_INT_MAX</name>
-      <anchchorfile>group__bt__gap__defines.html</anchorfile>
+      <anchorfile>group__bt__gap__defines.html</anchorfile>
       <anchor>gaa618da2a7c217527b0d962315caa1c22</anchor>
       <arglist></arglist>
     </member>
@@ -54487,7 +54487,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>BT_HCI_OP_SECONN_ENCRYPT</name>
+      <name>BT_HCI_OP_SET_CONN_ENCRYPT</name>
       <anchorfile>hci__types_8h.html</anchorfile>
       <anchor>ac32c04cf6bc9de299f0a307dbeed63f3</anchor>
       <arglist></arglist>
@@ -78926,7 +78926,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>DT_INST_WUC_ID_BY_I_IDX</name>
+      <name>DT_INST_WUC_ID_BY_IDX</name>
       <anchorfile>group__devicetree-wakeup-controller.html</anchorfile>
       <anchor>ga95764bca89ec934cea555d215c841504</anchor>
       <arglist>(inst, idx)</arglist>
@@ -145235,13 +145235,6 @@
     <path>zephyr/drivers/sensor/</path>
     <filename>veml6046_8h.html</filename>
     <includes id="veml60xx-common_8h" name="veml60xx-common.h" local="no" import="no" module="no" objc="no">zephyr/drivers/sensor/veml60xx-common.h</includes>
-    <member kind="define">
-      <type>#define</type>
-      <name>ZEPHYR_INCLUDE_DRIVERS_SENSOR_VEML6046_H_</name>
-      <anchorfile>veml6046_8h.html</anchorfile>
-      <anchor>a8b1aa2eefaeeaf17b6e4b5f1dcf72429</anchor>
-      <arglist></arglist>
-    </member>
     <member kind="enumeration">
       <type></type>
       <name>veml6046_pdd</name>
@@ -262243,7 +262236,7 @@
       <arglist></arglist>
     </member>
     <member kind="define">
-    <type>#define</type>
+      <type>#define</type>
       <name>RA_ELC_EVENT_IIC0_TEI</name>
       <anchorfile>ra2l1-elc_8h.html</anchorfile>
       <anchor>a52270344b26073c127a0269c5ec4e228</anchor>
@@ -263301,7 +263294,7 @@
       <type>#define</type>
       <name>RA_ELC_EVENT_DMAC2_INT</name>
       <anchorfile>ra4e1-elc_8h.html</anchorfile>
-      <anchor>ab6e39dbdbf43a7b7c8c26afbebbcd1a2ed</anchor>
+      <anchor>ab6e39dbf43a7b7c8c26afbebbcd1a2ed</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -264579,7 +264572,7 @@
       <arglist></arglist>
     </member>
     <member kind="define">
-      <te>#define</type>
+      <type>#define</type>
       <name>RA_ELC_EVENT_AGT2_INT</name>
       <anchorfile>ra4e1-elc_8h.html</anchorfile>
       <anchor>aace60e1ca05855c0838298c51510943d</anchor>
@@ -265984,7 +265977,7 @@
       <arglist></arglist>
     </member>
     <member kind="define">
-      <type>#>#define</type>
+      <type>#define</type>
       <name>RA_ELC_EVENT_GPT0_CAPTURE_COMPARE_B</name>
       <anchorfile>ra4e2-elc_8h.html</anchorfile>
       <anchor>ae1ed91479f405ac965da868e86bce533</anchor>
@@ -269260,7 +269253,7 @@
     <member kind="define">
       <type>#define</type>
       <name>RA_ELC_EVENT_SCI4_ERI</name>
-     anchorfile>ra4l1-elc_8h.html</anchorfile>
+      <anchorfile>ra4l1-elc_8h.html</anchorfile>
       <anchor>ac6f2b3938cde7ba80faf523548dfa6c2</anchor>
       <arglist></arglist>
     </member>
@@ -275339,7 +275332,7 @@
     <member kind="define">
       <type>#define</type>
       <name>RA_ELC_EVENT_SCI2_TEI</name>
-        <anchorfile>ra4m2-elc_8h.html</anchorfile>
+      <anchorfile>ra4m2-elc_8h.html</anchorfile>
       <anchor>a9bbdd2f449bfd5709f6c8b77b8378ca4</anchor>
       <arglist></arglist>
     </member>
@@ -288898,7 +288891,7 @@
       <type>#define</type>
       <name>RA_ELC_EVENT_GPT6_COUNTER_UNDERFLOW</name>
       <anchorfile>ra6e1-elc_8h.html</anchorfile>
-      <anchor>acdece33585a75fccba962e4f764058fb</ancho
+      <anchor>acdece33585a75fccba962e4f764058fb</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -289192,7 +289185,7 @@
       <type>#define</type>
       <name>RA_ELC_EVENT_SCI9_TXI</name>
       <anchorfile>ra6e1-elc_8h.html</anchorfile>
-      <anchor>a8c628c59b08ed5353781fd406ea22da796</anchor>
+      <anchor>a8c628c59b08ed53781fd406ea22da796</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -292177,7 +292170,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-     name>RA_ELC_EVENT_I3C0_HRX</name>
+      <name>RA_ELC_EVENT_I3C0_HRX</name>
       <anchorfile>ra6e2-elc_8h.html</anchorfile>
       <anchor>a6944a47bc40eaf5be0bcd9a8ea3f61b3</anchor>
       <arglist></arglist>
@@ -294977,7 +294970,7 @@
       <type>#define</type>
       <name>RA_ELC_EVENT_IIC0_RXI</name>
       <anchorfile>ra6m1-elc_8h.html</anchorfile>
-        <anchor>a7271a25cdc3c987313efbafcd2a746cf</anchor>
+      <anchor>a7271a25cdc3c987313efbafcd2a746cf</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -301496,7 +301489,7 @@
     <member kind="define">
       <type>#define</type>
       <name>RA_ELC_EVENT_ICU_IRQ13</name>
-      <anchorfilea6m3-elc_8h.html</anchorfile>
+      <anchorfile>ra6m3-elc_8h.html</anchorfile>
       <anchor>ad7435ed602899357eae0f46c09bf542c</anchor>
       <arglist></arglist>
     </member>
@@ -369301,7 +369294,7 @@
       <anchor>a7bf6d2c2fa4fcd4f6547eb2430626070</anchor>
       <arglist></arglist>
     </member>
-    <member kind="define"e">
+    <member kind="define">
       <type>#define</type>
       <name>AMEBA_LCD_D21</name>
       <anchorfile>amebag2-pinctrl_8h.html</anchorfile>
@@ -369778,7 +369771,7 @@
       <arglist></arglist>
     </member>
     <member kind="define">
-      <type>#define</ty>
+      <type>#define</type>
       <name>AMEBA_ANT_SEL_P</name>
       <anchorfile>amebag2-pinctrl_8h.html</anchorfile>
       <anchor>a68b89ba7a1c6bb19d56008fc82011cd6</anchor>
@@ -410366,7 +410359,7 @@
       <type>#define</type>
       <name>NUMAKER_SYS_GPE_MFP0_PE2MFP_EQEI0_B</name>
       <anchorfile>numaker-m46x-pinctrl_8h.html</anchorfile>
-      <anchoror>a6ec4889e2aa763e578a975f700001927</anchor>
+      <anchor>a6ec4889e2aa763e578a975f700001927</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -410796,7 +410789,7 @@
       <anchor>a619e48e6b78188304257a2fe407fb524</anchor>
       <arglist></arglist>
     </member>
-  <member kind="define">
+    <member kind="define">
       <type>#define</type>
       <name>NUMAKER_SYS_GPE_MFP1_PE7MFP_CAN1_TXD</name>
       <anchorfile>numaker-m46x-pinctrl_8h.html</anchorfile>
@@ -426018,7 +426011,7 @@
     <member kind="define">
       <type>#define</type>
       <name>FUNC_MSIOF2_SS2_B</name>
-      <anchorfile>pipinctrl-r8a77961_8h.html</anchorfile>
+      <anchorfile>pinctrl-r8a77961_8h.html</anchorfile>
       <anchor>aa4fe4dafe50244d8a93729adfe91df6f</anchor>
       <arglist></arglist>
     </member>
@@ -438882,7 +438875,7 @@
       <type>#define</type>
       <name>RX_PSEL_P3nPFS_SS1</name>
       <anchorfile>pinctrl-rx_8h.html</anchorfile>
-      nchor>af53411085e8857438e5c9abb7888079f</anchor>
+      <anchor>af53411085e8857438e5c9abb7888079f</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -439162,7 +439155,7 @@
       <type>#define</type>
       <name>RX_PSEL_PAnPFS_RTS5</name>
       <anchorfile>pinctrl-rx_8h.html</anchorfile>
-      <anchor>a2a3f02bd3a18a96355ecc8c6aca215bd<d</anchor>
+      <anchor>a2a3f02bd3a18a96355ecc8c6aca215bd</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -439547,7 +439540,7 @@
       <type>#define</type>
       <name>RX_PSEL_PBnPFS_TS21</name>
       <anchorfile>pinctrl-rx_8h.html</anchorfile>
-      <anchor>a0342b766bac5038c1fc64a7d1bd85f</anchor>
+      <anchor>a0342b766bac5038c1fc6134a7d1bd85f</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -440310,7 +440303,6 @@
   <compound kind="file">
     <name>pinctrl-rza-common.h</name>
     <path>zephyr/dt-bindings/pinctrl/renesas/</path>
->
     <filename>pinctrl-rza-common_8h.html</filename>
     <member kind="define">
       <type>#define</type>
@@ -464445,7 +464437,7 @@
       <name>SY1XX_SPI3_PAD_CFG1</name>
       <anchorfile>sy1xx-pinctrl_8h.html</anchorfile>
       <anchor>ab2806c2b057c0e3fbf067f51a2c44f1a</anchor>
-      rglist></arglist>
+      <arglist></arglist>
     </member>
     <member kind="define">
       <type>#define</type>
@@ -464909,7 +464901,7 @@
       <type>#define</type>
       <name>I2C_SCL_P1</name>
       <anchorfile>ti-cc32xx-pinctrl_8h.html</anchorfile>
-      <anchor>abd05f625495d2ea978dd73f2163ac895</ananchor>
+      <anchor>abd05f625495d2ea978dd73f2163ac895</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -470625,7 +470617,7 @@
     <member kind="define">
       <type>#define</type>
       <name>P33_PDM_DATA0</name>
-      <anchorfile>ti-ccxx-pinctrl_8h.html</anchorfile>
+      <anchorfile>ti-cc35xx-pinctrl_8h.html</anchorfile>
       <anchor>a1685712e07dc4f8e0b57a6d6332632df</anchor>
       <arglist></arglist>
     </member>
@@ -474426,7 +474418,7 @@
     <member kind="define">
       <type>#define</type>
       <name>P22_WIFI_GPIO_22</name>
-      <anchorfilile>ti-cc35xx-pinctrl_8h.html</anchorfile>
+      <anchorfile>ti-cc35xx-pinctrl_8h.html</anchorfile>
       <anchor>afd0c4d8f0d9a3be85482f0874b9fe0c1</anchor>
       <arglist></arglist>
     </member>
@@ -476324,7 +476316,7 @@
       <type>#define</type>
       <name>P39_COEX_REQ</name>
       <anchorfile>ti-cc35xx-pinctrl_8h.html</anchorfile>
-      <chor>a8e56abf3f5149c1ab691a2b138e68ab2</anchor>
+      <anchor>a8e56abf3f5149c1ab691a2b138e68ab2</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -476749,7 +476741,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>P43_U_UART2_RTS</name>
+      <name>P43_UART2_RTS</name>
       <anchorfile>ti-cc35xx-pinctrl_8h.html</anchorfile>
       <anchor>aaaa810cf64c2c0ddbffbefac5a741055</anchor>
       <arglist></arglist>
@@ -490522,7 +490514,7 @@
       <type>#define</type>
       <name>MSS_RESET_ID_SPI1</name>
       <anchorfile>mchp__mss__reset_8h.html</anchorfile>
-      <anchor>a8bc6396ba5f953343ceddfd5ec01af3d</ahor>
+      <anchor>a8bc6396ba5f953343ceddfd5ec01af3d</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -490999,7 +490991,7 @@
       <anchor>a864e660a6904a5767340f759421832a6</anchor>
       <arglist></arglist>
     </member>
-    <member kind="define">">
+    <member kind="define">
       <type>#define</type>
       <name>NPCX_RESET_PWM1</name>
       <anchorfile>npcx4__reset_8h.html</anchorfile>
@@ -519845,7 +519837,7 @@
     </member>
     <member kind="function" static="yes">
       <type>static void</type>
-    <name>hawkbit_event_init_callback</name>
+      <name>hawkbit_event_init_callback</name>
       <anchorfile>group__hawkbit__event.html</anchorfile>
       <anchor>ga0ec141ff3e11c0e1d0e3f8757ace5010</anchor>
       <arglist>(struct hawkbit_event_callback *callback, hawkbit_event_callback_handler_t handler, enum hawkbit_event_type event)</arglist>
@@ -520240,7 +520232,7 @@
     <member kind="enumvalue">
       <name>FS_MGMT_ERR_FILE_WRITE_FAILED</name>
       <anchorfile>group__mcumgr__fs__mgmt.html</anchorfile>
-      <anchor>gga8454e0b2de7a06135134a9a1dc9c3336a0176764b9c014357d3e1c8ce074312865a</anchor>
+      <anchor>gga8454e0b2de7a06135134a9a1dc9c3336a01764b9c014357d3e1c8ce074312865a</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -528307,7 +528299,7 @@
     <member kind="define">
       <type>#define</type>
       <name>COAP_SERVICE_FOREACH_RESOURCE</name>
-      <anchorfile>group__ap__service.html</anchorfile>
+      <anchorfile>group__coap__service.html</anchorfile>
       <anchor>gaaca92287c495f4afb79e584c47316037</anchor>
       <arglist>(_service, _it)</arglist>
     </member>
@@ -529337,7 +529329,7 @@
       <type>#define</type>
       <name>DNS_SD_SERVICE_MAX_SIZE</name>
       <anchorfile>group__dns__sd.html</anchorfile>
-      <anchor>gab4d208eac1491c45cb47e87c7c90a78c26</anchor>
+      <anchor>gab4d208eac1491c45cb47e87c90a78c26</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -529546,7 +529538,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>ETH_NET_DEVICE_IN_INSTANCE</name>
+      <name>ETH_NET_DEVICE_INIT_INSTANCE</name>
       <anchorfile>group__ethernet.html</anchorfile>
       <anchor>ga3dc27a54b7ae178e8c4daeba4c84aab0</anchor>
       <arglist>(dev_id, name, instance, init_fn, pm, data, config, prio, api, mtu)</arglist>
@@ -529788,7 +529780,7 @@
       <arglist></arglist>
     </member>
     <member kind="enumeration">
-      <typepe></type>
+      <type></type>
       <name>ethernet_stats_type</name>
       <anchorfile>group__ethernet.html</anchorfile>
       <anchor>gabfab900bfd7a9078e7ac2fd6aed9ce83</anchor>
@@ -530925,7 +530917,7 @@
       <name>gptp_sprint_clock_id</name>
       <anchorfile>group__gptp.html</anchorfile>
       <anchor>ga40121c2957d58b0b5bb4468eac5de259</anchor>
-    <arglist>(const uint8_t *clk_id, char *output, size_t output_len)</arglist>
+      <arglist>(const uint8_t *clk_id, char *output, size_t output_len)</arglist>
     </member>
     <member kind="function">
       <type>void</type>
@@ -541232,7 +541224,7 @@
       <type>void</type>
       <name>net_if_set_default</name>
       <anchorfile>group__net__if.html</anchorfile>
-        <anchor>ga0a1f27ec893e1af3c97f130be4616589</anchor>
+      <anchor>ga0a1f27ec893e1af3c97f130be4616589</anchor>
       <arglist>(struct net_if *iface)</arglist>
     </member>
     <member kind="function">
@@ -541603,7 +541595,7 @@
       <type>struct net_in6_addr *</type>
       <name>net_if_ipv6_get_ll</name>
       <anchorfile>group__net__if.html</anchorfile>
-      nchor>ga76ebc895fb5959f7f4a2884024bb4963</anchor>
+      <anchor>ga76ebc895fb5959f7f4a2884024bb4963</anchor>
       <arglist>(struct net_if *iface, enum net_addr_state addr_state)</arglist>
     </member>
     <member kind="function">
@@ -551108,7 +551100,7 @@
     <member kind="enumvalue">
       <name>WIFI_TWT_SETUP_CMD_ALTERNATE</name>
       <anchorfile>group__wifi__mgmt.html</anchorfile>
-      <anchor>g>gga31c78afc89bfdc4b54cee177843f8022a8247cf7843a5d2a7ddf48da1c5be9ae1</anchor>
+      <anchor>gga31c78afc89bfdc4b54cee177843f8022a8247cf7843a5d2a7ddf48da1c5be9ae1</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -551137,7 +551129,7 @@
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
-      <name>WIFI_TWT_RESP_T_RECEIVED</name>
+      <name>WIFI_TWT_RESP_NOT_RECEIVED</name>
       <anchorfile>group__wifi__mgmt.html</anchorfile>
       <anchor>gga4d03aedac13ee4512d7717ac624f319aa757054d1ad2033ebc6b9a0fb1f3b2c72</anchor>
       <arglist></arglist>
@@ -554065,7 +554057,7 @@
     </member>
     <member kind="function" static="yes">
       <type>static void</type>
-      <name>net_buf_push_bebe32</name>
+      <name>net_buf_push_be32</name>
       <anchorfile>group__net__buf.html</anchorfile>
       <anchor>gae4e64a23708ed910fb6c3ab8ba481a4c</anchor>
       <arglist>(struct net_buf *buf, uint32_t val)</arglist>
@@ -554369,7 +554361,7 @@
       <anchor>adc6098773fbea0f7ba1575f4a47649b1</anchor>
       <arglist>(void)</arglist>
     </member>
-</compound>
+  </compound>
   <compound kind="file">
     <name>device.h</name>
     <path>zephyr/</path>
@@ -556207,7 +556199,7 @@
       <type>#define</type>
       <name>ARPHRD_IEEE1394</name>
       <anchorfile>if__arp_8h.html</anchorfile>
-        <anchor>a4d072593e2ce7018e74f42eab74b1506</anchor>
+      <anchor>a4d072593e2ce7018e74f42eab74b1506</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -557169,7 +557161,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>POSIX_REC_MAX_XFER_SIZE</na>
+      <name>POSIX_REC_MAX_XFER_SIZE</name>
       <anchorfile>posix__limits_8h.html</anchorfile>
       <anchor>a17269b771b87209b99c9698c782f0d9b</anchor>
       <arglist></arglist>
@@ -567122,7 +567114,7 @@
   <compound kind="file">
     <name>flash_map.h</name>
     <path>zephyr/storage/</path>
-    <filename>flflash__map_8h.html</filename>
+    <filename>flash__map_8h.html</filename>
     <includes id="include_2zephyr_2types_8h" name="types.h" local="no" import="no" module="no" objc="no">zephyr/types.h</includes>
     <includes id="lib_2libc_2minimal_2include_2sys_2types_8h" name="types.h" local="no" import="no" module="no" objc="no">sys/types.h</includes>
     <includes id="device_8h" name="device.h" local="no" import="no" module="no" objc="no">zephyr/device.h</includes>
@@ -567896,7 +567888,7 @@
     <member kind="function">
       <type>atomic_val_t</type>
       <name>atomic_clear</name>
-      <anchorfile>atomic__arch_8h._8h.html</anchorfile>
+      <anchorfile>atomic__arch_8h.html</anchorfile>
       <anchor>a879b5f540c25fd09f1b84563e3dc8a91</anchor>
       <arglist>(atomic_t *target)</arglist>
     </member>
@@ -638912,7 +638904,7 @@
       <type>uint32_t</type>
       <name>a4</name>
       <anchorfile>structbt__hci__vs__fatal__error__cpu__data__cortex__m.html</anchorfile>
-      <anchor>ac376de594e6da67c443d46b76026</anchor>
+      <anchor>ac376de594e6da67c443d462eecb76026</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -643434,7 +643426,7 @@
     <member kind="variable">
       <type>int(*</type>
       <name>rd</name>
-      <anchorfilrfile>structbt__mesh__blob__io.html</anchorfile>
+      <anchorfile>structbt__mesh__blob__io.html</anchorfile>
       <anchor>a330ec5dcc8d18b84e7fdab9ef6d75f49</anchor>
       <arglist>)(const struct bt_mesh_blob_io *io, const struct bt_mesh_blob_xfer *xfer, const struct bt_mesh_blob_block *block, const struct bt_mesh_blob_chunk *chunk)</arglist>
     </member>
@@ -647325,7 +647317,7 @@
       <anchorfile>structbt__mesh__shell__target.html</anchorfile>
       <anchor>a2cb816bbfd493656d327cd604254fdbd</anchor>
       <arglist></arglist>
-    </mr>
+    </member>
     <member kind="variable">
       <type>uint16_t</type>
       <name>app_idx</name>
@@ -652729,7 +652721,7 @@
       <name>psel</name>
       <anchorfile>structcomp__nrf__comp__diff__config.html</anchorfile>
       <anchor>a32e78a6a82b1baba4d77c2737c2db069</anchor>
-      <arglist></arglirglist>
+      <arglist></arglist>
     </member>
     <member kind="variable">
       <type>enum comp_nrf_comp_sp_mode</type>
@@ -652834,7 +652826,7 @@
       <type>enum comp_nrf_lpcomp_refsel</type>
       <name>refsel</name>
       <anchorfile>structcomp__nrf__lpcomp__config.html</anchorfile>
-      <anchor>ad1022de6c772909a4f8c3d748fe7</anchor>
+      <anchor>ad1022de6c772909a4f8c3d90e0748fe7</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -653125,7 +653117,7 @@
       <anchor>afe2281d1909fa85978077558d6f4b71f</anchor>
       <arglist></arglist>
     </member>
-  </co</compound>
+  </compound>
   <compound kind="struct">
     <name>counter_driver_api</name>
     <filename>structcounter__driver__api.html</filename>
@@ -656169,7 +656161,7 @@
       <type>size_t</type>
       <name>len_max</name>
       <anchorfile>structec__host__cmd__rx__ctx.html</anchorfile>
-      <anchor>a2db5dc5740436c8e0b959472ed0f</anchor>
+      <anchor>a2db5dc5740436c8e0e232b959472ed0f</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -656463,7 +656455,7 @@
       <arglist></arglist>
     </member>
     <member kind="variable">
-      <type>elf32_word</rd</type>
+      <type>elf32_word</type>
       <name>e_version</name>
       <anchorfile>structelf32__ehdr.html</anchorfile>
       <anchor>a4f73aa6711f379fb70a483e99d47f108</anchor>
@@ -658230,7 +658222,7 @@
       <type>evtchn_port_t</type>
       <name>port</name>
       <anchorfile>structevtchn__unmask.html</anchorfile>
-  <anchor>a34554ebad6dea7adb6fcd45111828044</anchor>
+      <anchor>a34554ebad6dea7adb6fcd45111828044</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -659087,7 +659079,7 @@
     <member kind="variable">
       <type>void(*</type>
       <name>custom_fake</name>
-      <anchorfile>structfake__can__remove__rx__rx__filter__Fake.html</anchorfile>
+      <anchorfile>structfake__can__remove__rx__filter__Fake.html</anchorfile>
       <anchor>a74db5a0a96e662194c8864a16d223d26</anchor>
       <arglist>)(const struct device *, int)</arglist>
     </member>
@@ -659954,7 +659946,7 @@
       <arglist></arglist>
     </member>
     <member kind="variable">
-      <tstruct flash_sector *</type>
+      <type>struct flash_sector *</type>
       <name>f_sectors</name>
       <anchorfile>structfcb.html</anchorfile>
       <anchor>afc96f045d541c8d141d3427884f1fb44</anchor>
@@ -660219,7 +660211,7 @@
       <type>flash_api_sfdp_read</type>
       <name>sfdp_read</name>
       <anchorfile>structflash__driver__api.html</anchorfile>
-      <anchor>a0d8122a16fe671099c099cb9c13459fc022c</anchor>
+      <anchor>a0d8122a16fe671099cb9c13459fc022c</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -690177,7 +690169,7 @@
       <type>int</type>
       <name>tm_yday</name>
       <anchorfile>structrtc__time.html</anchorfile>
-      <anchor>837a78fb662831fa3186377d63375</anchor>
+      <anchor>a5a7837a78fb662831fa3186377d63375</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -692503,7 +692495,6 @@
     <member kind="variable">
       <type>enum sdhc_bus_mode</type>
       <name>bus_mode</name>
-me>
       <anchorfile>structsdhc__io.html</anchorfile>
       <anchor>a2b4456b108778aada0d42b8c8107b3e9</anchor>
       <arglist></arglist>
@@ -693399,7 +693390,7 @@ me>
     <member kind="variable">
       <type>int8_t</type>
       <name>shift</name>
-    nchorfile>structsensor__game__rotation__vector__data.html</anchorfile>
+      <anchorfile>structsensor__game__rotation__vector__data.html</anchorfile>
       <anchor>a22817d2c2b6b9e04ab574eb816df5442</anchor>
       <arglist></arglist>
     </member>
@@ -694253,7 +694244,7 @@ me>
       <arglist></arglist>
     </member>
     <member kind="variable">
-      <type>uintuint8_t</type>
+      <type>uint8_t</type>
       <name>config</name>
       <anchorfile>structsf32lb__dma__dt__spec.html</anchorfile>
       <anchor>aa18d2b334d4ad18398a2d557ca3b421b</anchor>
@@ -705373,7 +705364,7 @@ me>
     <member kind="variable">
       <type>uint32_t</type>
       <name>pad0</name>
-      <anchorfile>structvctime__info.html</anchorfile>
+      <anchorfile>structvcpu__time__info.html</anchorfile>
       <anchor>a20339e02cb0bd2993e6d4a293c6f8d3b</anchor>
       <arglist></arglist>
     </member>
@@ -705670,7 +705661,7 @@ me>
     </member>
     <member kind="variable">
       <type>const int64_t *</type>
-      <name>int_menumenu</name>
+      <name>int_menu</name>
       <anchorfile>structvideo__ctrl__query.html</anchorfile>
       <anchor>ad0d74a650e83dece50ca2d46d9e5c750</anchor>
       <arglist></arglist>
@@ -708787,7 +708778,7 @@ me>
       <type>bool</type>
       <name>is_valid</name>
       <anchorfile>structwireguard__allowed__ip.html</anchorfile>
-      <anchor>afc296b40c62a86ee8beb311fb655</anchor>
+      <anchor>afc296b40c62a86ee8beb311fbbab3655</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -709074,7 +709065,7 @@ me>
       <type>uint64_t</type>
       <name>ist4</name>
       <anchorfile>structx86__tss64.html</anchorfile>
-      <anchor>a5c16394639407277f12412aef9a36f62f7f8</anchor>
+      <anchor>a5c1639407277f12412aef9a36f62f7f8</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -717689,17 +717680,17 @@ me>
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
+      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
+      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -718411,7 +718402,7 @@ me>
       <type>#define</type>
       <name>ARDUINO_MKR_HEADER_D2</name>
       <anchorfile>group__arduino-mkr-header.html</anchorfile>
-      <anchor>gae39caad960361cccdbc3fbc38fe540</anchor>
+      <anchor>gae39caad960361cccdbc3fbc38fe54640</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -718765,7 +718756,7 @@ me>
     </member>
   </compound>
   <compound kind="group">
-    <name>arduino-heheader-r3</name>
+    <name>arduino-header-r3</name>
     <title>Arduino Uno (R3) header</title>
     <filename>group__arduino-header-r3.html</filename>
     <file>arduino-header-r3.h</file>
@@ -720202,24 +720193,24 @@ me>
       <arglist>(name, num_bits)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static _Bool</type>
+      <type>static bool</type>
       <name>atomic_test_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga153c7d3a124e95ddf29e6f65bd124e44</anchor>
+      <anchor>ga190ddc108f45e7649689753c08658eae</anchor>
       <arglist>(const atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static _Bool</type>
+      <type>static bool</type>
       <name>atomic_test_and_clear_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga4878e529d511f7e11db63fa5728bd352</anchor>
+      <anchor>ga53159437721084da0ec8ee70ec212472</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static _Bool</type>
+      <type>static bool</type>
       <name>atomic_test_and_set_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga042174774d12e52519be91ee6aeaf2ec</anchor>
+      <anchor>ga7ff45e13aa5f8be5d7a550e49f5c720b</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -720240,21 +720231,21 @@ me>
       <type>static void</type>
       <name>atomic_set_bit_to</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga694d6953cc75e92a4d8e387256c0a2ed</anchor>
-      <arglist>(atomic_t *target, int bit, _Bool val)</arglist>
+      <anchor>gad749f16ca51ffc26e7303988de1b8dbf</anchor>
+      <arglist>(atomic_t *target, int bit, bool val)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>atomic_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gaef275bd78e093e5b5177ef725d0f570a</anchor>
+      <anchor>gab879da5aa1ffcc317adc664c016586f7</anchor>
       <arglist>(atomic_t *target, atomic_val_t old_value, atomic_val_t new_value)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>atomic_ptr_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gac83bb88616b79ffcfff140377bea983d</anchor>
+      <anchor>ga98f03db5ef2b36ff3412506a7f6d9558</anchor>
       <arglist>(atomic_ptr_t *target, atomic_ptr_val_t old_value, atomic_ptr_val_t new_value)</arglist>
     </member>
     <member kind="function">
@@ -721638,7 +721629,7 @@ me>
     <class kind="struct">bt_avrcp_get_curr_player_app_setting_val_cmd</class>
     <class kind="struct">bt_avrcp_app_setting_attr_val</class>
     <class kind="struct">bt_avrcp_get_curr_player_app_setting_val_rsp</class>
-    <class kind="struct">bt_avrcp_set_player_app_set_cmd</class>
+    <class kind="struct">bt_avrcp_set_player_app_setting_val_cmd</class>
     <class kind="struct">bt_avrcp_get_player_app_setting_attr_text_cmd</class>
     <class kind="struct">bt_avrcp_app_setting_attr_text</class>
     <class kind="struct">bt_avrcp_get_player_app_setting_attr_text_rsp</class>
@@ -721865,7 +721856,7 @@ me>
     <member kind="enumvalue">
       <name>BT_AVRCP_RSP_ACCEPTED</name>
       <anchorfile>group__bt__avrcp.html</anchorfile>
-      <anchor>ggaba2d8faec2c3baf7403199ea8a509326a2c93dc0bfd19305d8d19305d8012b73001989cd8</anchor>
+      <anchor>ggaba2d8faec2c3baf7403199ea8a509326a2c93dc0bfd19305d8012b73001989cd8</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -724585,7 +724576,7 @@ me>
       <type>int</type>
       <name>zsock_getsockname</name>
       <anchorfile>group__bsd__sockets.html</anchorfile>
-      <anchor>ga6bf170ed870dff702b513d9c</anchor>
+      <anchor>ga6bf17561e03600ed870dff702b513d9c</anchor>
       <arglist>(int sock, struct net_sockaddr *addr, net_socklen_t *addrlen)</arglist>
     </member>
     <member kind="function">
@@ -724844,7 +724835,7 @@ me>
       <type>#define</type>
       <name>ZSOCK_NI_NUMERICHOST</name>
       <anchorfile>group__bsd__sockets.html</anchorfile>
-      <anchor>gaae950d30c261a1b36261a1b36972fd4e5aa3a3a6</anchor>
+      <anchor>gaae950d30c261a1b36972fd4e5aa3a3a6</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -727786,7 +727777,7 @@ me>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
-      <name>CHARGER_CHARGE_TYS</name>
+      <name>CHARGER_CHARGE_TYPE_BYPASS</name>
       <anchorfile>group__charger__interface.html</anchorfile>
       <anchor>ggaee833a379a8674621d2fdf9b57d1f803abe42aac55841886e2a69b94018918ee8</anchor>
       <arglist></arglist>
@@ -728019,7 +728010,7 @@ me>
     </member>
     <member kind="function">
       <type>int</type>
-      <name>bc12_set_result_cb</nlt_cb</name>
+      <name>bc12_set_result_cb</name>
       <anchorfile>group__b12__interface.html</anchorfile>
       <anchor>ga0db43c4cc595cb76738cf24d97fa5228</anchor>
       <arglist>(const struct device *dev, bc12_callback_t cb, void *user_data)</arglist>
@@ -736819,7 +736810,7 @@ me>
     </member>
     <member kind="enumvalue">
       <name>CELLULAR_MODEM_INFO_MANUFACTURER</name>
-      <anchorfile>group__cellterface.html</anchorfile>
+      <anchorfile>group__cellular__interface.html</anchorfile>
       <anchor>ggad6e38e31d82075c51933fcbb2ff2de30a57c4dde28d72170528954cd7cc21a0e1</anchor>
       <arglist></arglist>
     </member>
@@ -736911,7 +736902,7 @@ me>
     <member kind="enumvalue">
       <name>CELLULAR_REGISTRATION_CSFB_NOT_PREFERRED_ROAMING</name>
       <anchorfile>group__cellular__interface.html</anchorfile>
-      <anchor>gga7309390ed507748fdb72cf078b8e08a4a3e5fd74f719359a8819359a8814e601c47de9d97</anchor>
+      <anchor>gga7309390ed507748fdb72cf078b8e08a4a3e5fd74f719359a8814e601c47de9d97</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -739704,7 +739695,7 @@ me>
       <name>bt_cap_commander_change_microphone_mute_state</name>
       <anchorfile>group__bt__cap.html</anchorfile>
       <anchor>ga19cc7ed5992a528a7795b76e7add6d54</anchor>
-      <arglist>(const struct bt_cap_commander_change_microphone_mute_state_paam)</arglist>
+      <arglist>(const struct bt_cap_commander_change_microphone_mute_state_param *param)</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -739794,7 +739785,7 @@ me>
       <type>#define</type>
       <name>K_CONDVAR_DEFINE</name>
       <anchorfile>group__condvar__apis.html</anchorfile>
-      <anchor>ga770816651e25f7e7dae992a0b2260c21</ancho1</anchor>
+      <anchor>ga770816651e25f7e7dae992a0b2260c21</anchor>
       <arglist>(name)</arglist>
     </member>
     <member kind="function">
@@ -746021,7 +746012,7 @@ me>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
-    BT_CTS_DST_OFFSET_STANDARD_TIME</name>
+      <name>BT_CTS_DST_OFFSET_STANDARD_TIME</name>
       <anchorfile>group__bt__cts.html</anchorfile>
       <anchor>ggaea1ec94140fa450b8493540c1ec2511aa5930b4efad215cbbc9b4ee228b0fa6e7</anchor>
       <arglist></arglist>
@@ -746106,7 +746097,7 @@ me>
       <name>bt_cts_time_to_unix_ms</name>
       <anchorfile>group__bt__cts.html</anchorfile>
       <anchor>ga07893fdc07e448608cde663f3a54d587</anchor>
-      <arglist>(const struct bt_cts_time_format *ct_time, int64_t *unix_ms)unix_ms)</arglist>
+      <arglist>(const struct bt_cts_time_format *ct_time, int64_t *unix_ms)</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -748862,7 +748853,7 @@ me>
     <member kind="enumvalue">
       <name>BT_GAP_ADV_TYPE_ADV_SCAN_IND</name>
       <anchorfile>group__bt__gap__defines.html</anchorfile>
-      <anchor>gga07833ed1f79708d5f6a5d0c2ee48316c135886d9f6d20f7bdba0858c1</anchor>
+      <anchor>gga07833ed1f79708d5f6a5d0c2e01d4dcaae48316c135886d9f6d20f7bdba0858c1</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -749156,7 +749147,7 @@ me>
       <type>#define</type>
       <name>BT_GAP_INIT_CONN_INT_MIN</name>
       <anchorfile>group__bt__gap__defines.html</anchorfile>
-      <anchor>gadaa7f1547c4ea22936087c181d82a552</anchor</anchor>
+      <anchor>gadaa7f1547c4ea22936087c181d82a552</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -752164,7 +752155,7 @@ me>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
-      <name>DMIC_TIVE</name>
+      <name>DMIC_STATE_ACTIVE</name>
       <anchorfile>group__audio__dmic__interface.html</anchorfile>
       <anchor>ggac99a4f579b6aa45bb6cce1f797247a23ae3f1d62885d522598ced88089f4ae8b4</anchor>
       <arglist></arglist>
@@ -752382,7 +752373,7 @@ me>
     <member kind="define">
       <type>#define</type>
       <name>DISK_STATUS_UNINIT</name>
-      <anchorfile>group__disk__drdisk__driver__interface.html</anchorfile>
+      <anchorfile>group__disk__driver__interface.html</anchorfile>
       <anchor>ga533eb718a946ba60e0ad6e0e4fd4f75a</anchor>
       <arglist></arglist>
     </member>
@@ -755182,7 +755173,7 @@ me>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
-      <name>ESPI_VWIRETARGET_BOOT_DONE</name>
+      <name>ESPI_VWIRE_SIGNAL_TARGET_BOOT_DONE</name>
       <anchorfile>group__espi__interface.html</anchorfile>
       <anchor>ggab65a0951a8912d9de398cfec0aef7d35ad99ea62f91b40c8926cda944928e3631</anchor>
       <arglist></arglist>
@@ -755440,7 +755431,7 @@ me>
       <name>espi_get_channel_status</name>
       <anchorfile>group__espi__interface.html</anchorfile>
       <anchor>ga869551e20fc2c3be4311c21c3c53999d</anchor>
-      <arglist>(const struct device *dev, enum espi_chaespi_channel ch)</arglist>
+      <arglist>(const struct device *dev, enum espi_channel ch)</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -758394,7 +758385,7 @@ me>
       <type>static bool</type>
       <name>net_eth_is_addr_broadcast</name>
       <anchorfile>group__ethernet.html</anchorfile>
-      <anchor>ga76a5478c666d87f4aec3d579</anchor>
+      <anchor>ga76a5fe39ce12478c666d87f4aec3d579</anchor>
       <arglist>(struct net_eth_addr *addr)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -758638,7 +758629,7 @@ me>
       <type>#define</type>
       <name>ETHERNET_BRIDGE_FDB_FLAG_DYNAMIC</name>
       <anchorfile>group__eth__bridge__fdb.html</anchorfile>
-      <anchor>ga29bbd35f32e5de29f2e5de29f057a309c3ab1fd9</anchor>
+      <anchor>ga29bbd35f32e5de29f057a309c3ab1fd9</anchor>
       <arglist></arglist>
     </member>
     <member kind="typedef">
@@ -761644,7 +761635,7 @@ me>
     <member kind="enumvalue">
       <name>REG_PLAY</name>
       <anchorfile>group__ft8xx__reference__api.html</anchorfile>
-      <anchor>ggaa3f6afa02b5f4bed90093f659201d008a29570336f1d3a7b15d2f5aa3</anchor>
+      <anchor>ggaa3f6afa02b5f4bed90093f659201d008a29570336f1d3a7b15d2f5b76a816faa3</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -761945,7 +761936,7 @@ me>
       <type>static void</type>
       <name>wr8</name>
       <anchorfile>group__ft8xx__reference__api.html</anchorfile>
-      <anchor>ga1e9c6203ebb7cc15a736d074b736d074bd98c181</anchor>
+      <anchor>ga1e9c6203ebb7cc15a736d074bd98c181</anchor>
       <arglist>(uint32_t address, uint8_t data)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -764499,7 +764490,7 @@ me>
       <name>FOCALTECH_PINMUX</name>
       <anchorfile>group__focaltech__pinctrl__macros.html</anchorfile>
       <anchor>ga7298e4f2acb3abbdbf4e45c54fdc612e</anchor>
-      <arglist>(reg, bi)</arglist>
+      <arglist>(reg, bit, value)</arglist>
     </member>
     <member kind="define">
       <type>#define</type>
@@ -764729,7 +764720,7 @@ me>
       <type>static int</type>
       <name>cbpprintf</name>
       <anchorfile>group__cbprintf__apis.html</anchorfile>
-      <anchor>ga150fa7bb8dfb96db886006c9115e1dd7</ancho7</anchor>
+      <anchor>ga150fa7bb8dfb96db886006c9115e1dd7</anchor>
       <arglist>(cbprintf_cb out, void *ctx, void *packaged)</arglist>
     </member>
     <member kind="function">
@@ -766989,7 +766980,7 @@ me>
       <type>#define</type>
       <name>GPIO_OPEN_DRAIN</name>
       <anchorfile>group__gpio__interface.html</anchorfile>
-   or>ga72b7ac5b3613d972b88268bee9068e35</anchor>
+      <anchor>ga72b7ac5b3613d972b88268bee9068e35</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -767810,7 +767801,6 @@ me>
       <anchorfile>group__bt__gap.html</anchorfile>
       <anchor>ggafbf81dab68b0e484d4742471c722fc28ae33ae9d8e43cce82e47fa73999d415ab</anchor>
       <arglist></arglist>
-    <t>
     </member>
     <member kind="enumvalue">
       <name>BT_LE_ADV_OPT_NO_2M</name>
@@ -770647,7 +770637,7 @@ me>
     <member kind="define">
       <type>#define</type>
       <name>ICM42688_DT_GYRO_ODR_2000</name>
-      <anchorfileicm42688__gyro__data__rate.html</anchorfile>
+      <anchorfile>group__icm42688__gyro__data__rate.html</anchorfile>
       <anchor>ga63914f308453c2b2027c423758c0ac68</anchor>
       <arglist></arglist>
     </member>
@@ -770985,7 +770975,6 @@ me>
     <member kind="define">
       <type>#define</type>
       <name>ICM45686_DT_GYRO_LP</name>
-</name>
       <anchorfile>group__ICM45686__GYRO__POWER__MODES.html</anchorfile>
       <anchor>gaee3b6201bb6d391c52f62d7b81e12fbc</anchor>
       <arglist></arglist>
@@ -772956,7 +772945,7 @@ me>
       <name>HFP_AG_BATTERY_LEVEL_IND</name>
       <anchorfile>group__bt__hfp__ag.html</anchorfile>
       <anchor>gga030c97d703fb45a2055653c51cb1b403a9719aca10a790eb9f62d498bc4bec9d1</anchor>
- glist></arglist>
+      <arglist></arglist>
     </member>
     <member kind="enumeration">
       <type></type>
@@ -776552,7 +776541,7 @@ me>
       <anchor>gga67686f0a5d83697361c655c3fd6e61c6af3e68696cdca6bd202bff26fa804d3e1</anchor>
       <arglist></arglist>
     </member>
-    <member kind="enumvaluenumvalue">
+    <member kind="enumvalue">
       <name>I3C_I2C_SPEED_FMPLUS</name>
       <anchorfile>group__i3c__interface.html</anchorfile>
       <anchor>gga67686f0a5d83697361c655c3fd6e61c6ae28e3d134dd27348a45704402b49cbea</anchor>
@@ -776732,7 +776721,7 @@ me>
       <type>int</type>
       <name>i3c_attach_i3c_device</name>
       <anchorfile>group__i3c__interface.html</anchorfile>
-      <anchor>ga042d1a3315f04e08306b329c</anchor>
+      <anchor>ga042d1a3315f040562534ce08306b329c</anchor>
       <arglist>(struct i3c_device_desc *target)</arglist>
     </member>
     <member kind="function">
@@ -776999,7 +776988,7 @@ me>
       <name>i3c_iodev_submit_fallback</name>
       <anchorfile>group__i3c__interface.html</anchorfile>
       <anchor>ga909d531941cd81850f4a05c51646690d</anchor>
-      <arglist>(const struct device *dev, struct rtio_iodev_o_iodev_sqe *iodev_sqe)</arglist>
+      <arglist>(const struct device *dev, struct rtio_iodev_sqe *iodev_sqe)</arglist>
     </member>
     <member kind="function" static="yes">
       <type>static void</type>
@@ -779785,7 +779774,7 @@ me>
       <type>#define</type>
       <name>IEEE802154_DEFINE_PHY_SUPPORTED_CHANNELS</name>
       <anchorfile>group__ieee802154__driver.html</anchorfile>
-      <anchor>ga78d4df389a7bd11c55e5c7b6838nchor>
+      <anchor>ga78d4df389a7bd11c55e5c7b683897a9b</anchor>
       <arglist>(drv_attr, from, to)</arglist>
     </member>
     <member kind="enumeration">
@@ -795366,7 +795355,7 @@ me>
     </member>
     <member kind="enumvalue">
       <name>SENSOR_CHAN_MAX17055_VFOCV</name>
-      <anchorfile>group__max17055__interfacenterface.html</anchorfile>
+      <anchorfile>group__max17055__interface.html</anchorfile>
       <anchor>gga90757f7b4a0078adedc2907787bb42cda5be3af0c504d700bf1f9ea848a8c9613</anchor>
       <arglist></arglist>
     </member>
@@ -795563,7 +795552,7 @@ me>
     <member kind="enumvalue">
       <name>MAX2221X_FAULT_PIN_OCP</name>
       <anchorfile>group__max2221x__interface.html</anchorfile>
-      <anchor>gga399738e28a4b7c309137d674e4e654309f343b46f117327afe025c789</anchor>
+      <anchor>gga399738e28a4b7c309137d674e433ccb6aae654309f343b46f117327afe025c789</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -822869,7 +822858,7 @@ me>
       <name>DT_INST_NUM_PINCTRLS_BY_IDX</name>
       <anchorfile>group__devicetree-pinctrl.html</anchorfile>
       <anchor>ga1de8198573428ec717733204d91f0391</anchor>
-      <arglist>(inst, pc_idx)</argli)</arglist>
+      <arglist>(inst, pc_idx)</arglist>
     </member>
     <member kind="define">
       <type>#define</type>
@@ -823983,7 +823972,7 @@ me>
     <member kind="enumvalue">
       <name>BT_MESH_BLINK</name>
       <anchorfile>group__bt__mesh__prov.html</anchorfile>
-      <anchor>gga5512b81ef7eeb45b0a12ef622348333011b4f76b036a04e41f1f71e83</anchor>
+      <anchor>gga5512b81ef7eeb45b0a12ef62234c8795ac38333011b4f76b036a04e41f1f71e83</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -824231,7 +824220,7 @@ me>
       <name>bt_mesh_provision</name>
       <anchorfile>group__bt__mesh__prov.html</anchorfile>
       <anchor>ga4ed6e078c1c0f197758c8dbb23db30f6</anchor>
-      <arglist>(const uint8_t net_key[16], uint16, uint16_t net_idx, uint8_t flags, uint32_t iv_index, uint16_t addr, const uint8_t dev_key[16])</arglist>
+      <arglist>(const uint8_t net_key[16], uint16_t net_idx, uint8_t flags, uint32_t iv_index, uint16_t addr, const uint8_t dev_key[16])</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -826456,7 +826445,7 @@ me>
     </member>
   </compound>
   <compound kind="group">
-    <name>pio_rpi_pico_intname>
+    <name>pio_rpi_pico_interface</name>
     <title>Raspberry Pi Pico PIO</title>
     <filename>group__pio__rpi__pico__interface.html</filename>
     <file>pio_rpi_pico.h</file>
@@ -877925,4 +877914,13 @@ me>
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-agfile>
+   <title>Introduction</title>
+    <filename>index.html</filename>
+    <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
+  </compound>
+</tagfile>
+/compound>
+</tagfile>
+ainpage</docanchor>
+  </compound>
+</tagfile>
