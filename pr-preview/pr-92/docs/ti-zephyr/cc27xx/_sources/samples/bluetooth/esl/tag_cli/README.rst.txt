@@ -37,13 +37,12 @@ CLI Commands
 
 The sample provides the following shell commands under the ``esl_tag`` namespace:
 
-* ``bt_on`` - Initialize Bluetooth stack and start advertising
+* ``init [flag]`` - Initialize the Bluetooth stack and ESL tag
 * ``start`` - Start ESL tag advertising
 * ``stop`` - Stop ESL tag advertising
 * ``config_image <flag>`` - Configure display image settings
 * ``config_bs`` - Configure Basic State service needed bit
 * ``get_time`` - Get current synchronized time
-* ``disconnection_on_fr <mode>`` - Set disconnection behavior on factory reset
 * ``reset`` - Perform ESL tag factory reset
 
 GATT Services
@@ -82,6 +81,8 @@ The tag supports:
 Requirements
 ************
 
+* The ESL core library from the ``ble_ti`` module (``BT_esl_api.h``, ``BT_esl_pl.h``).
+  Run ``ble_ti/zephyr/ble_setup.sh`` to build and copy it before building this sample.
 * A board with Bluetooth LE support
 * A controller that supports:
   - Extended Advertising
@@ -168,11 +169,11 @@ Testing
 3. Use the tag CLI commands to configure the tag
 4. Use the Access Point to discover and control the tag:
 
-   a. Tag: ``esl_tag bt_on`` - Initialize and start advertising
-   b. AP: ``esl_ap bt_on`` - Initialize Access Point
+   a. Tag: ``esl_tag init`` then ``esl_tag start`` - Initialize and start advertising
+   b. AP: ``esl_ap init`` - Initialize Access Point
    c. AP: ``esl_ap start_scan`` - Discover the tag
-   d. AP: ``esl_ap connect <addr>`` - Connect to the tag
-   e. AP: ``esl_ap ping <Grp ID> <ESL ID>`` - Ping
+   d. AP: ``esl_ap connect_esl`` - Connect to the tag
+   e. AP: ``esl_ap ping`` - Ping
 
 Tag Configuration
 =================

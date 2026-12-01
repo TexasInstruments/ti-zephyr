@@ -32,21 +32,26 @@ CLI Commands
 
 The sample provides the following shell commands under the ``esl_ap`` namespace:
 
-* ``bt_on`` - Initialize Bluetooth stack
+* ``init`` - Initialize the Bluetooth stack and ESL access point
 * ``start_scan`` - Start scanning for ESL tags
 * ``stop_scan`` - Stop scanning operation
-* ``discover <Grp ID> <ESL ID>`` - Discover ESL services on a specific tag
+* ``discover <addr>`` - Discover ESL services on a connected tag
+* ``add_esl`` - Add an ESL tag to the device table (see sample output below)
 * ``start_padv`` - Start periodic advertising
 * ``stop_padv`` - Stop periodic advertising
-* ``connect <Grp ID> <ESL ID>`` - Connect to an ESL tag
-* ``disconnect <Grp ID> <ESL ID>`` - Disconnect from an ESL tag
-* ``led_control <Grp ID> <ESL ID> <led_index> <clr brightness> <flsh pattern> <rpt type> [delay in s]`` - Control tag LED
-* ``display_update <Grp ID> <ESL ID> <display_index> <image index> [delay in s]`` - Update tag display
+* ``connect_esl`` - Connect to an ESL tag
+* ``disconnect_esl`` - Disconnect from an ESL tag
+* ``config_esl`` - Configure an ESL tag
+* ``control_led`` - Control a tag LED
+* ``display_image`` - Display an image on a tag
+* ``upload_image`` - Upload an image to a tag
 * ``sensor_info <Grp ID> <ESL ID>`` - Read sensor information from tag
 
 Requirements
 ************
 
+* The ESL core library from the ``ble_ti`` module (``BT_esl_api.h``, ``BT_esl_pl.h``).
+  Run ``ble_ti/zephyr/ble_setup.sh`` to build and copy it before building this sample.
 * A board with Bluetooth LE support
 * A controller that supports:
 
@@ -108,7 +113,7 @@ Testing
 2. Build and flash the Tag CLI sample to one or more other boards
 3. Use the CLI commands to:
 
-   a. Initialize Bluetooth: ``esl_ap bt_on``
+   a. Initialize the access point: ``esl_ap init``
    b. Start scanning: ``esl_ap start_scan``
    c. Start periodic advertising: ``esl_ap start_padv``
    d. Connect to discovered tags and configure them

@@ -130,16 +130,19 @@ retrieval.</p>
 <h3>CLI Commands<a class="headerlink" href="#cli-commands" title="Link to this heading"></a></h3>
 <p>The sample provides the following shell commands under the <code class="docutils literal notranslate"><span class="pre">esl_ap</span></code> namespace:</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">bt_on</span></code> - Initialize Bluetooth stack</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">init</span></code> - Initialize the Bluetooth stack and ESL access point</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">start_scan</span></code> - Start scanning for ESL tags</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">stop_scan</span></code> - Stop scanning operation</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">discover</span> <span class="pre">&lt;Grp</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;ESL</span> <span class="pre">ID&gt;</span></code> - Discover ESL services on a specific tag</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">discover</span> <span class="pre">&lt;addr&gt;</span></code> - Discover ESL services on a connected tag</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">add_esl</span></code> - Add an ESL tag to the device table (see sample output below)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">start_padv</span></code> - Start periodic advertising</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">stop_padv</span></code> - Stop periodic advertising</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">connect</span> <span class="pre">&lt;Grp</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;ESL</span> <span class="pre">ID&gt;</span></code> - Connect to an ESL tag</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">disconnect</span> <span class="pre">&lt;Grp</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;ESL</span> <span class="pre">ID&gt;</span></code> - Disconnect from an ESL tag</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">led_control</span> <span class="pre">&lt;Grp</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;ESL</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;led_index&gt;</span> <span class="pre">&lt;clr</span> <span class="pre">brightness&gt;</span> <span class="pre">&lt;flsh</span> <span class="pre">pattern&gt;</span> <span class="pre">&lt;rpt</span> <span class="pre">type&gt;</span> <span class="pre">[delay</span> <span class="pre">in</span> <span class="pre">s]</span></code> - Control tag LED</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">display_update</span> <span class="pre">&lt;Grp</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;ESL</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;display_index&gt;</span> <span class="pre">&lt;image</span> <span class="pre">index&gt;</span> <span class="pre">[delay</span> <span class="pre">in</span> <span class="pre">s]</span></code> - Update tag display</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">connect_esl</span></code> - Connect to an ESL tag</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">disconnect_esl</span></code> - Disconnect from an ESL tag</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">config_esl</span></code> - Configure an ESL tag</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">control_led</span></code> - Control a tag LED</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">display_image</span></code> - Display an image on a tag</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">upload_image</span></code> - Upload an image to a tag</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">sensor_info</span> <span class="pre">&lt;Grp</span> <span class="pre">ID&gt;</span> <span class="pre">&lt;ESL</span> <span class="pre">ID&gt;</span></code> - Read sensor information from tag</p></li>
 </ul>
 </section>
@@ -147,6 +150,8 @@ retrieval.</p>
 <section id="requirements">
 <h2>Requirements<a class="headerlink" href="#requirements" title="Link to this heading"></a></h2>
 <ul class="simple">
+<li><p>The ESL core library from the <code class="docutils literal notranslate"><span class="pre">ble_ti</span></code> module (<code class="docutils literal notranslate"><span class="pre">BT_esl_api.h</span></code>, <code class="docutils literal notranslate"><span class="pre">BT_esl_pl.h</span></code>).
+Run <code class="docutils literal notranslate"><span class="pre">ble_ti/zephyr/ble_setup.sh</span></code> to build and copy it before building this sample.</p></li>
 <li><p>A board with Bluetooth LE support</p></li>
 <li><p>A controller that supports:</p>
 <ul>
@@ -204,7 +209,7 @@ act as ESL tags responding to this Access Point.</p>
 <li><p>Build and flash the Tag CLI sample to one or more other boards</p></li>
 <li><p>Use the CLI commands to:</p>
 <ol class="loweralpha simple">
-<li><p>Initialize Bluetooth: <code class="docutils literal notranslate"><span class="pre">esl_ap</span> <span class="pre">bt_on</span></code></p></li>
+<li><p>Initialize the access point: <code class="docutils literal notranslate"><span class="pre">esl_ap</span> <span class="pre">init</span></code></p></li>
 <li><p>Start scanning: <code class="docutils literal notranslate"><span class="pre">esl_ap</span> <span class="pre">start_scan</span></code></p></li>
 <li><p>Start periodic advertising: <code class="docutils literal notranslate"><span class="pre">esl_ap</span> <span class="pre">start_padv</span></code></p></li>
 <li><p>Connect to discovered tags and configure them</p></li>

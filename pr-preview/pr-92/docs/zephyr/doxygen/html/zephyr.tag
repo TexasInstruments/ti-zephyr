@@ -567662,24 +567662,24 @@
       <arglist>(name, num_bits)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga190ddc108f45e7649689753c08658eae</anchor>
+      <anchor>ga153c7d3a124e95ddf29e6f65bd124e44</anchor>
       <arglist>(const atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_clear_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga53159437721084da0ec8ee70ec212472</anchor>
+      <anchor>ga4878e529d511f7e11db63fa5728bd352</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_set_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga7ff45e13aa5f8be5d7a550e49f5c720b</anchor>
+      <anchor>ga042174774d12e52519be91ee6aeaf2ec</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -567700,21 +567700,21 @@
       <type>static void</type>
       <name>atomic_set_bit_to</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gad749f16ca51ffc26e7303988de1b8dbf</anchor>
-      <arglist>(atomic_t *target, int bit, bool val)</arglist>
+      <anchor>ga694d6953cc75e92a4d8e387256c0a2ed</anchor>
+      <arglist>(atomic_t *target, int bit, _Bool val)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gab879da5aa1ffcc317adc664c016586f7</anchor>
+      <anchor>gaef275bd78e093e5b5177ef725d0f570a</anchor>
       <arglist>(atomic_t *target, atomic_val_t old_value, atomic_val_t new_value)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_ptr_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga98f03db5ef2b36ff3412506a7f6d9558</anchor>
+      <anchor>gac83bb88616b79ffcfff140377bea983d</anchor>
       <arglist>(atomic_ptr_t *target, atomic_ptr_val_t old_value, atomic_ptr_val_t new_value)</arglist>
     </member>
     <member kind="function">
@@ -720200,24 +720200,24 @@
       <arglist>(name, num_bits)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga190ddc108f45e7649689753c08658eae</anchor>
+      <anchor>ga153c7d3a124e95ddf29e6f65bd124e44</anchor>
       <arglist>(const atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_clear_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga53159437721084da0ec8ee70ec212472</anchor>
+      <anchor>ga4878e529d511f7e11db63fa5728bd352</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_set_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga7ff45e13aa5f8be5d7a550e49f5c720b</anchor>
+      <anchor>ga042174774d12e52519be91ee6aeaf2ec</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -720238,21 +720238,21 @@
       <type>static void</type>
       <name>atomic_set_bit_to</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gad749f16ca51ffc26e7303988de1b8dbf</anchor>
-      <arglist>(atomic_t *target, int bit, bool val)</arglist>
+      <anchor>ga694d6953cc75e92a4d8e387256c0a2ed</anchor>
+      <arglist>(atomic_t *target, int bit, _Bool val)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gab879da5aa1ffcc317adc664c016586f7</anchor>
+      <anchor>gaef275bd78e093e5b5177ef725d0f570a</anchor>
       <arglist>(atomic_t *target, atomic_val_t old_value, atomic_val_t new_value)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_ptr_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga98f03db5ef2b36ff3412506a7f6d9558</anchor>
+      <anchor>gac83bb88616b79ffcfff140377bea983d</anchor>
       <arglist>(atomic_ptr_t *target, atomic_ptr_val_t old_value, atomic_ptr_val_t new_value)</arglist>
     </member>
     <member kind="function">
@@ -877920,4 +877920,6 @@
     <filename>index.html</filename>
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
+</tagfile>
+ </compound>
 </tagfile>
