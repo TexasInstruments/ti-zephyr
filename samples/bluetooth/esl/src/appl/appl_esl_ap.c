@@ -140,6 +140,8 @@ DECL_STATIC UCHAR multiple_cmd_flag = BT_ESL_FALSE;
 DECL_STATIC BT_ESL_OTS_CALLBACK appl_ots_cb;
 /** Dynamically allocated image data buffer */
 static UCHAR *image_data = NULL;
+/* Address of the tag that owns the in-progress image upload */
+static BT_ESL_BD_ADDR image_owner_addr;
 #endif /* APPL_ESL_AP_OTS_SUPPORT */
 /* --------------------------------------------- Functions */
 
@@ -242,8 +244,12 @@ void appl_disconnected_ind_cb(BT_ESL_ADDR *esl_addr, void *blob)
     esl_addr->group_id, esl_addr->esl_id);
 
 #ifdef APPL_ESL_AP_OTS_SUPPORT
-    /* Free image data on disconnect */
-    appl_esl_ap_free_image_data();
+    /* Free image data only if the disconnecting tag owns the upload */
+    if ((NULL != bd_addr) && (NULL != image_data) &&
+        (0 == memcmp(bd_addr->addr, image_owner_addr.addr, sizeof(image_owner_addr.addr))))
+    {
+        appl_esl_ap_free_image_data();
+    }
 #endif /* APPL_ESL_AP_OTS_SUPPORT */
 
     if (NULL != bd_addr)
@@ -1582,6 +1588,9 @@ API_RESULT appl_esl_ap_upload_image(BT_ESL_ADDR * esl_addr, UCHAR image_idx, UIN
 
             /* Fill with test pattern */
             BT_ESL_mem_set(image_data, 'A', image_size);
+
+            /* Remember which tag owns this upload */
+            image_owner_addr = esl_tag->esl_bd_addr;
 
             /* Upload image */
             retval = BT_esl_upload_image_pl

@@ -12,6 +12,7 @@
 /* --------------------------------------------- Header File Inclusion */
 #include <zephyr/types.h>
 #include <stddef.h>
+#include <string.h>
 #include <errno.h>
 #include <zephyr/kernel.h>
 #include <zephyr/sys/printk.h>
@@ -999,7 +1000,12 @@ API_RESULT BT_esl_pawr_connect_pl(BT_ESL_BD_ADDR * bd_addr, UCHAR subevent)
     conn = NULL;
     retval = BT_ESL_API_SUCCESS;
 
-    if (bd_addr != NULL)
+    if (NULL == adv_pawr)
+    {
+        ESL_PL_ERR("[ESL PL]: PAwR advertising not started");
+        retval = BT_ESL_API_FAILURE;
+    }
+    else if (bd_addr != NULL)
     {
         BT_ESL_COPY_BD_ADDR(conn_addr.a.val, (uint8_t *)bd_addr->addr);
         BT_ESL_COPY_TYPE(conn_addr.type, (uint8_t)bd_addr->type);
@@ -2149,7 +2155,7 @@ API_RESULT BT_esl_update_complete_name_pl(UCHAR * complete_name, UINT16 length)
 {
     API_RESULT retval;
     int err;
-    CHAR device_name[BT_ESL_MAX_DEVICE_NAME_LEN];
+    CHAR device_name[BT_ESL_MAX_DEVICE_NAME_LEN + 1U];
 
     /* Init */
     retval = BT_ESL_API_SUCCESS;
@@ -2259,21 +2265,39 @@ API_RESULT BT_esl_start_advertise_pl(void)
 
     if (BT_ESL_API_SUCCESS == retval)
     {
+#ifdef ZEPHYR_4_0_0_OR_LATER
+        {
+            /* Advertise the runtime name (may differ from CONFIG_BT_DEVICE_NAME) */
+            const char *rt_name = bt_get_name();
+            ad[2].data = (const uint8_t *)rt_name;
+            ad[2].data_len = (uint8_t)strlen(rt_name);
+        }
+#endif /* ZEPHYR_4_0_0_OR_LATER */
+
         /* Set advertising data */
         err = bt_le_ext_adv_set_data(ext_adv_tag, ad, ARRAY_SIZE(ad), NULL, 0);
         if (err)
         {
             ESL_PL_ERR("[ESL PL]: Failed to set advertising data (err %d)", err);
             bt_le_ext_adv_delete(ext_adv_tag);
+            ext_adv_tag = NULL;
             retval = BT_ESL_API_FAILURE;
         }
 
         /* Start advertising */
-        err = bt_le_ext_adv_start(ext_adv_tag, BT_LE_EXT_ADV_START_DEFAULT);
+        if (BT_ESL_API_SUCCESS == retval)
+        {
+            err = bt_le_ext_adv_start(ext_adv_tag, BT_LE_EXT_ADV_START_DEFAULT);
+        }
+        else
+        {
+            err = 0;
+        }
         if (err)
         {
             ESL_PL_ERR("[ESL PL]: Failed to start extended advertising (err %d)", err);
             bt_le_ext_adv_delete(ext_adv_tag);
+            ext_adv_tag = NULL;
             retval = BT_ESL_API_FAILURE;
         }
     }
@@ -2588,6 +2612,13 @@ API_RESULT BT_esl_padv_sync_transfer_subscribe_pl
 
         /* Get conn param */
         conn = bt_conn_lookup_addr_le(BT_ID_DEFAULT, &conn_addr);
+
+        if (NULL == conn)
+        {
+            /* A NULL conn would change the default policy for all connections */
+            ESL_PL_ERR ("[ESL PL]: PAST subscribe: connection not found");
+            return BT_ESL_API_FAILURE;
+        }
     }
 
     /**
@@ -2633,6 +2664,12 @@ API_RESULT BT_esl_padv_sync_transfer_unsubscribe_pl
 
         /* Get conn param */
         conn = bt_conn_lookup_addr_le(BT_ID_DEFAULT, &conn_addr);
+
+        if (NULL == conn)
+        {
+            ESL_PL_ERR ("[ESL PL]: PAST unsubscribe: connection not found");
+            return BT_ESL_API_FAILURE;
+        }
     }
 
     err = bt_le_per_adv_sync_transfer_unsubscribe(conn);
@@ -2978,6 +3015,10 @@ static uint8_t esl_discovery_cb_pl
  */
 API_RESULT BT_esl_discover_esl_service_pl(BT_ESL_BD_ADDR * bd_addr)
 {
+    static const struct bt_uuid_16 esl_service_uuid_val =
+        BT_UUID_INIT_16(BT_ESL_GATT_ESL_SERVICE);
+    const struct bt_uuid *esl_service_uuid = &esl_service_uuid_val.uuid;
+
     uint8_t conn_idx;
     API_RESULT retval;
     int err;
@@ -3005,6 +3046,7 @@ API_RESULT BT_esl_discover_esl_service_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR (
                 "[ESL PL]: Invalid connection index: %d", conn_idx);
+                bt_conn_unref(conn);
                 return BT_ESL_API_FAILURE;
             }
 
@@ -3013,14 +3055,15 @@ API_RESULT BT_esl_discover_esl_service_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR (
                 "[ESL PL]: Service discovery already in progress for connection index %d", conn_idx);
+                bt_conn_unref(conn);
                 return BT_ESL_API_FAILURE;
             }
 
             /* Mark discovery as in progress for this connection */
             attr_handles[conn_idx].discovery_in_progress = BT_ESL_TRUE;
 
-            /* Set up discovery parameters */
-            attr_handles[conn_idx].discover_params.uuid = BT_UUID_DECLARE_16(BT_ESL_GATT_ESL_SERVICE);
+            /* Set up discovery parameters (UUID must outlive this function) */
+            attr_handles[conn_idx].discover_params.uuid = esl_service_uuid;
             attr_handles[conn_idx].discover_params.func = esl_discovery_cb_pl;
             attr_handles[conn_idx].discover_params.start_handle = 0x0001;
             attr_handles[conn_idx].discover_params.end_handle = 0xffff;
@@ -3034,6 +3077,7 @@ API_RESULT BT_esl_discover_esl_service_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR ("[ESL PL]:Service discovery failed to start (err %d)", err);
                 attr_handles[conn_idx].discovery_in_progress = BT_ESL_FALSE;
+                retval = BT_ESL_API_FAILURE;
             }
             else
             {
@@ -3128,7 +3172,7 @@ static uint8_t gatt_read_cb_pl
                                          (
                                              &bd_addr,
                                              handle,
-                                             err,
+                                             (0U != err) ? err : BT_ATT_ERR_UNLIKELY,
                                              NULL,
                                              0U
                                           );
@@ -3172,7 +3216,7 @@ static uint8_t gatt_read_cb_pl
                                          (
                                              &bd_addr,
                                              handle,
-                                             err,
+                                             (uint8_t)temp_err,
                                              NULL,
                                              0U
                                          );
@@ -3268,8 +3312,6 @@ API_RESULT BT_esl_gatt_read_characteristic_pl
                         read_sessions[conn_idx].read_params->single.offset = 0U;
                         /* Initiate GATT read operation */
                         err = bt_gatt_read(conn, read_sessions[conn_idx].read_params);
-                        /* Release the reference after starting the read operation */
-                        bt_conn_unref(conn);
 
                         if (err)
                         {
@@ -3285,6 +3327,9 @@ API_RESULT BT_esl_gatt_read_characteristic_pl
                     }
                 }
             }
+
+            /* Release the lookup reference on every path */
+            bt_conn_unref(conn);
         }
         else
         {
@@ -3449,8 +3494,6 @@ API_RESULT BT_esl_gatt_write_characteristic_pl
 
                         /* Initiate GATT write operation */
                         err = bt_gatt_write(conn, write_sessions[conn_idx].write_params);
-                        /* Release the reference after starting the write operation */
-                        bt_conn_unref(conn);
 
                         if (err)
                         {
@@ -3467,6 +3510,9 @@ API_RESULT BT_esl_gatt_write_characteristic_pl
                     }
                 }
             }
+
+            /* Release the lookup reference on every path */
+            bt_conn_unref(conn);
         }
         else
         {
@@ -3580,6 +3626,12 @@ static uint8_t cp_notify_func
 {
     BT_ESL_BD_ADDR bd_addr;
 
+    if (NULL == data)
+    {
+        /* Subscription removed */
+        return BT_GATT_ITER_STOP;
+    }
+
     if (conn != NULL)
     {
         /* Copy the peer address */
@@ -3658,7 +3710,9 @@ API_RESULT BT_esl_gatt_write_cccd_pl
     bt_addr_le_t conn_addr;
     int err;
     API_RESULT retval;
-    static struct bt_gatt_subscribe_params subscribe_params;
+    /* One live subscription (control point) per connection */
+    static struct bt_gatt_subscribe_params subscribe_params[CONFIG_BT_MAX_CONN];
+    uint8_t conn_idx;
 
     /* Init */
     conn = NULL;
@@ -3682,14 +3736,22 @@ API_RESULT BT_esl_gatt_write_cccd_pl
 
         if (conn != NULL)
         {
+            conn_idx = bt_conn_index(conn);
 
-            subscribe_params.ccc_handle = cccd_handle;
-            subscribe_params.value_handle = attr_handle;
-            subscribe_params.value = cccd_value;
-            subscribe_params.notify = cp_notify_func;
-            subscribe_params.subscribe = cp_subscribe_cb;
+            if (conn_idx >= CONFIG_BT_MAX_CONN)
+            {
+                ESL_PL_ERR("[ESL PL]: Invalid connection index: %d", conn_idx);
+                bt_conn_unref(conn);
+                return BT_ESL_API_FAILURE;
+            }
 
-            err = bt_gatt_subscribe(conn, &subscribe_params);
+            subscribe_params[conn_idx].ccc_handle = cccd_handle;
+            subscribe_params[conn_idx].value_handle = attr_handle;
+            subscribe_params[conn_idx].value = cccd_value;
+            subscribe_params[conn_idx].notify = cp_notify_func;
+            subscribe_params[conn_idx].subscribe = cp_subscribe_cb;
+
+            err = bt_gatt_subscribe(conn, &subscribe_params[conn_idx]);
             /* Release the reference after the operation */
             bt_conn_unref(conn);
 
@@ -4055,6 +4117,11 @@ static ssize_t control_point_cccd_write
 
     ESL_PL_TRC ("[ESL PL]: <- control_point_cccd_write");
 
+    if (0U != att_err)
+    {
+        return BT_GATT_ERR(att_err);
+    }
+
     return sizeof(value);
 }
 
@@ -4417,6 +4484,7 @@ API_RESULT BT_esl_gatt_notify_pl
                 if (BT_ESL_API_SUCCESS != retval)
                 {
                     ESL_PL_ERR("[ESL PL]: Failed to start notification timer (err %d)", retval);
+                    BT_ESL_free_mem(ntf_data);
                 }
                 else
                 {
@@ -4855,7 +4923,8 @@ static bool is_discovery_complete(uint8_t conn_idx)
         atomic_test_bit(&ots_discovery_session[conn_idx].state, DISC_OTS_SIZE_BIT) &&
         atomic_test_bit(&ots_discovery_session[conn_idx].state, DISC_OTS_ID_BIT) &&
         atomic_test_bit(&ots_discovery_session[conn_idx].state, DISC_OTS_PROPERTIES_BIT) &&
-        atomic_test_bit(&ots_discovery_session[conn_idx].state, DISC_OTS_ACTION_CP_BIT));
+        atomic_test_bit(&ots_discovery_session[conn_idx].state, DISC_OTS_ACTION_CP_BIT) &&
+        atomic_test_bit(&ots_discovery_session[conn_idx].state, DISC_OTS_LIST_CP_BIT));
 }
 
 void update_ots_attr_handle_pl(const struct bt_uuid *uuid, uint16_t handle, uint8_t conn_idx)
@@ -5115,6 +5184,7 @@ API_RESULT BT_esl_discover_ots_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR (
                 "[ESL PL]: Invalid connection index: %d", conn_idx);
+                bt_conn_unref(conn);
                 return BT_ESL_API_FAILURE;
             }
 
@@ -5123,6 +5193,7 @@ API_RESULT BT_esl_discover_ots_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR (
                 "[ESL PL]: Service discovery already in progress for connection index %d", conn_idx);
+                bt_conn_unref(conn);
                 return BT_ESL_API_FAILURE;
             }
 
@@ -5146,6 +5217,7 @@ API_RESULT BT_esl_discover_ots_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR ("[ESL PL]: OTS Service discovery failed to start (err %d)", err);
                 ots_discovery_session[conn_idx].discovery_in_progress = BT_ESL_FALSE;
+                retval = BT_ESL_API_FAILURE;
             }
             else
             {
@@ -5373,17 +5445,8 @@ static uint8_t dis_discovery_cb_pl
         else
         {
             dis_discovery_session[conn_idx].discovery_in_progress = BT_ESL_FALSE;
-            /* Discover CCCD of control point char */
-            if (is_discovery_complete(conn_idx))
-            {
-                /* Discovery completed */
-                ESL_PL_TRC("[ESL PL]: DIS Discovery Completed");
-            }
-            else
-            {
-                /* Discovery process failed */
-                ESL_PL_TRC("[ESL PL]: DIS Discovery failed");
-            }
+            /* DIS discovery is independent of OTS state */
+            ESL_PL_TRC("[ESL PL]: DIS Discovery Completed");
             retval = BT_GATT_ITER_STOP;
         }
         break;
@@ -5429,6 +5492,7 @@ API_RESULT BT_esl_discover_dis_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR (
                 "[ESL PL]: Invalid connection index: %d", conn_idx);
+                bt_conn_unref(conn);
                 return BT_ESL_API_FAILURE;
             }
 
@@ -5437,6 +5501,7 @@ API_RESULT BT_esl_discover_dis_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR (
                 "[ESL PL]: Service discovery already in progress for connection index %d", conn_idx);
+                bt_conn_unref(conn);
                 return BT_ESL_API_FAILURE;
             }
 
@@ -5462,6 +5527,7 @@ API_RESULT BT_esl_discover_dis_pl(BT_ESL_BD_ADDR * bd_addr)
             {
                 ESL_PL_ERR ("[ESL PL]: DIS Service discovery failed to start (err %d)", err);
                 dis_discovery_session[conn_idx].discovery_in_progress = BT_ESL_FALSE;
+                retval = BT_ESL_API_FAILURE;
             }
             else
             {

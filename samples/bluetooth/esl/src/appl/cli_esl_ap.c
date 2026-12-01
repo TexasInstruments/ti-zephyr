@@ -89,8 +89,14 @@ static int str_to_array_le
         return -1;
     }
 
+    if ((str_len / 2) > size)
+    {
+        CONSOLE_OUT("Hex string too long (max %d bytes)", size);
+        return -1;
+    }
+
     /* Init */
-    bytes_to_convert = (str_len / 2) > size ? size : (str_len / 2);
+    bytes_to_convert = str_len / 2;
 
     /* Convert hex string to bytes using hex2bin */
     converted = hex2bin(str, str_len, array, bytes_to_convert);
@@ -118,8 +124,13 @@ int cmd_ap_init(const struct shell *shell, size_t argc, char **argv)
     /* Init */
     retval = BT_ESL_AP_SUCCESS;
 
-    /* Initialize the ESL tag */
-    appl_init_esl();
+    /* Initialize the ESL AP; completion is reported asynchronously */
+    retval = appl_init_esl();
+    if (BT_ESL_API_SUCCESS != retval)
+    {
+        CONSOLE_OUT("ESL AP init failed (0x%04X)", retval);
+        return -EIO;
+    }
 
     CONSOLE_OUT("ESL AP Initialized!");
 
@@ -828,10 +839,15 @@ int cmd_eslp_display_image_command(const struct shell *shell, size_t argc, char 
             "[Abs time flag] [delay in s/absolute time]\n");
             return -ENOEXEC;
         }
-        abs_time_flag = (UINT32)strtol(argv[5], NULL, 10);
+        abs_time_flag = (UCHAR)strtoul(argv[5], NULL, 10);
+        if ((BT_ESL_FALSE != abs_time_flag) && (BT_ESL_TRUE != abs_time_flag))
+        {
+            CONSOLE_OUT("Invalid Abs time flag. Use 0 or 1.\n");
+            return -EINVAL;
+        }
         if (BT_ESL_FALSE != abs_time_flag)
         {
-            absolute_time = (UINT32)strtol(argv[6], NULL, 16);
+            absolute_time = (UINT32)strtoul(argv[6], NULL, 16);
         }
         else
         {
@@ -933,10 +949,15 @@ int cmd_eslp_led_control_command(const struct shell *shell, size_t argc, char **
                     " <clr brightness> <flsh pattern> <rpt type> [Abs time flag] [delay in s/absolute time]\n");
             return -ENOEXEC;
         }
-        abs_time_flag = (UINT32)strtol(argv[7], NULL, 10);
+        abs_time_flag = (UCHAR)strtoul(argv[7], NULL, 10);
+        if ((BT_ESL_FALSE != abs_time_flag) && (BT_ESL_TRUE != abs_time_flag))
+        {
+            CONSOLE_OUT("Invalid Abs time flag. Use 0 or 1.\n");
+            return -EINVAL;
+        }
         if (BT_ESL_FALSE != abs_time_flag)
         {
-            absolute_time = (UINT32)strtol(argv[8], NULL, 16);
+            absolute_time = (UINT32)strtoul(argv[8], NULL, 16);
         }
         else
         {

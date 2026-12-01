@@ -1757,6 +1757,14 @@ API_RESULT appl_esl_display_timed_image_handler(UCHAR* data, UINT16 datalen)
                              &display_index,
                              sizeof(display_index)
                          );
+                if (BT_ESL_API_SUCCESS != retval)
+                {
+                    /* Roll back: the command will never run */
+                    appl_esl_display_image[display_index].image_control_timer_handle =
+                        BT_ESL_TIMER_HANDLE_INIT_VAL;
+                    APPL_ESL_INIT_DISPLAY_IMAGE_PARAMS(&appl_esl_display_image[display_index]);
+                    appl_esl_update_basic_state();
+                }
             }
             else
             {
@@ -1824,8 +1832,8 @@ void appl_esl_display_timed_control_timer_handler(void* t_data, UINT16 t_datalen
     APPL_ESL_INF(
     "[APPL]: Clearing Display image control params for Index %d\n", display_index);
 
+    /* Keep appl_esl_display_info: the image stays displayed after expiry */
     APPL_ESL_INIT_DISPLAY_IMAGE_PARAMS(&appl_esl_display_image[display_index]);
-    APPL_ESL_INIT_DISPLAY_DATA_STRUCT(&appl_esl_display_info[display_index]);
 
     /* update basic state after resetting display structure */
     appl_esl_update_basic_state();
@@ -1851,7 +1859,8 @@ UINT32 appl_esl_get_timeout_value
      */
     else if (recd_abs_time < current_abs_time)
     {
-        time_offset = ((0xFFFFFFFF - current_abs_time) + recd_abs_time);
+        /* Unsigned subtraction wraps modulo 2^32, which includes the wrap-to-zero tick */
+        time_offset = (recd_abs_time - current_abs_time);
     }
 
     return time_offset;
@@ -2160,6 +2169,10 @@ API_RESULT appl_esl_led_timed_control_req_handler(UCHAR* data, UINT16 datalen)
                 if (BT_ESL_API_SUCCESS != retval)
                 {
                     APPL_ESL_TRC("[APPL]: BT_ESL_start_timer retval 0x%04X", retval);
+
+                    /* Roll back: the command will never run */
+                    appl_esl_reset_led_control(led_index);
+                    appl_esl_update_basic_state();
                 }
             }
             else
@@ -2313,16 +2326,15 @@ void appl_esl_led_control_handler(UCHAR led_index)
         /**
          * Example: Flashing pattern is 1110000
          * 3 times LED ON, 4 times LED OFF.
-         * Each time LED ON for 2 seconds
-         * Each time LED OFF for 1 seconds
-         * LED ON ((3times * 2) * 2ms = 12 seconds)
-         * LED OFF((4times * 1) * 2ms  = 4 seconds)
-         * So total it takes 20 seconds for 1 flashing pattern to complete
+         * Each time LED ON for 2 units, each time LED OFF for 1 unit (1 unit = 2 ms)
+         * LED ON  (3 times * 2 units) * 2 ms = 12 ms
+         * LED OFF (4 times * 1 unit)  * 2 ms =  8 ms
+         * So one pass of the flashing pattern takes 20 ms
          *
          * if repeat duration is 5 times, then
-         * 5times * 20 seconds = 100 seconds
-         * total 100 seconds LED will be ON and OFF as per pattern
-         * After 100 seconds reset Active LED bit in Basic state
+         * 5 times * 20 ms = 100 ms
+         * total 100 ms LED will be ON and OFF as per pattern
+         * After 100 ms reset Active LED bit in Basic state
          */
         time_period = time_period * repeats_duration;
 

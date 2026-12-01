@@ -43,6 +43,9 @@ UCHAR sample_sensor_data[] =
     0x14,
 };
 
+/* Set only when every LED GPIO was initialised successfully */
+static bool leds_ready;
+
 /* --------------------------------------------- Function Protoype */
 /**
  * \brief Initialize the display hardware or subsystem.
@@ -82,7 +85,10 @@ API_RESULT esl_io_sensor_init(void);
 void esl_io_init(void)
 {
    /* LED init */
-   esl_io_led_init();
+   if (BT_ESL_API_SUCCESS != esl_io_led_init())
+   {
+       ESL_IO_TRC("[ESL IO]: LED init failed; LED control disabled\n");
+   }
 
    /* Sensor init */
    esl_io_sensor_init();
@@ -127,6 +133,8 @@ API_RESULT esl_io_led_init(void)
             break;
         }
     }
+
+    leds_ready = (BT_ESL_API_SUCCESS == retval);
 
     return retval;
 }
@@ -184,7 +192,7 @@ API_RESULT esl_io_led_control(/* IN */ ESL_IO_LED_PARAMS* esl_io_led_params)
     /* Init */
     retval = BT_ESL_API_SUCCESS;
 
-    if (NULL == esl_io_led_params)
+    if ((NULL == esl_io_led_params) || (!leds_ready))
     {
         return BT_ESL_API_FAILURE;
     }
@@ -237,13 +245,12 @@ API_RESULT esl_io_led_control(/* IN */ ESL_IO_LED_PARAMS* esl_io_led_params)
 
     /**
      * Turn on/off LED. The LEDs are plain GPIOs, so brightness cannot be rendered:
-     * any non-zero brightness while ON maps to logic level 1.
+     * the GPIO follows the on/off request alone (brightness level 0 is 25%, not off).
      */
     ret = gpio_pin_set_dt
           (
              &leds[esl_io_led_params->led_idx],
-             ((esl_io_led_params->onoff != BT_ESL_FALSE) && (0U != esl_io_led_params->brightness)) ?
-             1 : 0
+             (esl_io_led_params->onoff != BT_ESL_FALSE) ? 1 : 0
           );
     if (0 != ret)
     {
@@ -273,7 +280,8 @@ API_RESULT esl_io_read_sensor_data
     }
 
     /** Check sensor index */
-    if (IO_NUM_SENSORS <= sensor_idx)
+    if ((IO_NUM_SENSORS <= sensor_idx) ||
+        (((sensor_idx + 1U) * IO_SENSOR_DATA_SIZE) > sizeof(sample_sensor_data)))
     {
         ESL_IO_TRC("[ESL IO]: Error: Invalid sensor index (%d), max is %d\n", sensor_idx, IO_NUM_SENSORS - 1);
         retval = BT_ESL_API_FAILURE; /* Invalid index */

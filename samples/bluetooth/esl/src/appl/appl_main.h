@@ -27,9 +27,9 @@
 
 /* -------------------------------------------- Function Declarations */
 /** Initialize pl */
-void appl_init_pl(void);
+API_RESULT appl_init_pl(void);
 
 /** Init ESL */
-void appl_init_esl(void);
+API_RESULT appl_init_esl(void);
 
 #endif /* _H_APPL_MAIN_ */

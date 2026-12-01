@@ -92,11 +92,16 @@ int cmd_config_image(const struct shell *shell, size_t argc, char **argv)
         return -ENOEXEC;
     }
 
-    flag = atoi(argv[1]);
-    if(flag != 0 && flag != 1)
     {
-        CONSOLE_OUT("Invalid Flag value. Use 0 or 1.\n");
-        return -ENOEXEC;
+        char *endptr;
+        long val = strtol(argv[1], &endptr, 10);
+
+        if ((endptr == argv[1]) || ('\0' != *endptr) || ((0 != val) && (1 != val)))
+        {
+            CONSOLE_OUT("Invalid Flag value. Use 0 or 1.\n");
+            return -ENOEXEC;
+        }
+        flag = (UCHAR)val;
     }
 
     /* Configure the image to display */

@@ -83,7 +83,7 @@ void esl_init_complete_cb(UINT16 err, void* blob)
     }
 }
 
-void appl_init_pl(void)
+API_RESULT appl_init_pl(void)
 {
     API_RESULT retval;
 
@@ -93,11 +93,13 @@ void appl_init_pl(void)
     {
         APPL_ESL_ERR("[APPL]: BT_esl_init_pl - retval 0x%04X\n", retval);
     }
+
+    return retval;
 }
 
-void appl_init_esl(void)
+API_RESULT appl_init_esl(void)
 {
-    appl_init_pl();
+    return appl_init_pl();
 }
 
 int main(int argc, char ** argv)
