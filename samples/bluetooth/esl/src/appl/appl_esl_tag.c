@@ -2398,7 +2398,11 @@ void appl_esl_led_control_handler(UCHAR led_index)
         esl_io_led_params.onoff = BT_ESL_TRUE;
         esl_io_led_params.onoff_period = 0; /* 0 means continuous ON */
 
-        esl_io_led_control(&esl_io_led_params);
+        if (BT_ESL_API_SUCCESS != esl_io_led_control(&esl_io_led_params))
+        {
+            /* LED could not be turned on: do not report it as active */
+            appl_esl_reset_led_control(led_index);
+        }
         /* update basic state to update Active LED bit to ON */
         appl_esl_update_basic_state();
     }

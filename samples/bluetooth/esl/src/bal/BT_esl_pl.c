@@ -1921,12 +1921,15 @@ API_RESULT BT_esl_stop_periodic_adv_pl(void)
      * Passing NULL as the ESL Address performs this conditional update
      * across every valid tag entry in the tag table.
      */
-    (void) BT_esl_ap_set_esl_tag_state
-           (
-               NULL,
-               BT_ESL_AP_SYNCHRONIZED,
-               BT_ESL_AP_UNSYNCHRONIZED
-           );
+    if (BT_ESL_API_SUCCESS == retval)
+    {
+        (void) BT_esl_ap_set_esl_tag_state
+               (
+                   NULL,
+                   BT_ESL_AP_SYNCHRONIZED,
+                   BT_ESL_AP_UNSYNCHRONIZED
+               );
+    }
 
     return retval;
 }
@@ -2227,6 +2230,16 @@ API_RESULT BT_esl_start_advertise_pl(void)
     adv_param.interval_min = BT_GAP_ADV_FAST_INT_MIN_2;
     adv_param.interval_max = BT_GAP_ADV_FAST_INT_MAX_2;
     adv_param.peer = NULL;
+
+    /* A previous set still exists: stop and delete it so its handle is not lost */
+    if (NULL != ext_adv_tag)
+    {
+        (void)bt_le_ext_adv_stop(ext_adv_tag);
+        if (0 == bt_le_ext_adv_delete(ext_adv_tag))
+        {
+            ext_adv_tag = NULL;
+        }
+    }
 
     /* Create a connectable advertising set */
     err = bt_le_ext_adv_create(&adv_param, NULL, &ext_adv_tag);
