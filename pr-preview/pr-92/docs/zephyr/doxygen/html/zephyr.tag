@@ -7240,17 +7240,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
+      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
+      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -717687,17 +717687,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
+      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
+      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -877921,7 +877921,6 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-
-</tagfile>
-
+/tagfile>
+d>
 </tagfile>
