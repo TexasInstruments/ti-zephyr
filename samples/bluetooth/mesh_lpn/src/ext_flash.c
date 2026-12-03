@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020, Texas Instruments Incorporated
+ * Copyright (c) 2025 Texas Instruments Incorporated
  * Copyright (c) 2020 Linaro Ltd.
  *
  * SPDX-License-Identifier: Apache-2.0

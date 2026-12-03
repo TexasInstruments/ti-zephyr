@@ -25,8 +25,8 @@ extern "C" {
 #define BT_MESH_UART_BRIDGE_PAYLOAD_MINLEN 1
 /** UART Bridge Model Payload maximum length in bytes */
 #define BT_MESH_UART_BRIDGE_PAYLOAD_MAXLEN                                                         \
-	MIN(BT_MESH_TX_SDU_MAX, BT_MESH_RX_SDU_MAX)                                                \
-	-BT_MESH_MIC_SHORT - BT_MESH_UART_BRIDGE_OP_CODE_SIZE
+	(MIN(BT_MESH_TX_SDU_MAX, BT_MESH_RX_SDU_MAX) - BT_MESH_MIC_SHORT -                         \
+	 BT_MESH_UART_BRIDGE_OP_CODE_SIZE)
 
 /**
  * @brief UART Bridge Model composition data entry
