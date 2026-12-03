@@ -20,7 +20,7 @@ Features NOT Supported
 
    Interrupt-driven transfers, I2C target mode and RTIO are being added to the upstream Zephyr
    driver in `zephyrproject-rtos/zephyr#121477
-   <https://github.com/zephyrproject-rtos/zephyr/pull/121477>`_ (``CONFIG_I2C_OMAP_INTERRUPT``,
+   <https://github.com/zephyrproject-rtos/zephyr/pull/121477>`_ (``I2C_OMAP_INTERRUPT``,
    ``CONFIG_I2C_TARGET`` and ``CONFIG_I2C_RTIO``).
 
 - Hardware features the driver does not expose:

@@ -32,7 +32,8 @@ def main():
     soc_info = json.loads(Path(sys.argv[3]).read_text(encoding="utf-8"))
 
     socs = [
-        soc for soc in soc_info
+        soc
+        for soc in soc_info
         if (site_dir / "docs" / "ti-zephyr" / soc / "introduction/index.html").is_file()
     ]
     if not socs:
@@ -151,7 +152,8 @@ def main():
   </div>
   <main>
     <h1>{TITLE}</h1>
-    <p>Zephyr RTOS-based software development kit &mdash; select a device below to view its documentation.</p>
+    <p>Zephyr RTOS-based software development kit &mdash; select a device below to view
+    its documentation.</p>
     <div class="grid">
 {cards}
     </div>

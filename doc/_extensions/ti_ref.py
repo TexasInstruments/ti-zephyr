@@ -25,9 +25,7 @@ def ti_ref_role(name, rawtext, text, lineno, inliner, options=None, content=()):
     if nodes.fully_normalize_name(label) in env.config.ti_unavailable_labels:
         return [nodes.Text(title)], []
 
-    return env.get_domain("std").role("ref")(
-        name, rawtext, text, lineno, inliner, options, content
-    )
+    return env.get_domain("std").role("ref")(name, rawtext, text, lineno, inliner, options, content)
 
 
 def setup(app):
