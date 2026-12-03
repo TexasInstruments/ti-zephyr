@@ -21,6 +21,8 @@
 
 #include "board.h"
 
+extern void CC23xx_shutDownExtFlash(void);
+
 #define OP_ONOFF_SET_UNACK BT_MESH_MODEL_OP_2(0x82, 0x03)
 #define OP_ONOFF_STATUS    BT_MESH_MODEL_OP_2(0x82, 0x04)
 
@@ -307,8 +309,6 @@ static void bt_ready(int err)
 
 	printk("Mesh initialized\n");
 }
-
-extern void CC23xx_shutDownExtFlash(void);
 
 int main(void)
 {
