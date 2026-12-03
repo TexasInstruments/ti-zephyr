@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-TI-TFL
+# SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
+
 """Sphinx configuration for TI Zephyr documentation."""
 
 import json
@@ -13,21 +16,19 @@ from sphinx.util import logging as sphinx_logging
 logger = sphinx_logging.getLogger(__name__)
 
 REPO_BASE = Path(__file__).resolve().parent.parent
-DOC_BASE  = Path(__file__).resolve().parent
+DOC_BASE = Path(__file__).resolve().parent
 
 # Workspace folder holding ti-zephyr/, zephyr/ and docs/ (the published sites).
 # Taken from ZEPHYR_BASE when set, else the folder next to this repository.
-WORKSPACE_BASE = Path(
-    os.environ.get("ZEPHYR_BASE") or REPO_BASE.parent / "zephyr"
-).resolve().parent
+WORKSPACE_BASE = Path(os.environ.get("ZEPHYR_BASE") or REPO_BASE.parent / "zephyr").resolve().parent
 workspace_docs_dir = str(WORKSPACE_BASE / "docs")
 
 sys.path.insert(0, str(DOC_BASE / "_extensions"))
 
 # -- Project information -------------------------------------------------------
 
-project   = "TI Zephyr"
-author    = "Texas Instruments"
+project = "TI Zephyr"
+author = "Texas Instruments"
 copyright = "Texas Instruments Incorporated"
 
 _version_file = REPO_BASE / "VERSION"
@@ -57,13 +58,12 @@ SOCS = json.loads((DOC_BASE / "socs.json").read_text(encoding="utf-8"))
 soc = os.environ.get("SOC", "").strip().lower()
 if soc not in SOCS:
     raise ConfigError(
-        f"SOC must be set to one of: {', '.join(SOCS)} (got '{soc}'). "
-        "Example: make html SOC=mspm0"
+        f"SOC must be set to one of: {', '.join(SOCS)} (got '{soc}'). Example: make html SOC=mspm0"
     )
-tags.add(soc)  # noqa: F821 - injected by Sphinx
+tags.add(soc)  # noqa: F821  # pylint: disable=undefined-variable  # injected by Sphinx
 
 _soc_name = SOCS[soc]["name"]
-project   = f"Zephyr SDK for {_soc_name}"
+project = f"Zephyr SDK for {_soc_name}"
 html_title = f"{project} {release} documentation"
 
 # -- General configuration -----------------------------------------------------
@@ -75,10 +75,17 @@ extensions = [
     "ws_link",
 ]
 
-source_suffix   = {".rst": "restructuredtext"}
-master_doc      = "index"
-templates_path  = ["_templates"]
-exclude_patterns = ["_build", "_extensions", "Thumbs.db", ".DS_Store", "html", "getting_started/_developer_setup_guide_master.rst"]
+source_suffix = {".rst": "restructuredtext"}
+master_doc = "index"
+templates_path = ["_templates"]
+exclude_patterns = [
+    "_build",
+    "_extensions",
+    "Thumbs.db",
+    ".DS_Store",
+    "html",
+    "getting_started/_developer_setup_guide_master.rst",
+]
 
 _subs_file = DOC_BASE / "substitutions.txt"
 rst_epilog = _subs_file.read_text() if _subs_file.exists() else ""
@@ -157,7 +164,12 @@ ti_unavailable_labels = []
 
 for _other in SOCS:
     if _other != soc:
-        exclude_patterns += [f"board_support/{_other}/*", f"getting_started/{_other}/*", f"release_notes/{_other}/*", f"release_notes/{_other}/index"]
+        exclude_patterns += [
+            f"board_support/{_other}/*",
+            f"getting_started/{_other}/*",
+            f"release_notes/{_other}/*",
+            f"release_notes/{_other}/index",
+        ]
 
 for _page in (f"board_support/{soc}/index.rst", f"getting_started/{soc}"):
     if not (DOC_BASE / _page).exists():
@@ -247,7 +259,7 @@ def _exclude(page, base):
 # Uses _exclude() so labels on those pages are registered in ti_unavailable_labels.
 _RN_SHARED = {
     "simplelink_lowpower": {"cc23xx", "cc27xx"},
-    "simplelink_wifi":     {"cc35xx"},
+    "simplelink_wifi": {"cc35xx"},
 }
 for _rn_dir, _rn_socs in _RN_SHARED.items():
     if soc not in _rn_socs:
@@ -256,7 +268,7 @@ for _rn_dir, _rn_socs in _RN_SHARED.items():
 
 
 _ACRONYMS = frozenset(
-    "adc dac pwm gpio i2c spi uart can usb rtc dma led lcd".split()
+    ["adc", "dac", "pwm", "gpio", "i2c", "spi", "uart", "can", "usb", "rtc", "dma", "led", "lcd"]
 )
 
 # Directories of samples/ and tests/ that hold pages but no README.rst of
@@ -325,11 +337,11 @@ for _top in _TWISTER_TREES:
 for _top in ("components", "tools"):
     _prune(DOC_BASE / _top, "index.rst", DOC_BASE)
 
+
 def _write_category_pages(app):
     for directory in _generated_categories:
         title = " ".join(
-            w.upper() if w in _ACRONYMS else w.capitalize()
-            for w in directory.name.split("_")
+            w.upper() if w in _ACRONYMS else w.capitalize() for w in directory.name.split("_")
         )
         page = DOC_BASE / directory.relative_to(REPO_BASE) / "README.rst"
         page.parent.mkdir(parents=True, exist_ok=True)
@@ -350,20 +362,20 @@ def setup(app):
 # -- HTML output ---------------------------------------------------------------
 
 html_theme = "sphinx_rtd_theme"
-html_logo  = "_static/ti_logo.png"
+html_logo = "_static/ti_logo.png"
 
 html_static_path = ["_static"]
-html_css_files   = ["custom.css"]
+html_css_files = ["custom.css"]
 
 html_theme_options = {
     "collapse_navigation": False,
-    "sticky_navigation":   True,
-    "navigation_depth":    5,
-    "logo_only":           False,
-    "titles_only":         False,
+    "sticky_navigation": True,
+    "navigation_depth": 5,
+    "logo_only": False,
+    "titles_only": False,
 }
 
-html_show_sphinx     = False
+html_show_sphinx = False
 html_show_sourcelink = False
 
 html_context = {

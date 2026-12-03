@@ -36,7 +36,10 @@ def ws_doc_role(name, rawtext, text, lineno, inliner, options=None, content=()):
     path = target.split("#")[0]
     if (docs_dir / path.split("/")[0]).is_dir() and not (docs_dir / path).is_file():
         logger.warning(
-            "%s target not found in %s: %s", name, docs_dir, path,
+            "%s target not found in %s: %s",
+            name,
+            docs_dir,
+            path,
             location=(env.docname, lineno),
         )
 
