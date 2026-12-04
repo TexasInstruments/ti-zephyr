@@ -1,0 +1,43 @@
+# Copyright (c) 2026 Texas Instruments Incorporated
+# SPDX-License-Identifier: LicenseRef-TI-TFL
+
+name: Issue Tracker
+
+on:
+  schedule:
+  - cron: '10 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+
+env:
+  OUTPUT_FILE_NAME: IssuesReport.md
+
+jobs:
+  track-issues:
+    name: "Collect Issue Stats"
+    runs-on: ubuntu-24.04
+    if: github.repository == 'TexasInstruments/ti-zephyr'
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      with:
+        sparse-checkout: .github/issues-report-config.json
+        sparse-checkout-cone-mode: false
+        persist-credentials: false
+
+    - uses: brcrista/summarize-issues@54c549b7d38b7db39e5c6e06fd9617e12e5c3491 # v4
+      with:
+        title: 'Issues Report for ${{ github.repository }}'
+        configPath: '.github/issues-report-config.json'
+        outputPath: ${{ env.OUTPUT_FILE_NAME }}
+        token: ${{ secrets.GITHUB_TOKEN }}
+
+    - name: upload-stats
+      uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+      with:
+        name: ${{ env.OUTPUT_FILE_NAME }}
+        path: ${{ env.OUTPUT_FILE_NAME }}
