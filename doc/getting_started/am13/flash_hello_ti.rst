@@ -1,4 +1,4 @@
-Step 4: Flash Hello World Example
+Step 4: Flash Hello TI Example
 #################################
 
 Flash the application built in the previous step. Run the command from the same
@@ -25,4 +25,4 @@ Open a serial terminal at 115200 8N1. Expected output:
 .. code-block:: console
 
    *** Booting Zephyr OS build v4.4.0-ti ***
-   Hello World! <board>
+   Hello TI! <board target>
