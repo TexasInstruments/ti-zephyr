@@ -1,0 +1,50 @@
+# Copyright (c) 2026 Texas Instruments Incorporated
+# SPDX-License-Identifier: LicenseRef-TI-TFL
+
+name: License Headers
+
+on:
+  pull_request:
+    types:
+    - edited
+    - opened
+    - reopened
+    - synchronize
+  push:
+    branches:
+    - main
+    - next
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check_headers:
+    runs-on: ubuntu-24.04
+    name: Check license headers of added files
+    steps:
+    - name: Checkout the code
+      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      with:
+        ref: ${{ github.event.pull_request.head.sha || github.sha }}
+        fetch-depth: 0
+        persist-credentials: false
+
+    - name: Check license headers
+      env:
+        BASE_REF: ${{ github.base_ref }}
+        BEFORE_SHA: ${{ github.event.before }}
+        EVENT: ${{ github.event_name }}
+      run: |
+        if [ "${EVENT}" == "pull_request" ]; then
+          range="origin/${BASE_REF}..."
+        elif git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
+          range="${BEFORE_SHA}.."
+        else
+          range="HEAD~1.."
+        fi
+        python3 scripts/ci/check_license_headers.py -c "$range"
