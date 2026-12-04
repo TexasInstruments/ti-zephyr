@@ -1,4 +1,4 @@
-.. ti-socs: mspm0 mspm33 am13 am62l
+.. ti-socs: mspm0 mspm33 am13 am62l cc23xx cc27xx
 
 .. _sample-hello-ti:
 
@@ -32,4 +32,4 @@ Sample Output
 .. code-block:: console
 
    *** Booting Zephyr OS build v4.4.0-ti ***
-   Hello TI! <board>/<soc>
+   Hello TI! <board target>
