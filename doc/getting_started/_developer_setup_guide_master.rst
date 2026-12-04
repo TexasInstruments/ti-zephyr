@@ -7,7 +7,7 @@ Use this guide to build the |soc_name| SDK workspace from the ``ti-zephyr``
 repository on GitHub instead of the SDK installer. The installer ships the
 toolchain, host tools and a ready west workspace; here you assemble them
 yourself. Once the workspace is ready, continue with
-:doc:`build_hello_world` and :doc:`flash_hello_world`.
+:doc:`build_hello_ti` and :doc:`flash_hello_ti`.
 
 .. note::
    This guide covers Ubuntu 24.04 LTS and later. Other versions and
@@ -156,5 +156,5 @@ In every new terminal, activate the environment before building or flashing:
 
    source ~/zephyrproject/.venv/bin/activate
 
-Build and flash the Hello World sample from ``~/zephyrproject/ti-zephyr`` as
-described in :doc:`build_hello_world` and :doc:`flash_hello_world`.
+Build and flash the Hello TI sample from ``~/zephyrproject/ti-zephyr`` as
+described in :doc:`build_hello_ti` and :doc:`flash_hello_ti`.
