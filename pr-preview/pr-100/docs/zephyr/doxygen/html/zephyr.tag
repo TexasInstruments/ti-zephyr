@@ -614872,8 +614872,8 @@
       <type>char</type>
       <name>fxsave</name>
       <anchorfile>structarch__esf.html</anchorfile>
-      <anchor>af27c45a02ae939f203f260e21c5efdb5</anchor>
-      <arglist>[X86_FXSAVE_SIZE]</arglist>
+      <anchor>ad8800ab57271ecbd74b382b47400fe4a</anchor>
+      <arglist>[512]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned long</type>
@@ -621042,8 +621042,8 @@
       <type>uint8_t</type>
       <name>broadcast_code</name>
       <anchorfile>structbt__cap__commander__distribute__broadcast__code__param.html</anchorfile>
-      <anchor>af03798684691d9c43bbf7881397d1922</anchor>
-      <arglist>[0x10]</arglist>
+      <anchor>ac7d426c975c1e2324f52486abf9298b9</anchor>
+      <arglist>[BT_ISO_BROADCAST_CODE_SIZE]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -621212,8 +621212,8 @@
       <type>uint8_t</type>
       <name>broadcast_code</name>
       <anchorfile>structbt__cap__initiator__broadcast__create__param.html</anchorfile>
-      <anchor>a580737b0df95f866a016efa0ba3c0891</anchor>
-      <arglist>[0x10]</arglist>
+      <anchor>aa4d6fbd5bd13963004e381b987bbeb4d</anchor>
+      <arglist>[BT_ISO_BROADCAST_CODE_SIZE]</arglist>
     </member>
     <member kind="variable">
       <type>uint8_t</type>
@@ -708991,8 +708991,8 @@
       <type>char</type>
       <name>fxsave</name>
       <anchorfile>structx86__ssf.html</anchorfile>
-      <anchor>a50e764f5066662238d2b3b117d199db2</anchor>
-      <arglist>[X86_FXSAVE_SIZE]</arglist>
+      <anchor>ac00879a99d2369b2832ab41febe08ced</anchor>
+      <arglist>[512]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned long</type>
