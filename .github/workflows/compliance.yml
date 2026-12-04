@@ -1,0 +1,169 @@
+# Copyright (c) 2026 Texas Instruments Incorporated
+# SPDX-License-Identifier: LicenseRef-TI-TFL
+
+name: Compliance Checks
+
+on:
+  pull_request:
+    types:
+    - edited
+    - opened
+    - reopened
+    - synchronize
+  push:
+    branches:
+    - main
+    - next
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check_compliance:
+    runs-on: ubuntu-24.04
+    name: Run compliance checks on patch series
+    steps:
+    - name: Checkout the code
+      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      with:
+        path: ti-zephyr
+        ref: ${{ github.event.pull_request.head.sha || github.sha }}
+        fetch-depth: 0
+        persist-credentials: false
+
+    - name: Reject merge commits
+      if: github.event_name == 'pull_request'
+      working-directory: ti-zephyr
+      env:
+        BASE_REF: ${{ github.base_ref }}
+      run: |
+        [[ "$(git rev-list --merges --count origin/${BASE_REF}..)" == "0" ]] || \
+        (echo "::error ::Rebase onto the base branch to keep a linear history";false)
+
+    - name: Rebase onto the base branch
+      if: github.event_name == 'pull_request'
+      working-directory: ti-zephyr
+      env:
+        BASE_REF: ${{ github.base_ref }}
+      run: |
+        # Keep changes merged into the base branch after the PR branched
+        # out of the checked range, which diffs trees.
+        git config user.email "ci@example.com"
+        git config user.name "CI"
+        git rebase origin/${BASE_REF} || {
+          git rebase --abort
+          echo "::error ::Rebase the PR onto ${BASE_REF} to resolve conflicts"
+          exit 1
+        }
+        git clean -f -d
+
+    - name: Set up Python
+      uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+      with:
+        python-version: 3.12
+
+    - name: west setup
+      run: |
+        pip install west==1.5.0
+        west init -l ti-zephyr
+        west config manifest.group-filter -- +ci,-optional
+        west update -o=--depth=1 -n
+
+    - name: Install Python packages
+      run: |
+        pip install -r zephyr/scripts/requirements-actions.txt --require-hashes
+
+    - name: Setup Node.js
+      uses: actions/setup-node@6044e13b5dc448c55e2357c09f80417699197238 # v6.2.0
+      with:
+        node-version: "22"
+        cache: npm
+        check-latest: true
+        cache-dependency-path: zephyr/scripts/ci/package-lock.json
+
+    - name: Install Node dependencies
+      run: npm --prefix ./zephyr/scripts/ci ci
+
+    - name: Run Compliance Tests
+      continue-on-error: true
+      id: compliance
+      working-directory: ti-zephyr
+      env:
+        BASE_REF: ${{ github.base_ref }}
+        BEFORE_SHA: ${{ github.event.before }}
+      run: |
+        export ZEPHYR_BASE=$GITHUB_WORKSPACE/zephyr
+        # Drop reports left behind by an earlier run
+        rm -f compliance.xml
+        for check in $($ZEPHYR_BASE/scripts/ci/check_compliance.py -l); do
+          rm -f "${check}.txt"
+        done
+        # Increase rename limit to allow for large PRs
+        git config diff.renameLimit 10000
+        # SysbuildKconfig aborts when no SB_CONFIG_ symbol is referenced
+        # in the tree, which holds for this repository. License headers
+        # are checked by the license header workflow.
+        excludes="-e SysbuildKconfig -e LicenseAndCopyrightCheck"
+        # PRs check against the base branch, pushes against the previous
+        # tip, or the last commit when that tip is gone or the ref is new.
+        if [ "${{ github.event_name }}" == "pull_request" ]; then
+          range="origin/${BASE_REF}.."
+        elif git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
+          range="${BEFORE_SHA}.."
+        else
+          range="HEAD~1.."
+        fi
+        $ZEPHYR_BASE/scripts/ci/check_compliance.py --annotate $excludes -c "$range"
+
+    - name: upload-results
+      uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+      continue-on-error: true
+      with:
+        name: compliance.xml
+        path: ti-zephyr/compliance.xml
+
+    - name: Upload dts linter patch
+      uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+      continue-on-error: true
+      if: hashFiles('ti-zephyr/dts_linter.patch') != ''
+      with:
+        name: dts_linter.patch
+        path: ti-zephyr/dts_linter.patch
+
+    - name: check-warns
+      working-directory: ti-zephyr
+      run: |
+        export ZEPHYR_BASE=$GITHUB_WORKSPACE/zephyr
+        if [[ ! -s "compliance.xml" ]]; then
+          exit 1;
+        fi
+
+        warns=("ClangFormat")
+        files=($($ZEPHYR_BASE/scripts/ci/check_compliance.py -l))
+
+        for file in "${files[@]}"; do
+          f="${file}.txt"
+          if [[ -s $f ]]; then
+            results=$(cat $f)
+            results="${results//'%'/'%25'}"
+            results="${results//$'\n'/'%0A'}"
+            results="${results//$'\r'/'%0D'}"
+
+            if [[ "${warns[@]}" =~ "${file}" ]]; then
+              echo "::warning file=${f}::$results"
+            else
+              echo "::error file=${f}::$results"
+              exit=1
+            fi
+          fi
+        done
+
+        if [ "${exit}" == "1" ]; then
+          echo "Compliance error, check for error messages in the \"Run Compliance Tests\" step"
+          echo "Run zephyr/scripts/ci/check_compliance.py locally to reproduce."
+          exit 1;
+        fi
