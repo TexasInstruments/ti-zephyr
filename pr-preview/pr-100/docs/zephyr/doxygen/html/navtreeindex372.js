@@ -1,5 +1,8 @@
 var NAVTREEINDEX372 =
 {
+"xg29-dma_8h.html#ac27c323faa6e0db8d8e6439fdd277181":[4,0,5,18,10,0,8,10],
+"xg29-dma_8h.html#ac875ac8e9ee74e79df2e9a7e7f7d47bc":[4,0,5,18,10,0,8,28],
+"xg29-dma_8h.html#acd2b7ad92fa2c7fe11b0410760e431d0":[4,0,5,18,10,0,8,27],
 "xg29-dma_8h.html#adf8abf7448fea14cbc7dcd946a1dfd91":[4,0,5,18,10,0,8,38],
 "xg29-dma_8h.html#ae691ddb9858cbd5205c2d62ea54a2797":[4,0,5,18,10,0,8,37],
 "xg29-dma_8h.html#ae7962cdc63fac178d0e43dd85a5ec4c4":[4,0,5,18,10,0,8,2],
