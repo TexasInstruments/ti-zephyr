@@ -1,14 +1,14 @@
-.. ti-socs: mspm0 mspm33 am13 am62l
+.. ti-socs: mspm0 mspm33 am13 am62l cc23xx cc27xx
 
-.. _sample-hello-world-ti:
+.. _sample-hello-ti:
 
-Hello World
-###########
+Hello TI
+########
 
 Overview
 ********
 
-A minimal application that prints "Hello World" to the UART console. Use this
+A minimal application that prints "Hello TI!" and the board target to the UART console. Use this
 sample to verify that the build toolchain, west workspace, and board flashing
 are all working correctly before moving on to more complex samples.
 
@@ -23,7 +23,7 @@ in the |soc_board_support|.
 
 .. code-block:: console
 
-   west build -p always -b <board> ti-zephyr/samples/hello_world
+   west build -p always -b <board> ti-zephyr/samples/hello_ti
    west flash
 
 Sample Output
@@ -32,4 +32,4 @@ Sample Output
 .. code-block:: console
 
    *** Booting Zephyr OS build v4.4.0-ti ***
-   Hello World! <board>
+   Hello TI! <board target>

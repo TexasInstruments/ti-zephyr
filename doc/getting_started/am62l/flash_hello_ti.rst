@@ -1,4 +1,4 @@
-Step 4: Flash Hello World Example
+Step 4: Flash Hello TI Example
 #################################
 
 AM62L runs the application from the SD card / USB-DFU prepared in Step 2.
@@ -73,4 +73,4 @@ Open a serial terminal at 115200 8N1. Expected output:
 .. code-block:: console
 
    *** Booting Zephyr OS build v4.4.0-ti ***
-   Hello World! <board>
+   Hello TI! <board target>
