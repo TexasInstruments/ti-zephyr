@@ -1,5 +1,8 @@
 var NAVTREEINDEX366 =
 {
+"usb__ch9_8h.html#aa021c46e7c0e127c513adbac04bc77ba":[4,0,5,60,3,27],
+"usb__ch9_8h.html#aa080957f00a9459f9f7c533da893b31f":[4,0,5,60,3,71],
+"usb__ch9_8h.html#aa1fa7548e67cc2755d91b68fd1545088":[4,0,5,60,3,83],
 "usb__ch9_8h.html#aa39f04e0a9ad954389f19ba55ca16954":[4,0,5,60,3,108],
 "usb__ch9_8h.html#aa5963d81b4b5bee364fb0078229c71cf":[4,0,5,60,3,51],
 "usb__ch9_8h.html#aa974862712344d5d806d521a87549284":[4,0,5,60,3,52],
@@ -246,8 +249,5 @@ var NAVTREEINDEX366 =
 "util__internal__is__eq_8h_source.html":[4,0,5,55,70],
 "util__internal__util__dec_8h.html":[4,0,5,55,71],
 "util__internal__util__dec_8h_source.html":[4,0,5,55,71],
-"util__internal__util__inc_8h.html":[4,0,5,55,72],
-"util__internal__util__inc_8h_source.html":[4,0,5,55,72],
-"util__internal__util__x2_8h.html":[4,0,5,55,73],
-"util__internal__util__x2_8h_source.html":[4,0,5,55,73]
+"util__internal__util__inc_8h.html":[4,0,5,55,72]
 };

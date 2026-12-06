@@ -1,7 +1,7 @@
 .. _ti-zephyr-sample-esl-ap-cli:
 
 Bluetooth LE Electronic Shelf Label (ESL) Access Point CLI
-############################################################
+##########################################################
 
 Demonstrate Bluetooth LE Electronic Shelf Label Access Point functionality with CLI interface.
 
@@ -50,8 +50,8 @@ The sample provides the following shell commands under the ``esl_ap`` namespace:
 Requirements
 ************
 
-* The ESL core library from the ``ble_ti`` module (``BT_esl_api.h``, ``BT_esl_pl.h``).
-  Run ``ble_ti/zephyr/ble_setup.sh`` to build and copy it before building this sample.
+* The ESL core library (``BT_esl_api.h``, ``BT_esl_pl.h``) provided by the ``hal_ti`` module
+  (``simplelink_lpf3/source/ti/ble/profiles/esl/core``).
 * A board with Bluetooth LE support
 * A controller that supports:
 

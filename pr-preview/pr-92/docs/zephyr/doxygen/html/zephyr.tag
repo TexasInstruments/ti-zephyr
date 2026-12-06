@@ -333259,6 +333259,27 @@
       <anchor>ab87631c1afa3cdfb4f7535451039c61b</anchor>
       <arglist></arglist>
     </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>MSPM_SYSCTL_PWREN_AM13E232_XBAR_BIT</name>
+      <anchorfile>ti__mspm__sysctl_8h.html</anchorfile>
+      <anchor>a9f41e35411126d501d61badf57f94cd5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>MSPM_SYSCTL_PWREN_AM13E232_ECAP0_BIT</name>
+      <anchorfile>ti__mspm__sysctl_8h.html</anchorfile>
+      <anchor>a258e449d4d8f7d1aef15f425c0ec9379</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>MSPM_SYSCTL_PWREN_AM13E232_ECAP1_BIT</name>
+      <anchorfile>ti__mspm__sysctl_8h.html</anchorfile>
+      <anchor>aa5e15e7652b78a72f3345c3a4ac3f34e</anchor>
+      <arglist></arglist>
+    </member>
   </compound>
   <compound kind="file">
     <name>ti_am13e2_xbar_in.h</name>
@@ -643718,8 +643739,8 @@
       <type>uint8_t</type>
       <name>missing</name>
       <anchorfile>structbt__mesh__blob__target__pull.html</anchorfile>
-      <anchor>a19fc9a8a0b5202887e7fd73028805774</anchor>
-      <arglist>[DIV_ROUND_UP(CONFIG_BT_MESH_BLOB_CHUNK_COUNT_MAX, 8)]</arglist>
+      <anchor>af6343d963c94e89420f391644044bc22</anchor>
+      <arglist>[DIV_ROUND_UP(0, 8)]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -877921,6 +877942,8 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-/tagfile>
-d>
+</docanchor>
+  </compound>
+</tagfile>
+
 </tagfile>

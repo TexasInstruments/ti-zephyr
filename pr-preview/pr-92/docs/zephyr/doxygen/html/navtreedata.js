@@ -419,16 +419,16 @@ var NAVTREEINDEX =
 "ti-cc35xx-pinctrl_8h.html#a6d529ea007d34a5b8126ec2b20cf04c5",
 "ti-cc35xx-pinctrl_8h.html#acaa4a49235b7a635a638cc145ef9b1c7",
 "ti-unicomm-i2c_8h.html#ad34179d235d9da289c3d431196020cd5",
-"tracing_8h.html",
-"unionfuel__gauge__prop__val.html#ac8e8e74c2b1f2e0c1f4e65eecf5a745a",
-"unistd_8h.html#a59715f1a0a2ee4dc75e8343aca15c1dd",
-"usb__ch9_8h.html#aa39f04e0a9ad954389f19ba55ca16954",
-"util__listify_8h.html",
-"x86_2arch_8h.html#a5f1c7486a4a76135dcec432198238167",
-"xg22-clock_8h.html#ad870dd62c2096ad2900ef45e6712fb49",
-"xg24-dma_8h.html#a4d8e451527281f0292c491fd1f40f709",
-"xg27-dma_8h.html#a180469c6cace2af0e91336b25d18ece1",
-"xg29-dma_8h.html#adf8abf7448fea14cbc7dcd946a1dfd91"
+"tpidruro_8h.html",
+"unionfuel__gauge__prop__val.html#ab4aafbc07557b2c15396b8bfc66d7e9b",
+"unionuart__event_1_1uart__event__data.html#ac03cdaeccba5f693337fa19299101863",
+"usb__ch9_8h.html#aa021c46e7c0e127c513adbac04bc77ba",
+"util__internal__util__inc_8h_source.html",
+"x86_2arch_8h.html#a42dcd1878309a82246dbfa26510f868a",
+"xg22-clock_8h.html#ad1d5a0b0076aff81cd72a83bea2401c6",
+"xg24-dma_8h.html#a3af0824dce9be11286d8521bb051554c",
+"xg27-dma_8h.html#a0b099b82ec5b12e2da5d9fcafeb6feb4",
+"xg29-dma_8h.html#ac27c323faa6e0db8d8e6439fdd277181"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
