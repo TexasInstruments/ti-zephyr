@@ -1445,7 +1445,7 @@ var searchData=
   ['bsp_5fio_5fxspi_5fwp_5fn_1442',['BSP_IO_XSPI_WP_N',['../pinctrl-rzg-common_8h.html#a73759a3f08a6b48278607de2f63cf523',1,'pinctrl-rzg-common.h']]],
   ['bss_5fext_5fcapab_1443',['bss_ext_capab',['../structwifi__mgmt__ops.html#afb83b59f392b11fe8071ca57e3ea3928',1,'wifi_mgmt_ops']]],
   ['bss_5fsupport_5fneighbor_5frep_1444',['bss_support_neighbor_rep',['../structwifi__mgmt__ops.html#a79756b3ce9147fe2079963b69acd3a37',1,'wifi_mgmt_ops']]],
-  ['bssid_1445',['bssid',['../structwifi__credentials__header.html#a18d7796039bcdec0ce611a7f2dfe5c63',1,'wifi_credentials_header::bssid'],['../structwifi__connect__req__params.html#aa8081b9075ff9244cefd0ac1ef3f42cb',1,'wifi_connect_req_params::bssid'],['../structwifi__iface__status.html#a5d5d19056a1a15365fbdd94274a0fc5e',1,'wifi_iface_status::bssid']]],
+  ['bssid_1445',['bssid',['../structwifi__credentials__header.html#a18d7796039bcdec0ce611a7f2dfe5c63',1,'wifi_credentials_header::bssid'],['../structwifi__connect__req__params.html#a4d2356cf5eb3bbd51587ec5f3a1a065c',1,'wifi_connect_req_params::bssid'],['../structwifi__iface__status.html#a28afad15fc6689669c7b19337a64eaf3',1,'wifi_iface_status::bssid']]],
   ['bstring_1446',['bString',['../structusb__string__descriptor.html#aefde51bb570c2bb2eb172c07d48233f1',1,'usb_string_descriptor']]],
   ['bsubordinateinterface0_1447',['bSubordinateInterface0',['../structcdc__union__descriptor.html#a5bab5215179ecc0bb0bb6e7b9089abf6',1,'cdc_union_descriptor']]],
   ['bswap_5f16_1448',['BSWAP_16',['../sys_2byteorder_8h.html#ab2cc6513b37ec58689c48cec167d3485',1,'byteorder.h']]],

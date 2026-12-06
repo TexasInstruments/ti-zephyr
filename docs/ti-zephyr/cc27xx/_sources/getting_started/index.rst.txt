@@ -3,7 +3,7 @@
 Getting Started
 ###############
 
-Set up the SDK for |soc_name|, then build and flash the Hello World sample.
+Set up the SDK for |soc_name|, then build and flash the Hello TI sample.
 Choose one way to get the SDK:
 
 * **SDK installer**: ships the toolchain, host tools and a ready west
@@ -19,6 +19,6 @@ Choose one way to get the SDK:
 
    */download_install_setup
    */board_setup
-   */build_hello_world
-   */flash_hello_world
+   */build_hello_ti
+   */flash_hello_ti
    */developer_setup_guide

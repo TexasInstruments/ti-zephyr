@@ -2753,7 +2753,7 @@ var searchData=
   ['counter_5ftop_5fcfg_5freset_5fwhen_5flate_2750',['COUNTER_TOP_CFG_RESET_WHEN_LATE',['../group__counter__interface.html#ga45562a4ddd743f74213a03d83a774b11',1,'counter.h']]],
   ['counter_5fus_5fto_5fticks_2751',['counter_us_to_ticks',['../group__counter__interface.html#gab73238b8d52ed763ff7abf91013b601b',1,'counter.h']]],
   ['counter_5fus_5fto_5fticks_5f64_2752',['counter_us_to_ticks_64',['../group__counter__interface.html#ga36553f5daf3291157449f95043c2d698',1,'counter.h']]],
-  ['country_5fcode_2753',['country_code',['../structwifi__reg__domain.html#abf191495814c227fbbfaccb2f727762e',1,'wifi_reg_domain']]],
+  ['country_5fcode_2753',['country_code',['../structwifi__reg__domain.html#adfabbe25b049f0dd94c035a82c20a413',1,'wifi_reg_domain']]],
   ['counts_2754',['counts',['../structk__mem__paging__histogram__t.html#a4421676cbc9f6c63808ee914e2ff8c90',1,'k_mem_paging_histogram_t']]],
   ['cover_20art_20profile_2755',['Audio Video Remote Control Cover Art Profile',['../group__bt__avrcp__cover__art.html',1,'']]],
   ['cp0_5fstatus_5fdef_5frestore_2756',['CP0_STATUS_DEF_RESTORE',['../mips_2arch_8h.html#a26b87470892333da53ff3ecfb4d9226d',1,'arch.h']]],

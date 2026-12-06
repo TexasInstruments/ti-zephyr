@@ -4,7 +4,7 @@ var structwifi__connect__req__params =
     [ "anon_id", "structwifi__connect__req__params.html#a781456e079357e2e1096218af3bd218c", null ],
     [ "band", "structwifi__connect__req__params.html#aa2fea1881a8ffdf5d7093ae295867f3e", null ],
     [ "bandwidth", "structwifi__connect__req__params.html#a0d44c86d9b9528041bbe7534e0c7597a", null ],
-    [ "bssid", "structwifi__connect__req__params.html#aa8081b9075ff9244cefd0ac1ef3f42cb", null ],
+    [ "bssid", "structwifi__connect__req__params.html#a4d2356cf5eb3bbd51587ec5f3a1a065c", null ],
     [ "channel", "structwifi__connect__req__params.html#a52b6d0323c35d03ec239f40be35cae72", null ],
     [ "eap_id_length", "structwifi__connect__req__params.html#a4da02ff112c09f55dc5bddcda27d16a3", null ],
     [ "eap_identity", "structwifi__connect__req__params.html#ab9c65599409387af65a3c2895c3116da", null ],
