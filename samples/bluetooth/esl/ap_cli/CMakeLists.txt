@@ -11,11 +11,6 @@ set(ESL_ROOT ..)
 # ESL SRC
 set(ESL_SRC ${ESL_ROOT}/src)
 
-if(KERNEL_VERSION_MAJOR GREATER_EQUAL 4)
-    target_compile_definitions(app PRIVATE
-    -DZEPHYR_4_0_0_OR_LATER)
-endif()
-
 target_compile_definitions(app PRIVATE
     -DAPPL_ESL_DO_NOT_USE_DEFAULT_CONN_PARAMS)
 

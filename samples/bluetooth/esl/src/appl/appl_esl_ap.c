@@ -89,7 +89,7 @@
 
 /* --------------------------------------------- Static Global Variables */
 /** ESL AP Callbacks */
-DECL_STATIC BT_ESL_AP_CALLBACKS appl_esl_callbacks =
+static BT_ESL_AP_CALLBACKS appl_esl_callbacks =
 {
     appl_connected_ind_cb,
     appl_disconnected_ind_cb,
@@ -103,13 +103,13 @@ DECL_STATIC BT_ESL_AP_CALLBACKS appl_esl_callbacks =
 };
 
 /**  ESL AP tag table */
-DECL_STATIC BT_ESL_TAG_TABLE appl_esl_tag_table;
+static BT_ESL_TAG_TABLE appl_esl_tag_table;
 
 /** ESL AP groups */
-DECL_STATIC BT_ESL_GROUP appl_esl_groups[APPL_ESL_MAX_NO_OF_GROUPS];
+static BT_ESL_GROUP appl_esl_groups[APPL_ESL_MAX_NO_OF_GROUPS];
 
 /** ESL AP tags */
-DECL_STATIC BT_ESL_TAG appl_esl_tags[APPL_ESL_MAX_NO_OF_GROUPS][APPL_ESL_MAX_NO_OF_TAGS_PER_GROUP];
+static BT_ESL_TAG appl_esl_tags[APPL_ESL_MAX_NO_OF_GROUPS][APPL_ESL_MAX_NO_OF_TAGS_PER_GROUP];
 
 /* Default values for keys */
 BT_ESL_KEY_MATERIAL default_key =
@@ -119,7 +119,7 @@ BT_ESL_KEY_MATERIAL default_key =
 };
 
 /** Advertisers list */
-DECL_STATIC BT_ESL_BD_ADDR advertisers_list[APPL_ESL_AP_MAX_ADERTISER_COUNT];
+static BT_ESL_BD_ADDR advertisers_list[APPL_ESL_AP_MAX_ADERTISER_COUNT];
 
 /**
  * \brief Multiple command flag
@@ -133,11 +133,11 @@ DECL_STATIC BT_ESL_BD_ADDR advertisers_list[APPL_ESL_AP_MAX_ADERTISER_COUNT];
  * queued and sent together in one transaction by calling
  * \ref BT_esl_ap_send_esl_command.
  */
-DECL_STATIC UCHAR multiple_cmd_flag = BT_ESL_FALSE;
+static UCHAR multiple_cmd_flag = BT_ESL_FALSE;
 
 #ifdef APPL_ESL_AP_OTS_SUPPORT
 /** OTS cb */
-DECL_STATIC BT_ESL_OTS_CALLBACK appl_ots_cb;
+static BT_ESL_OTS_CALLBACK appl_ots_cb;
 /** Dynamically allocated image data buffer */
 static UCHAR *image_data = NULL;
 /* Address of the tag that owns the in-progress image upload */
@@ -219,7 +219,7 @@ void appl_connected_ind_cb(BT_ESL_ADDR *esl_addr, UCHAR status, void *blob)
         "[APPL]: ESL tag BD Address: "BT_ESL_DEVICE_ADDR_FRMT_SPECIFIER"\n",
         BT_ESL_DEVICE_ADDR_PRINT_STR(bd_addr));
 
-        /** TODO:Start pairing */
+        /** Pairing could be started here */
 
         retval = BT_esl_gatt_exchange_mtu_pl
                  (

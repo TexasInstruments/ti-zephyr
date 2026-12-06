@@ -282,7 +282,7 @@ static PL_INIT_COMPLETE_CB pl_ready_cb = NULL;
 static PL_MTU_EXCHANGE_COMPLETE_CB mtu_exchange_complete_cb = NULL;
 
 /* Flag - whether ESL pl is initialized */
-DECL_STATIC UCHAR esl_pl_init_state = BT_ESL_STACK_INIT_UNDEFINED;
+static UCHAR esl_pl_init_state = BT_ESL_STACK_INIT_UNDEFINED;
 
 /* Anchor to hold time difference */
 static int64_t anchor_time;
@@ -334,10 +334,8 @@ static DIS_DISCOVERY_SESSION dis_discovery_session[CONFIG_BT_MAX_CONN];
 struct bt_data ad[] = {
 	BT_DATA_BYTES(BT_DATA_FLAGS, BT_LE_AD_GENERAL | BT_LE_AD_NO_BREDR),
 	BT_DATA_BYTES(BT_DATA_UUID16_SOME, BT_UUID_16_ENCODE(BT_ESL_GATT_ESL_SERVICE)),
-#ifdef ZEPHYR_4_0_0_OR_LATER
 	/* BT_LE_ADV_OPT_USE_NAME was removed; advertise the name explicitly */
 	BT_DATA(BT_DATA_NAME_COMPLETE, CONFIG_BT_DEVICE_NAME, sizeof(CONFIG_BT_DEVICE_NAME) - 1),
-#endif /* ZEPHYR_4_0_0_OR_LATER */
 };
 /** Default device name  */
 #define BT_ESL_DEFAULT_DEVICE_NAME CONFIG_BT_DEVICE_NAME
@@ -2208,24 +2206,7 @@ API_RESULT BT_esl_start_advertise_pl(void)
     adv_param.sid = 1U;
     adv_param.secondary_max_skip = 1U;
 
-    /**
-     * Based on the Zephyr Documentation some of the Macros of Zephyr
-     * are changed from a particular version of Zephyr.
-     * https://docs.zephyrproject.org/latest/releases/migration-guide-4.0.html
-     */
-    /**
-     * Handle Zephyr version differences for BLE advertising options.
-     * The BT_LE_ADV_OPT_CONNECTABLE macro was renamed to BT_LE_ADV_OPT_CONN in Zephyr 4.0.0
-     * Use feature detection - if the new macro exists, use it; otherwise use the old one.
-     */
-#ifdef ZEPHYR_4_0_0_OR_LATER
-	/* Zephyr 4.0+ */
-	adv_param.options = (BT_LE_ADV_OPT_EXT_ADV | BT_LE_ADV_OPT_CONN);
-#else /* ZEPHYR_4_0_0_OR_LATER */
-	/* Zephyr < 4.0 */
-	adv_param.options =
-		(BT_LE_ADV_OPT_EXT_ADV | BT_LE_ADV_OPT_CONNECTABLE | BT_LE_ADV_OPT_USE_NAME);
-#endif /* ZEPHYR_4_0_0_OR_LATER */
+    adv_param.options = (BT_LE_ADV_OPT_EXT_ADV | BT_LE_ADV_OPT_CONN);
 
     adv_param.interval_min = BT_GAP_ADV_FAST_INT_MIN_2;
     adv_param.interval_max = BT_GAP_ADV_FAST_INT_MAX_2;
@@ -2278,14 +2259,12 @@ API_RESULT BT_esl_start_advertise_pl(void)
 
     if (BT_ESL_API_SUCCESS == retval)
     {
-#ifdef ZEPHYR_4_0_0_OR_LATER
         {
             /* Advertise the runtime name (may differ from CONFIG_BT_DEVICE_NAME) */
             const char *rt_name = bt_get_name();
             ad[2].data = (const uint8_t *)rt_name;
             ad[2].data_len = (uint8_t)strlen(rt_name);
         }
-#endif /* ZEPHYR_4_0_0_OR_LATER */
 
         /* Set advertising data */
         err = bt_le_ext_adv_set_data(ext_adv_tag, ad, ARRAY_SIZE(ad), NULL, 0);

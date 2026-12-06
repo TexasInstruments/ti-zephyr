@@ -25,23 +25,23 @@
 /* --------------------------------------------- Static Global Variables */
 
 /** ESL TAG instance */
-DECL_STATIC BT_ESL_INSTANCE   tag_instance;
-DECL_STATIC BT_ESL_DISPLAY    appl_esl_display[IO_NUM_DISPLAYS];
-DECL_STATIC BT_ESL_LED        appl_esl_led[IO_NUM_LEDS];
-DECL_STATIC BT_ESL_SENSOR     appl_esl_sensor[IO_NUM_SENSORS];
+static BT_ESL_INSTANCE   tag_instance;
+static BT_ESL_DISPLAY    appl_esl_display[IO_NUM_DISPLAYS];
+static BT_ESL_LED        appl_esl_led[IO_NUM_LEDS];
+static BT_ESL_SENSOR     appl_esl_sensor[IO_NUM_SENSORS];
 
 APPL_ESL_DISPLAY_IMAGE_PARAMS appl_esl_display_image[IO_NUM_DISPLAYS];
 APPL_ESL_DISPLAY_DATA_STRUCT  appl_esl_display_info[IO_NUM_DISPLAYS];
 APPL_ESL_LED_CONTROL_PARAM    appl_esl_led_control[IO_NUM_LEDS];
 
 /** Factory reset ongoing flag */
-DECL_STATIC UCHAR appl_esl_factory_reset_in_progress;
+static UCHAR appl_esl_factory_reset_in_progress;
 
 /** Factory reset disconnection timer handle */
-DECL_STATIC BT_ESL_TIMER_HANDLE appl_esl_factory_reset_disconn_timer;
+static BT_ESL_TIMER_HANDLE appl_esl_factory_reset_disconn_timer;
 
 /** ESL tag callbacks  */
-DECL_STATIC BT_ESL_TAG_CALLBACKS appl_esl_cb;
+static BT_ESL_TAG_CALLBACKS appl_esl_cb;
 
 /**
  * \brief Flag to indicate whether single I/O mode is enabled or disabled.
@@ -58,13 +58,13 @@ DECL_STATIC BT_ESL_TAG_CALLBACKS appl_esl_cb;
  *
  * Default value: `BT_ESL_FALSE` (multi-I/O mode).
  */
-DECL_STATIC UCHAR single_io_support_flag = BT_ESL_FALSE;
+static UCHAR single_io_support_flag = BT_ESL_FALSE;
 
 #ifdef APPL_ESL_TAG_OTS_SUPPORT
 /** OTS server cb */
-DECL_STATIC BT_ESL_OTS_SERVER_CALLBACK appl_esl_ots_server_cb;
+static BT_ESL_OTS_SERVER_CALLBACK appl_esl_ots_server_cb;
 /** OTS metadata */
-DECL_STATIC BT_ESL_OTS_METADATA obj_meta_data[APPL_ESL_IMAGE_MAX];
+static BT_ESL_OTS_METADATA obj_meta_data[APPL_ESL_IMAGE_MAX];
 #endif /* APPL_ESL_TAG_OTS_SUPPORT */
 
 DECL_CONST UCHAR device_name[] = "ESL tag - 0001";
