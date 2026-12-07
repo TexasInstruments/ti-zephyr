@@ -33,4 +33,3 @@ int cmd_get_time(const struct shell *shell, size_t argc, char **argv);
 int cmd_reset(const struct shell *shell, size_t argc, char **argv);
 
 #endif /* _H_CLI_ESL_TAG_ */
-

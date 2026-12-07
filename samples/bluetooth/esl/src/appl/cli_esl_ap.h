@@ -1,4 +1,3 @@
-
 /**
  *  \file cli_esl_ap.h
  *
@@ -65,4 +64,3 @@ int cmd_eslp_set_conn_interval(const struct shell *shell, size_t argc, char **ar
 #endif /* APPL_ESL_DO_NOT_USE_DEFAULT_CONN_PARAMS */
 
 #endif /* _H_CLI_ESL_AP_ */
-
