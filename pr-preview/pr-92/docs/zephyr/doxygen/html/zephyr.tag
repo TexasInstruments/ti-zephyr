@@ -614893,8 +614893,8 @@
       <type>char</type>
       <name>fxsave</name>
       <anchorfile>structarch__esf.html</anchorfile>
-      <anchor>ad8800ab57271ecbd74b382b47400fe4a</anchor>
-      <arglist>[512]</arglist>
+      <anchor>af27c45a02ae939f203f260e21c5efdb5</anchor>
+      <arglist>[X86_FXSAVE_SIZE]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned long</type>
@@ -643739,8 +643739,8 @@
       <type>uint8_t</type>
       <name>missing</name>
       <anchorfile>structbt__mesh__blob__target__pull.html</anchorfile>
-      <anchor>af6343d963c94e89420f391644044bc22</anchor>
-      <arglist>[DIV_ROUND_UP(0, 8)]</arglist>
+      <anchor>a19fc9a8a0b5202887e7fd73028805774</anchor>
+      <arglist>[DIV_ROUND_UP(CONFIG_BT_MESH_BLOB_CHUNK_COUNT_MAX, 8)]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -709012,8 +709012,8 @@
       <type>char</type>
       <name>fxsave</name>
       <anchorfile>structx86__ssf.html</anchorfile>
-      <anchor>ac00879a99d2369b2832ab41febe08ced</anchor>
-      <arglist>[512]</arglist>
+      <anchor>a50e764f5066662238d2b3b117d199db2</anchor>
+      <arglist>[X86_FXSAVE_SIZE]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned long</type>
@@ -877941,9 +877941,4 @@
     <filename>index.html</filename>
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
-</tagfile>
-</docanchor>
-  </compound>
-</tagfile>
-
 </tagfile>
