@@ -1828,12 +1828,16 @@ void appl_esl_display_timed_control_timer_handler(void* t_data, UINT16 t_datalen
         NULL /* Image location */
     );
 
-    /* After timer expiry reset display image data */
+    /* After timer expiry clear only the pending command state */
     APPL_ESL_INF(
-    "[APPL]: Clearing Display image control params for Index %d\n", display_index);
+    "[APPL]: Clearing Display timed control params for Index %d\n", display_index);
 
-    /* Keep appl_esl_display_info: the image stays displayed after expiry */
-    APPL_ESL_INIT_DISPLAY_IMAGE_PARAMS(&appl_esl_display_image[display_index]);
+    /*
+     * Keep appl_esl_display_info, display_index and image_index: the image stays
+     * displayed after expiry and Refresh Display reports its index.
+     */
+    appl_esl_display_image[display_index].start_absolute_time = APPL_ESL_ABSOLUTE_TIME_INIT_VAL;
+    appl_esl_display_image[display_index].proc_pending = BT_ESL_FALSE;
 
     /* update basic state after resetting display structure */
     appl_esl_update_basic_state();
