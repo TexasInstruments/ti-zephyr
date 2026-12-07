@@ -107,7 +107,7 @@ When the application starts, you will see output similar to:
    uart:~$
 
 Testing
-=======
+========
 
 1. Build and flash the Access Point CLI sample to one board
 2. Build and flash the Tag CLI sample to one or more other boards

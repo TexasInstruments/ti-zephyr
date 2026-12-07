@@ -162,7 +162,7 @@ When connected by an Access Point, you'll see connection events and command proc
    [ESL PL]: Control Point Notification complete for ADDR: 2F:AD:D8:E8:07:C0, TYPE: 00
 
 Testing
-=======
+========
 
 1. Build and flash the Tag CLI sample to one or more boards
 2. Build and flash the Access Point CLI sample to another board
