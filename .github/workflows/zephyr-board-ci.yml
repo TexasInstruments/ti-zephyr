@@ -1,0 +1,1140 @@
+name: Zephyr board CI
+
+# A pull request  -> Jenkins runs the Robot system tests on the boards with
+#                    this pull request's west.yml, and the result comes back
+#                    as a check and a comment on the PR.
+# Every 30 minutes -> re-run the board tests of pull requests whose other
+#                    checks were approved after the approval wait ran out.
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+  schedule:
+    - cron: '13,43 * * * *'     # every 30 minutes: late-approval re-runs
+
+env:
+  # The Jenkins pipeline job that drives the boards, as a path from the root.
+  # Its boardJobMap names the board jobs inside the same ZEPHYR_DOCKER folder.
+  JENKINS_JOB: 'ZEPHYR_DOCKER/Zephyr_Board_CI'
+
+  # Label shown in the PR comment before the Jenkins build names.
+  CI_NAME: 'Jenkins build'
+
+  # Tells the Jenkins pipeline that the pull request is in ti-zephyr, so the
+  # boards use its west.yml instead of a zephyr commit.
+  PR_REPO: 'ti-zephyr'
+
+  # Wait for this pull request's other checks before spending board time, and
+  # skip the board tests if any of them failed, timed out or could not start.
+  # Cancelled and skipped checks do not block. Set 'false' to start the boards
+  # straight away without looking at other checks.
+  BLOCK_ON_FAILED_CHECKS: 'true'
+  CHECK_WAIT_MINUTES: '90'
+  # Checks waiting for approval hold the board tests until they are approved;
+  # CHECK_WAIT_MINUTES then counts from the approval. Not approved within
+  # APPROVAL_WAIT_HOURS: skipped, and re-run by the scheduled job once approved.
+  # The wait runs on a GitHub-hosted runner, whose jobs stop after 6 hours, so
+  # keep APPROVAL_WAIT_HOURS * 60 + CHECK_WAIT_MINUTES at 340 or less.
+  APPROVAL_WAIT_HOURS: '4'
+  # How often the wait looks at the other checks (about 3 GitHub API calls each
+  # time). All runs in the repository share one hourly API limit, so many pull
+  # requests waiting at once must not poll too often.
+  POLL_SECONDS: '120'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zephyr-board-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request_target' }}
+
+jobs:
+
+  wait-for-checks:
+    name: Wait for other checks
+    if: github.event_name == 'pull_request_target'
+    # Only talks to GitHub, so it does not hold the self-hosted runner that the
+    # board tests need while it waits.
+    runs-on: ubuntu-latest
+    timeout-minutes: 360                        # GitHub-hosted maximum (6 hours)
+    permissions:
+      actions: read
+      checks: read
+      pull-requests: write
+    outputs:
+      go: ${{ steps.wait.outputs.go }}
+    env:
+      PR_SHA: ${{ github.event.pull_request.head.sha }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      WAIT_LABEL: board-tests-awaiting-approval
+    steps:
+      - name: Wait for the other checks on this commit
+        id: wait
+        shell: bash
+        run: |
+          set -euo pipefail
+          # The board job runs only when this says go. A skip leaves the
+          # board job grey (skipped) and comments the reason below. An
+          # unexpected error here is a skip too, so it is never silent.
+          GO=true
+          trap 'rc=$?; (( rc == 0 )) || GO=false; echo "go=$GO" >> "$GITHUB_OUTPUT"' EXIT
+
+          # Board time is scarce, and a pull request that fails compliance or
+          # does not build will fail on hardware too.
+          if [[ "${BLOCK_ON_FAILED_CHECKS:-false}" == "true" ]]; then
+            API="https://api.github.com/repos/${REPO}"
+            CR="${API}/commits/${PR_SHA}/check-runs?per_page=100"
+            WR="${API}/actions/runs?head_sha=${PR_SHA}&per_page=100"
+            gh_get() {
+              curl -sf -H "Authorization: Bearer $GH_TOKEN" \
+                   -H "Accept: application/vnd.github+json" "$1"
+            }
+            # skip <reason> [quiet]: quiet = no PR comment, the reason is only in
+            # this run's log and summary.
+            skip() {
+              GO=false
+              printf '%s' "$1" > "$RUNNER_TEMP/ci-skip-reason"
+              if [[ "${2:-}" == "quiet" ]]; then
+                touch "$RUNNER_TEMP/ci-skip-quiet"
+                echo "::notice title=Board tests skipped::$1"
+              else
+                echo "$1"
+              fi
+              echo "### Board tests skipped" >> "$GITHUB_STEP_SUMMARY"
+              echo "$1" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            }
+            # Every page of a GitHub list (100 per page), merged into one answer
+            # of the same shape. $2 is the list's field, or empty for a bare list.
+            get_all() {
+              local dir page=1 n
+              dir=$(mktemp -d -p "$RUNNER_TEMP")
+              while :; do
+                gh_get "${1}&page=${page}" > "${dir}/${page}.json" || { rm -rf "$dir"; return 1; }
+                n=$(jq --arg k "$2" 'if $k == "" then length else (.[$k] // []) | length end' \
+                      "${dir}/${page}.json") || { rm -rf "$dir"; return 1; }
+                if (( n < 100 )); then break; fi
+                if (( page >= 50 )); then echo "::warning::Read only the first ${page} pages"; break; fi
+                page=$(( page + 1 ))
+              done
+              jq -s --arg k "$2" 'if $k == "" then add // []
+                                  else {($k): (map(.[$k] // []) | add // [])} end' "${dir}"/*.json \
+                || { rm -rf "$dir"; return 1; }
+              rm -rf "$dir"
+            }
+            # Reads this commit's check runs and workflow runs, and the check
+            # suites of this workflow's own runs (OWN). This run is looked up by
+            # its id: a pull_request_target run may be listed under the base
+            # branch's commit rather than this one. Fails if any of it cannot be
+            # read. The answers are large, so they go through files: a JSON value
+            # that big cannot be passed to jq on its command line.
+            CR_FILE="$RUNNER_TEMP/check-runs.json"
+            WR_FILE="$RUNNER_TEMP/workflow-runs.json"
+            CHK="$RUNNER_TEMP/checks.json"
+            SELF=""
+            read_checks() {
+              if [[ -z "$SELF" ]]; then
+                SELF=$(gh_get "${API}/actions/runs/${GITHUB_RUN_ID}" \
+                       | jq -ce '{wf: .workflow_id, suite: .check_suite_id}') || { SELF=""; return 1; }
+              fi
+              get_all "$CR" check_runs > "$CR_FILE" || return 1
+              get_all "$WR" workflow_runs > "$WR_FILE" || return 1
+              OWN=$(jq -c --argjson me "$SELF" \
+                '[.workflow_runs[] | select(.workflow_id == $me.wf) | .check_suite_id] + [$me.suite]
+                 | unique' "$WR_FILE") || return 1
+            }
+            # A pull request whose approval wait ran out carries this label. The
+            # scheduled re-run job re-runs its board tests once it is approved.
+            mark() {
+              curl -sf -o /dev/null -X "$1" -H "Authorization: Bearer $GH_TOKEN" \
+                   -H "Accept: application/vnd.github+json" "${@:2}"
+            }
+            not_approved() {
+              local why="these checks were not approved within ${APPROVAL_WAIT_HOURS} hours: ${UNAPPROVED}"
+              local next="Once they are approved, the board tests start by themselves within about 30 minutes."
+              if ! mark POST "${API}/issues/${PR_NUMBER}/labels" -d "{\"labels\":[\"${WAIT_LABEL}\"]}"; then
+                echo "::warning::Could not add the ${WAIT_LABEL} label"
+                next="Once they are approved, re-run this workflow (Re-run all jobs) or push again."
+              else
+                touch "$RUNNER_TEMP/ci-awaiting-approval"
+              fi
+              skip "Board tests were not run because ${why}. ${next}"
+            }
+            START=$(date +%s)
+            DEADLINE=$(( START + CHECK_WAIT_MINUTES * 60 ))
+            APPROVAL_DEADLINE=$(( START + APPROVAL_WAIT_HOURS * 3600 ))
+            UNAPPROVED=""
+            # The other workflows start at the same moment as this one; give them
+            # time to register their checks before the first look.
+            # This run decides afresh, so an old mark must not trigger a re-run.
+            mark DELETE "${API}/issues/${PR_NUMBER}/labels/${WAIT_LABEL}" || true
+            echo "Giving the other checks 2 minutes to start..."
+            sleep 120
+            while :; do
+              # If GitHub cannot be read, do not treat that as "no other checks":
+              # retry. Checks last seen waiting for approval still hold the boards.
+              if ! read_checks; then
+                if [[ -n "$UNAPPROVED" ]]; then
+                  if (( $(date +%s) > APPROVAL_DEADLINE )); then not_approved; fi
+                elif (( $(date +%s) > DEADLINE )); then
+                  echo "::warning::Could not read the other checks for ${CHECK_WAIT_MINUTES} minutes; starting board tests without them"
+                  break
+                fi
+                echo "Could not read the other checks from GitHub; retrying..."
+                sleep "$POLL_SECONDS"
+                continue
+              fi
+              # Everything except this workflow's own runs and their check runs,
+              # matched by check suite rather than by name. For each other
+              # workflow only its newest run on this commit counts, and only the
+              # check runs of that newest run: a run that was replaced, cancelled
+              # or re-run keeps its old check runs on the commit, though the pull
+              # request page no longer shows them. GitHub Actions check runs are
+              # known by their app, so one from a run missing from the list is
+              # still never taken for an outside check. Within one run, or one
+              # outside app, a re-run check counts once, newest first; the same
+              # name in different workflows or apps counts separately.
+              # Only the fields the wait uses are kept: c = check runs, r = runs.
+              jq -n --argjson own "$OWN" --slurpfile J "$CR_FILE" --slurpfile W "$WR_FILE" '
+                [$W[0].workflow_runs[]?] as $runs
+                | [$runs[].check_suite_id] as $all
+                | [$runs | group_by(.workflow_id)[] | max_by(.id) | .check_suite_id] as $newest
+                | {c: [$J[0].check_runs[]?
+                       | .check_suite.id as $s
+                       | select($own | any(.[]; . == $s) | not)
+                       | ((.app.slug // "") == "github-actions" or ($all | any(.[]; . == $s))) as $gha
+                       | select(($gha | not) or ($newest | any(.[]; . == $s)))
+                       | .key = (if $gha then "run \($s)" else "app \(.app.id // $s)" end)]
+                      | group_by([.key, .name]) | map(max_by(.id // 0) | {name, status, conclusion}),
+                   r: [$runs[] | select(.check_suite_id as $s | $own | any(.[]; . == $s) | not)]
+                      | group_by(.workflow_id) | map(max_by(.id) | {name, status, conclusion})}' > "$CHK"
+              TOTAL=$(jq '(.c | length) + (.r | length)' "$CHK")
+              # Check names can come from the pull request itself, so only plain
+              # characters of them go into the logs and the comment. A name with
+              # none left still counts, as "unnamed check".
+              LABEL='def check_name: (.name // "") | gsub("[^A-Za-z0-9 ._()/:+-]"; "")
+                                 | if . == "" then "unnamed check" else . end;'
+              # Workflows waiting for someone to approve them (a fork's first
+              # run, or a protected environment) have not run yet.
+              UNAPPROVED=$(jq -r "$LABEL"'
+                .c as $c | .r as $r |
+                [($c[] | select(.conclusion == "action_required")),
+                 ($r[] | select(.status == "waiting" or .status == "action_required"
+                                or .conclusion == "action_required"))]
+                | map(check_name) | unique | join(", ")' "$CHK")
+              PENDING=$(jq '[(.c[] | select(.status != "completed")), (.r[] | select(.status != "completed"))] | length' "$CHK")
+              # A failed check run, or a workflow run that failed without one
+              # (for example one that could not start any job).
+              FAILED=$(jq -r "$LABEL"'
+                def bad: .conclusion == "failure" or .conclusion == "timed_out"
+                         or .conclusion == "startup_failure";
+                .c as $c | .r as $r |
+                [($c[] | select(bad)), ($r[] | select(.status == "completed" and bad))]
+                | map(check_name) | unique | join(", ")' "$CHK")
+
+              if [[ -n "$FAILED" ]]; then
+                # The failed check already shows on the pull request: no comment.
+                skip "Board tests were not run because other checks on this commit failed: ${FAILED}. Fix those first; the boards will run on the next push." quiet
+              fi
+
+              # No board test before approval. The wait for the other checks
+              # starts again from the moment the last approval is given.
+              if [[ -n "$UNAPPROVED" ]]; then
+                STATE=$(gh_get "${API}/pulls/${PR_NUMBER}" | jq -r '.state // empty') || STATE=""
+                if [[ "$STATE" == "closed" ]]; then
+                  skip "Board tests were not run because the pull request was closed while checks were waiting for approval."
+                fi
+                if (( $(date +%s) > APPROVAL_DEADLINE )); then not_approved; fi
+                DEADLINE=$(( $(date +%s) + CHECK_WAIT_MINUTES * 60 ))
+                echo "Waiting for approval of: ${UNAPPROVED} ($(( ($(date +%s) - START) / 60 )) minutes so far)"
+                sleep "$POLL_SECONDS"
+                continue
+              fi
+
+              if [[ "$TOTAL" == "0" ]]; then
+                # No other check has appeared yet. Keep waiting, but not the full
+                # time in a repository that has no other checks at all.
+                if (( $(date +%s) > START + 600 )); then
+                  echo "No other checks appeared within 10 minutes; starting board tests"
+                  break
+                fi
+                echo "No other checks on this commit yet; waiting..."
+                sleep "$POLL_SECONDS"
+                continue
+              fi
+
+              [[ "$PENDING" == "0" ]] && { echo "All other checks passed; starting board tests"; break; }
+
+              if (( $(date +%s) > DEADLINE )); then
+                echo "Still waiting on $PENDING check(s) after ${CHECK_WAIT_MINUTES} minutes; starting board tests anyway"
+                break
+              fi
+              echo "Waiting for $PENDING other check(s) on this commit..."
+              sleep "$POLL_SECONDS"
+            done
+            # Closing a pull request does not cancel this run: check it is
+            # still open before the boards are used.
+            STATE=$(gh_get "${API}/pulls/${PR_NUMBER}" | jq -r '.state // empty') || STATE=""
+            if [[ "$STATE" == "closed" ]]; then
+              skip "Board tests were not run because the pull request was closed." quiet
+            fi
+          fi
+
+      - name: Comment that the board tests were skipped
+        if: ${{ !cancelled() && steps.wait.outputs.go == 'false' }}
+        shell: bash
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -uo pipefail
+          MARKER='<!-- zephyr-board-ci -->'
+          API="https://api.github.com/repos/${REPO}"
+          # Every page of the comments: a busy pull request has more than 100.
+          comments() {
+            local dir page=1 n
+            dir=$(mktemp -d -p "$RUNNER_TEMP")
+            while (( page <= 50 )); do
+              curl -sf -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "${API}/issues/${PR_NUMBER}/comments?per_page=100&page=${page}" > "${dir}/${page}.json" || return 1
+              n=$(jq length "${dir}/${page}.json") || return 1
+              if (( n < 100 )); then break; fi
+              page=$(( page + 1 ))
+            done
+            jq -s 'add // []' "${dir}"/*.json
+          }
+          # Same comment as the board results: update this workflow's own
+          # comment if there is one, otherwise post a new one.
+          ID=$(comments | jq -r --arg m "$MARKER" \
+                 '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith($m)))] | last | .id // empty')
+          if [[ -f "$RUNNER_TEMP/ci-skip-quiet" ]]; then
+            # The failed check shows on the pull request, so no new comment. An
+            # earlier board result is replaced, so it is not read as this commit's.
+            if [[ -z "$ID" ]]; then
+              echo "Skipped without a comment: $(cat "$RUNNER_TEMP/ci-skip-reason" 2>/dev/null)"
+              exit 0
+            fi
+            echo "Skipped; replacing the earlier board result: $(cat "$RUNNER_TEMP/ci-skip-reason" 2>/dev/null)"
+          fi
+          DETAIL=$(cat "$RUNNER_TEMP/ci-skip-reason" 2>/dev/null \
+                   || echo "Board tests were not run because waiting for the other checks failed. See the workflow run.")
+          # The scheduled re-run job finds the run to re-run from this line.
+          RERUN=""
+          if [[ -f "$RUNNER_TEMP/ci-awaiting-approval" ]]; then
+            RERUN=$(printf '\n<!-- board-tests-run: %s %s -->' "$GITHUB_RUN_ID" "$PR_SHA")
+          fi
+          BODY=$(printf '%s%s\n## :fast_forward: Board tests skipped\n\nCommit `%s`\n\n%s\n\n[Workflow run](%s)\n' \
+                   "$MARKER" "$RERUN" "${PR_SHA:0:12}" "$DETAIL" "$RUN_URL")
+          JSON=$(jq -n --arg b "$BODY" '{body:$b}')
+          if [[ -n "$ID" ]] && curl -sf -o /dev/null -X PATCH -H "Authorization: Bearer $GH_TOKEN" \
+               -H "Accept: application/vnd.github+json" "${API}/issues/comments/${ID}" -d "$JSON"; then
+            echo "Updated comment ${ID}"
+          elif curl -sf -o /dev/null -X POST -H "Authorization: Bearer $GH_TOKEN" \
+               -H "Accept: application/vnd.github+json" "${API}/issues/${PR_NUMBER}/comments" -d "$JSON"; then
+            echo "Posted a comment"
+          else
+            echo "::warning::Could not post the comment"
+          fi
+
+  pr-board-test:
+    name: Board tests on hardware (Jenkins)
+    needs: wait-for-checks
+    if: needs.wait-for-checks.outputs.go == 'true'
+    runs-on: [self-hosted, Linux, X64]          # the self-hosted runner that can reach Jenkins
+    timeout-minutes: 400
+    permissions:
+      contents: read
+      pull-requests: write
+    env:
+      SECRET_URL: ${{ secrets.JENKINS_URL }}
+      JENKINS_USER: ${{ secrets.JENKINS_USER }}
+      JENKINS_TOKEN: ${{ secrets.JENKINS_TOKEN }}
+      PR_SHA: ${{ github.event.pull_request.head.sha }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Ask Jenkins to test this pull request, and wait for it
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+
+          # Always leave an outcome behind, even on an unexpected failure, so
+          # the comment step below has something to say.
+          RESULT="ERROR"
+          DETAIL="The workflow step did not complete."
+          BUILD_URL=""
+          BUILD_NAME=""
+          finish() {
+            printf '%s' "$RESULT"    > "$RUNNER_TEMP/ci-result"
+            printf '%s' "$DETAIL"    > "$RUNNER_TEMP/ci-detail"
+            printf '%s' "$BUILD_URL" > "$RUNNER_TEMP/ci-build-url"
+            printf '%s' "$BUILD_NAME" > "$RUNNER_TEMP/ci-build-name"
+          }
+          trap finish EXIT
+
+          if   [[ -n "${SECRET_URL:-}"  ]]; then SRC="the repository secret";  URL="$SECRET_URL"
+          elif [[ -n "${JENKINS_URL:-}" ]]; then SRC="the runner's .env file"; URL="$JENKINS_URL"
+          else
+            DETAIL="No Jenkins address is configured. Set the JENKINS_URL secret."
+            echo "ERROR: $DETAIL"; exit 1
+          fi
+          echo "::add-mask::$URL"
+          URL="${URL%/}"
+          echo "Jenkins address taken from $SRC"
+
+          H="${URL#*://}"; H="${H%%/*}"; H="${H%%:*}"
+          echo "::add-mask::$H"
+          echo "::add-mask::$URL"
+
+          # Jenkins is internal and the site proxy intercepts its TLS with an
+          # untrusted certificate, so these calls bypass the proxy. Only this
+          # host is excluded; calls to github.com still go through it.
+          JOPTS="--noproxy $H"
+
+          # Credentials go in a file, not on the command line: curl arguments
+          # are visible in the process list of this shared host.
+          if [[ -n "${JENKINS_USER:-}" && -n "${JENKINS_TOKEN:-}" ]]; then
+            NETRC=$(mktemp); chmod 600 "$NETRC"
+            printf 'machine %s login %s password %s\n' "$H" "$JENKINS_USER" "$JENKINS_TOKEN" > "$NETRC"
+            JOPTS="$JOPTS --netrc-file $NETRC"
+            trap 'rm -f "$NETRC"; finish' EXIT
+            echo "Calling Jenkins (bypassing the proxy for the Jenkins host)"
+          else
+            echo "No Jenkins credentials set; calling Jenkins anonymously"
+          fi
+
+          [[ "$PR_SHA"    =~ ^[0-9a-f]{40}$ ]] || { DETAIL="Invalid head commit.";  echo "$DETAIL"; exit 1; }
+          [[ "$PR_NUMBER" =~ ^[0-9]+$       ]] || { DETAIL="Invalid PR number.";    echo "$DETAIL"; exit 1; }
+
+          JOB_PATH="job/${JENKINS_JOB//\//\/job\/}"
+          JOB_SHORT="${JENKINS_JOB##*/}"
+          KEY="pr PR#${PR_NUMBER}@${PR_SHA:0:12}"
+
+          # Accept only builds from this point on. An older build of the same
+          # commit may exist - refused, aborted, or from before a pipeline
+          # change - and must not be reported as the answer to this one.
+          FROM=$(curl -sf $JOPTS "${URL}/${JOB_PATH}/api/json?tree=nextBuildNumber" | jq -r '.nextBuildNumber // 0')
+          echo "Accepting Jenkins build $FROM or newer"
+
+          # Sets RUNNING_BUILD to the number of an existing build for this exact
+          # commit, if there is one. The caller lowers the baseline to include
+          # it: a build started by an earlier attempt has a number below FROM,
+          # and polling would otherwise ignore it and time out.
+          RUNNING_BUILD=""
+          already_running() {
+            local q b
+            q=$(curl -sf $JOPTS "${URL}/queue/api/json?tree=items%5Btask%5Bname%5D,params%5D" \
+              | jq -r --arg j "$JOB_SHORT" --arg n "PR_NUMBER=$PR_NUMBER" --arg s "PR_HEAD=$PR_SHA" \
+                  '[.items[]? | select(.task.name == $j)
+                    | select(((.params // "") | split("\n")) as $p
+                             | ($p | any(. == $n)) and ($p | any(. == $s)))] | length' 2>/dev/null || true)
+            [[ "${q:-0}" =~ ^[1-9] ]] && { echo "Jenkins already has this queued"; return 0; }
+            b=$(curl -sf $JOPTS "${URL}/${JOB_PATH}/api/json?tree=builds%5Bnumber,building,description%5D%7B0,100%7D" \
+              | jq -r --arg k "$KEY" '[.builds[]? | select(.building == true and ((.description // "") | startswith($k))) | .number] | min // empty' 2>/dev/null || true)
+            if [[ -n "${b:-}" ]]; then
+              RUNNING_BUILD="$b"
+              echo "Jenkins is already building this as #$b"
+              return 0
+            fi
+            return 1
+          }
+
+          # The CSRF crumb is tied to the session that asked for it, so the
+          # crumb request and the build request share one cookie jar.
+          start_jenkins() {
+            local json crumb field code jar
+            already_running && return 0
+            jar=$(mktemp)
+            json=$(curl -sf $JOPTS -c "$jar" "${URL}/crumbIssuer/api/json" || true)
+            field=$(echo "$json" | jq -r '.crumbRequestField // empty' 2>/dev/null || true)
+            crumb=$(echo "$json" | jq -r '.crumb // empty'            2>/dev/null || true)
+            code=$(curl -s $JOPTS -o /dev/null -w '%{http_code}' -X POST -b "$jar" -c "$jar" \
+              ${field:+-H "$field: $crumb"} \
+              "${URL}/${JOB_PATH}/buildWithParameters?PR_NUMBER=${PR_NUMBER}&PR_HEAD=${PR_SHA}&PR_REPO=${PR_REPO}")
+            rm -f "$jar"
+            [[ "$code" == "201" || "$code" == "200" || "$code" == "302" ]] \
+              && { echo "Jenkins build requested: HTTP $code"; return 0; }
+            DETAIL="Jenkins refused the build request (HTTP $code). Check the Jenkins credentials and that the account has Job/Build on \`${JENKINS_JOB}\`."
+            echo "ERROR: $DETAIL"
+            return 1
+          }
+
+          start_jenkins || exit 1
+          if [[ -n "${RUNNING_BUILD:-}" ]] && (( RUNNING_BUILD < FROM )); then
+            echo "Lowering the accepted build floor to #$RUNNING_BUILD, the build already running"
+            FROM="$RUNNING_BUILD"
+          fi
+          echo "PR #$PR_NUMBER, head commit ${PR_SHA:0:12}"
+          sleep 20
+
+          api="${URL}/${JOB_PATH}/api/json?tree=builds%5Bnumber,result,building,url,description,displayName%5D%7B0,60%7D"
+          for _ in $(seq 1 660); do
+            build=$(curl -sf $JOPTS "$api" | jq -c --arg k "$KEY" --argjson n "${FROM:-0}" \
+              '[.builds[] | select(.number >= $n and ((.description // "") | startswith($k)))] | first // empty') || build=""
+            if [[ -n "$build" ]]; then
+              burl=$(echo "$build" | jq -r .url)
+              BUILD_URL="$burl"
+              BUILD_NAME=$(echo "$build" | jq -r '.displayName // empty')
+              if [[ "$(echo "$build" | jq -r .building)" == "false" ]]; then
+                RESULT=$(echo "$build" | jq -r .result)
+                line=$(curl -sf $JOPTS "${burl}consoleText" | grep -o 'BOARD_RESULT: .*' || true)
+                DETAIL="${line:-No board result lines were produced.}"
+                echo "Jenkins result: $RESULT"
+
+                # A build that finished SUCCESS without reporting any board is
+                # not a pass. It means the pipeline completed without running
+                # the tests, and reporting that as green would be worse than
+                # reporting nothing.
+                if [[ "$RESULT" == "SUCCESS" && -z "$line" ]]; then
+                  RESULT="NO_RESULTS"
+                  DETAIL="Jenkins reported SUCCESS but produced no BOARD_RESULT lines, so no board was actually tested."
+                  echo "ERROR: $DETAIL"
+                fi
+                if [[ "$RESULT" == "NOT_BUILT" ]]; then
+                  reason=$(echo "$line" | grep -m1 -o 'BOARD_RESULT: SKIPPED - .*' | sed 's/^BOARD_RESULT: SKIPPED - //' || true)
+                  DETAIL="Jenkins did not run the boards for this pull request: ${reason:-no reason was given (check the Jenkins build)}."
+                fi
+
+                # Each board build's log.html and build.log (archived in
+                # ci-artifacts/), for the artifact of this run, and its build
+                # result (ci-artifacts/build-result.txt) for the comment. The
+                # build's path is taken from the BOARD_RESULT line and always
+                # fetched from this Jenkins address, and only from a build this
+                # Jenkins build started: Jenkins records it as that build's
+                # upstream cause. A BOARD_RESULT line from anywhere else (text
+                # printed into the console) cannot point at another job's files.
+                LOGS="$RUNNER_TEMP/board-logs"
+                BRES="$RUNNER_TEMP/build-results"
+                rm -rf "$LOGS" "$BRES"; mkdir -p "$LOGS" "$BRES"
+                PARENT="${JENKINS_JOB}#$(basename "${burl%/}")"
+                while read -r b u; do
+                  p="/${u#*://*/}"
+                  if [[ ! "$b" =~ ^[A-Za-z0-9_.-]+$ || "$b" == "." || "$b" == ".." || ! "$p" =~ ^/job/[A-Za-z0-9_.%/-]+/[0-9]+/$ ]]; then
+                    continue
+                  fi
+                  if ! cause=$(curl -sf $JOPTS "${URL}${p}api/json?tree=actions%5Bcauses%5BupstreamProject,upstreamBuild%5D%5D"); then
+                    echo "Logs of $b: not fetched (could not read who started that build)"
+                    continue
+                  fi
+                  up=$(jq -r '.actions[]?.causes[]? | select(.upstreamProject) | "\(.upstreamProject)#\(.upstreamBuild)"' \
+                         <<< "$cause" 2>/dev/null || true)
+                  if ! grep -qxF "$PARENT" <<< "$up"; then
+                    echo "Board line $b ignored: not a board build started by $(basename "${burl%/}")"
+                    DETAIL=$(grep -vF "url=$u " <<< "$DETAIL" || true)
+                    continue
+                  fi
+                  mkdir -p "$LOGS/$b"
+                  kept=""
+                  for f in log.html build.log; do
+                    if curl -sf $JOPTS -o "$LOGS/$b/$f" "${URL}${p}artifact/ci-artifacts/$f"; then
+                      kept+=" $f"
+                    else
+                      rm -f "$LOGS/$b/$f"
+                    fi
+                  done
+                  echo "Logs of $b:${kept:- not available}"
+                  [[ -n "$kept" ]] || rm -rf "${LOGS:?}/$b"
+                  { curl -sf $JOPTS "${URL}${p}artifact/ci-artifacts/build-result.txt" || true; } \
+                    | head -c 20 | tr -cd 'A-Z' > "$BRES/$b"
+                done < <(echo "$line" | awk '/^BOARD_RESULT:/ {
+                           u = ""; for (f = 4; f <= NF && $f != "|"; f++) if ($f ~ /^url=/) u = substr($f, 5)
+                           if (u != "") print $2, u }')
+                echo "$DETAIL" | sed -E 's# job=[^ ]*( build=[0-9]*)?( name=[^ ]*)?( url=[^ ]*)?##; s#https?://[^[:space:]|)]+#(link removed)#g'
+                { echo "### Board tests: $RESULT"
+                  echo '```'
+                  echo "$DETAIL" | sed -E 's# job=[^ ]*( build=[0-9]*)?( name=[^ ]*)?( url=[^ ]*)?##; s#https?://[^[:space:]|)]+#(link removed)#g'
+                  echo '```'
+                } >> "$GITHUB_STEP_SUMMARY"
+                [[ "$RESULT" == "SUCCESS" ]]
+                exit
+              fi
+              echo "Jenkins build running: ${BUILD_NAME:-$(basename "${burl%/}")}"
+            else
+              echo "Waiting for Jenkins to start a build for $KEY..."
+            fi
+            sleep 30
+          done
+          RESULT="TIMEOUT"
+          DETAIL="No finished Jenkins build for \`$KEY\` within 330 minutes."
+          echo "ERROR: $DETAIL"
+          exit 1
+
+      - name: Stop the Jenkins build if this run was cancelled
+        if: cancelled()
+        shell: bash
+        run: |
+          set -uo pipefail
+          URL="${SECRET_URL:-${JENKINS_URL:-}}"; [[ -n "$URL" ]] || exit 0
+          echo "::add-mask::$URL"; URL="${URL%/}"
+          H="${URL#*://}"; H="${H%%/*}"; H="${H%%:*}"
+          echo "::add-mask::$H"; echo "::add-mask::$URL"
+          JOPTS=(-s --noproxy "$H")
+          if [[ -n "${JENKINS_USER:-}" && -n "${JENKINS_TOKEN:-}" ]]; then
+            NETRC=$(mktemp); chmod 600 "$NETRC"; trap 'rm -f "$NETRC"' EXIT
+            printf 'machine %s login %s password %s\n' "$H" "$JENKINS_USER" "$JENKINS_TOKEN" > "$NETRC"
+            JOPTS+=(--netrc-file "$NETRC")
+          fi
+          JOB_PATH="job/${JENKINS_JOB//\//\/job\/}"; JOB_SHORT="${JENKINS_JOB##*/}"
+          KEY="pr PR#${PR_NUMBER}@${PR_SHA:0:12}"
+
+          jar=$(mktemp)
+          cj=$(curl "${JOPTS[@]}" -c "$jar" "${URL}/crumbIssuer/api/json" || true)
+          field=$(jq -r '.crumbRequestField // empty' <<<"$cj" 2>/dev/null || true)
+          crumb=$(jq -r '.crumb // empty' <<<"$cj" 2>/dev/null || true)
+          post() { curl "${JOPTS[@]}" -o /dev/null -w '%{http_code}' -X POST -b "$jar" ${field:+-H "$field: $crumb"} "$1" || echo 000; }
+
+          report() {   # report <what> <HTTP code>
+            case "$2" in
+              2??|302) echo "$1: done (HTTP $2)" ;;
+              404)     echo "$1: already gone (HTTP 404)" ;;
+              *)       echo "::warning::$1 failed (HTTP $2); it may still be running in Jenkins" ;;
+            esac
+          }
+
+          # Still waiting in the Jenkins queue: remove it.
+          if ids=$(curl "${JOPTS[@]}" -f "${URL}/queue/api/json?tree=items%5Bid,task%5Bname%5D,params%5D" \
+              | jq -r --arg j "$JOB_SHORT" --arg n "PR_NUMBER=$PR_NUMBER" --arg s "PR_HEAD=$PR_SHA" \
+                  '.items[]? | select(.task.name == $j)
+                   | select(((.params // "") | split("\n")) as $p
+                            | ($p | any(. == $n)) and ($p | any(. == $s)))
+                   | .id'); then
+            for id in $ids; do
+              report "Remove queued Jenkins item $id" "$(post "${URL}/queue/cancelItem?id=$id")"
+            done
+          else
+            echo "::warning::Could not read the Jenkins queue; a queued build for PR #${PR_NUMBER} may still be waiting"
+          fi
+
+          # Already running: abort it. Jenkins also aborts the board jobs it started.
+          # (KEY is "pr PR#<number>@<head>", so it already matches only this pull request.)
+          if urls=$(curl "${JOPTS[@]}" -f "${URL}/${JOB_PATH}/api/json?tree=builds%5Burl,building,description%5D%7B0,100%7D" \
+              | jq -r --arg k "$KEY" '.builds[]? | select(.building and ((.description // "") | startswith($k))) | .url'); then
+            for u in $urls; do
+              report "Stop Jenkins build $(basename "${u%/}")" "$(post "${u}stop")"
+            done
+          else
+            echo "::warning::Could not read the Jenkins build list; a running build for PR #${PR_NUMBER} may still be using the boards"
+          fi
+          rm -f "$jar"
+
+      - name: Keep the board logs with this run
+        id: logs
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f   # v6.0.0
+        with:
+          name: board-logs-pr${{ github.event.pull_request.number }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/board-logs/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      # Each board's log.html and build.log also as their own artifacts,
+      # uploaded unzipped, so each link in the comment opens that one file. An
+      # unzipped artifact holds one file and is named after it, so each file
+      # takes one step below. Boards past the eighth are only in the
+      # board-logs download above.
+      - name: Prepare one log file per board
+        id: logfiles
+        if: ${{ !cancelled() }}
+        shell: bash
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -uo pipefail
+          OUT="$RUNNER_TEMP/board-log-files"
+          rm -rf "$OUT"; mkdir -p "$OUT"
+          i=0
+          for d in "$RUNNER_TEMP"/board-logs/*/; do
+            [[ -d "$d" ]] || continue
+            i=$(( i + 1 ))
+            (( i > 8 )) && break
+            b=$(basename "$d")
+            echo "board${i}=${b}" >> "$GITHUB_OUTPUT"
+            if [[ -f "$d/log.html" ]]; then
+              cp "$d/log.html" "$OUT/pr${PR_NUMBER}-${ATTEMPT}-${b}-log.html"
+              echo "file${i}=$OUT/pr${PR_NUMBER}-${ATTEMPT}-${b}-log.html" >> "$GITHUB_OUTPUT"
+            fi
+            if [[ -f "$d/build.log" ]]; then
+              cp "$d/build.log" "$OUT/pr${PR_NUMBER}-${ATTEMPT}-${b}-build.log"
+              echo "bfile${i}=$OUT/pr${PR_NUMBER}-${ATTEMPT}-${b}-build.log" >> "$GITHUB_OUTPUT"
+            fi
+          done
+          echo "Boards with logs to upload one by one: $i"
+
+      - name: Board log 1
+        id: log1
+        if: ${{ !cancelled() && steps.logfiles.outputs.file1 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file1 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board log 2
+        id: log2
+        if: ${{ !cancelled() && steps.logfiles.outputs.file2 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file2 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board log 3
+        id: log3
+        if: ${{ !cancelled() && steps.logfiles.outputs.file3 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file3 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board log 4
+        id: log4
+        if: ${{ !cancelled() && steps.logfiles.outputs.file4 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file4 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board log 5
+        id: log5
+        if: ${{ !cancelled() && steps.logfiles.outputs.file5 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file5 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board log 6
+        id: log6
+        if: ${{ !cancelled() && steps.logfiles.outputs.file6 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file6 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board log 7
+        id: log7
+        if: ${{ !cancelled() && steps.logfiles.outputs.file7 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file7 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board log 8
+        id: log8
+        if: ${{ !cancelled() && steps.logfiles.outputs.file8 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.file8 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 1
+        id: blog1
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile1 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile1 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 2
+        id: blog2
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile2 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile2 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 3
+        id: blog3
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile3 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile3 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 4
+        id: blog4
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile4 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile4 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 5
+        id: blog5
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile5 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile5 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 6
+        id: blog6
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile6 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile6 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 7
+        id: blog7
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile7 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile7 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Board build log 8
+        id: blog8
+        if: ${{ !cancelled() && steps.logfiles.outputs.bfile8 != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          path: ${{ steps.logfiles.outputs.bfile8 }}
+          archive: false
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Comment the result on the pull request
+        if: ${{ !cancelled() }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          LOGS_URL: ${{ steps.logs.outputs.artifact-url }}
+          LOG_BOARD_1: ${{ steps.logfiles.outputs.board1 }}
+          LOG_URL_1: ${{ steps.log1.outputs.artifact-url }}
+          BLOG_URL_1: ${{ steps.blog1.outputs.artifact-url }}
+          LOG_BOARD_2: ${{ steps.logfiles.outputs.board2 }}
+          LOG_URL_2: ${{ steps.log2.outputs.artifact-url }}
+          BLOG_URL_2: ${{ steps.blog2.outputs.artifact-url }}
+          LOG_BOARD_3: ${{ steps.logfiles.outputs.board3 }}
+          LOG_URL_3: ${{ steps.log3.outputs.artifact-url }}
+          BLOG_URL_3: ${{ steps.blog3.outputs.artifact-url }}
+          LOG_BOARD_4: ${{ steps.logfiles.outputs.board4 }}
+          LOG_URL_4: ${{ steps.log4.outputs.artifact-url }}
+          BLOG_URL_4: ${{ steps.blog4.outputs.artifact-url }}
+          LOG_BOARD_5: ${{ steps.logfiles.outputs.board5 }}
+          LOG_URL_5: ${{ steps.log5.outputs.artifact-url }}
+          BLOG_URL_5: ${{ steps.blog5.outputs.artifact-url }}
+          LOG_BOARD_6: ${{ steps.logfiles.outputs.board6 }}
+          LOG_URL_6: ${{ steps.log6.outputs.artifact-url }}
+          BLOG_URL_6: ${{ steps.blog6.outputs.artifact-url }}
+          LOG_BOARD_7: ${{ steps.logfiles.outputs.board7 }}
+          LOG_URL_7: ${{ steps.log7.outputs.artifact-url }}
+          BLOG_URL_7: ${{ steps.blog7.outputs.artifact-url }}
+          LOG_BOARD_8: ${{ steps.logfiles.outputs.board8 }}
+          LOG_URL_8: ${{ steps.log8.outputs.artifact-url }}
+          BLOG_URL_8: ${{ steps.blog8.outputs.artifact-url }}
+        run: |
+          set -uo pipefail
+          MARKER='<!-- zephyr-board-ci -->'
+          API="https://api.github.com/repos/${REPO}"
+
+          RESULT=$(cat "$RUNNER_TEMP/ci-result"    2>/dev/null || echo "ERROR")
+          DETAIL=$(cat "$RUNNER_TEMP/ci-detail"    2>/dev/null || echo "The workflow did not record an outcome.")
+          DETAIL=$(printf '%s' "$DETAIL" | sed -E 's#https?://[^[:space:]|)]+#(link removed)#g')
+          BURL=$(cat   "$RUNNER_TEMP/ci-build-url" 2>/dev/null || true)
+          BNAME=$(cat  "$RUNNER_TEMP/ci-build-name" 2>/dev/null || true)
+
+          case "$RESULT" in
+            SUCCESS)   ICON=":white_check_mark:"; HEAD="Board tests passed" ;;
+            NOT_BUILT) ICON=":no_entry_sign:";    HEAD="Board tests were not run" ;;
+            TIMEOUT)   ICON=":hourglass:";        HEAD="Board tests timed out" ;;
+            NO_RESULTS) ICON=":warning:";         HEAD="Board tests reported nothing" ;;
+            FAILURE)   ICON=":x:";                HEAD="Board tests failed" ;;
+            *)         ICON=":warning:";          HEAD="Board test pipeline error" ;;
+          esac
+
+          # Boards whose log.html / build.log was kept in this run's artifact.
+          HAVE_LOGS=" "; HAVE_BLOGS=" "
+          for d in "$RUNNER_TEMP"/board-logs/*/; do
+            [[ -d "$d" ]] || continue
+            [[ -f "$d/log.html" ]]  && HAVE_LOGS+="$(basename "$d") "
+            [[ -f "$d/build.log" ]] && HAVE_BLOGS+="$(basename "$d") "
+          done
+          # Each board's own log.html and build.log links, as "board=url" pairs.
+          ONE_LOG=" "; ONE_BLOG=" "
+          for i in 1 2 3 4 5 6 7 8; do
+            b="LOG_BOARD_$i"; u="LOG_URL_$i"; v="BLOG_URL_$i"
+            [[ -n "${!b:-}" && -n "${!u:-}" ]] && ONE_LOG+="${!b}=${!u} "
+            [[ -n "${!b:-}" && -n "${!v:-}" ]] && ONE_BLOG+="${!b}=${!v} "
+          done
+          # Each board's build result (SUCCESS, FAILURE or NONE), as "board=result" pairs.
+          BUILDS=" "
+          for f in "$RUNNER_TEMP"/build-results/*; do
+            [[ -s "$f" ]] && BUILDS+="$(basename "$f")=$(cat "$f") "
+          done
+
+          # The board result lines are one per board; show them as a table.
+          if echo "$DETAIL" | grep -q '^BOARD_RESULT:'; then
+            # The line is: BOARD_RESULT: <board> <result> job=.. build=.. name=.. | RESULT: ..
+            # Read the fields by position, up to the "|".
+            TABLE=$(echo "$DETAIL" | awk -v have="$HAVE_LOGS" -v haveb="$HAVE_BLOGS" -v logs="${LOGS_URL:-}" \
+                                        -v one="$ONE_LOG" -v oneb="$ONE_BLOG" -v builds="$BUILDS" '
+              # The value for this board in a " board=value ..." list, else "".
+              function pick(list, board,   k, v) {
+                k = index(list, " " board "=");
+                if (k == 0) return "";
+                v = substr(list, k + length(board) + 2); sub(/ .*/, "", v);
+                return v;
+              }
+              # A link to this board file alone, else to the download with all logs.
+              function link(text, own, has) {
+                if (own != "") return sprintf("[%s](%s)", text, own);
+                if (has && logs != "") return sprintf("[%s](%s)", text, logs);
+                return "";
+              }
+              /^BOARD_RESULT:/ {
+                board = $2; res = $3; job = ""; num = ""; name = "";
+                for (f = 4; f <= NF && $f != "|"; f++) {
+                  if ($f ~ /^job=/)   job = substr($f, 5);
+                  if ($f ~ /^build=/) num = substr($f, 7);
+                  if ($f ~ /^name=/)  name = substr($f, 6);
+                }
+                sub(/.*\//, "", job);
+                # Build: from twister (build-result.txt; a test that does not build
+                # fails the board job). Test: the board job result. A board with
+                # no affected test (UNSTABLE) builds nothing.
+                bres = pick(builds, board);
+                build_cell = (bres == "SUCCESS" || bres == "FAILURE") ? bres : "-";
+                test_cell = res;
+                if (res == "UNSTABLE") { build_cell = "-"; test_cell = "NO TESTS"; }
+                l1 = link("log.html", pick(one, board), index(have, " " board " ") > 0);
+                l2 = link("build.log", pick(oneb, board), index(haveb, " " board " ") > 0);
+                log_cell = l1;
+                if (l2 != "") log_cell = (log_cell != "" ? log_cell " &middot; " : "") l2;
+                if (log_cell == "") log_cell = "-";
+                if (name != "") {
+                  build = sprintf("`%s`", name);          # the build name Jenkins shows, e.g. #83-am62l
+                } else if (job != "" && num != "") {
+                  build = sprintf("`%s #%s`", job, num);
+                } else {
+                  build = "-";
+                }
+                printf "| %s | %s | %s | %s | %s |\n", board, build_cell, test_cell, build, log_cell;
+              }')
+            CONTENT=$(printf '| Board | Build | Test | Jenkins build | Logs |\n| --- | --- | --- | --- | --- |\n%s' "$TABLE")
+            if [[ "$RESULT" == "SUCCESS" ]] && ! echo "$TABLE" | grep -v '| NO TESTS |' | grep -q .; then
+              ICON=":heavy_minus_sign:"; HEAD="No board tests are affected by this change"
+            fi
+            if [[ -n "${LOGS_URL:-}" ]]; then
+              CONTENT=$(printf '%s\n\nAll board logs (log.html and build.log) in one download: [board-logs](%s) (kept 14 days)' "$CONTENT" "$LOGS_URL")
+            fi
+          else
+            CONTENT="$DETAIL"
+          fi
+
+          if [[ -n "$BURL" ]]; then
+            PNAME="${BNAME:-#$(basename "${BURL%/}")}"
+            LINKS=$(printf '%s: `%s %s` &middot; [Workflow run](%s)' "$CI_NAME" "${JENKINS_JOB##*/}" "$PNAME" "$RUN_URL")
+          else
+            LINKS=$(printf '[Workflow run](%s)' "$RUN_URL")
+          fi
+
+          BODY=$(printf '%s\n## %s %s\n\nCommit `%s`\n\n%s\n\n%s\n' \
+                   "$MARKER" "$ICON" "$HEAD" "${PR_SHA:0:12}" "$CONTENT" "$LINKS")
+
+          # One comment per pull request, updated in place. A new comment on
+          # every push would bury the conversation.
+          # Only ever update a comment this workflow wrote. Without the author
+          # check, a pull request author could post a comment carrying the
+          # marker and have later runs overwrite theirs - or fail to post at
+          # all when the update is refused.
+          # Every page of the comments: a busy pull request has more than 100.
+          comments() {
+            local dir page=1 n
+            dir=$(mktemp -d -p "$RUNNER_TEMP")
+            while (( page <= 50 )); do
+              curl -sf -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "${API}/issues/${PR_NUMBER}/comments?per_page=100&page=${page}" > "${dir}/${page}.json" || return 1
+              n=$(jq length "${dir}/${page}.json") || return 1
+              if (( n < 100 )); then break; fi
+              page=$(( page + 1 ))
+            done
+            jq -s 'add // []' "${dir}"/*.json
+          }
+          ID=$(comments | jq -r --arg m "$MARKER" \
+                 '[.[] | select(.user.login == "github-actions[bot]" and (.body | startswith($m)))] | last | .id // empty')
+
+          post_new() {
+            curl -sf -o /dev/null -X POST -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "${API}/issues/${PR_NUMBER}/comments" \
+              -d "$(jq -n --arg b "$BODY" '{body:$b}')" \
+              && echo "Posted a comment" || echo "Could not post the comment"
+          }
+
+          if [[ -n "$ID" ]]; then
+            if curl -sf -o /dev/null -X PATCH -H "Authorization: Bearer $GH_TOKEN" \
+                 -H "Accept: application/vnd.github+json" \
+                 "${API}/issues/comments/${ID}" \
+                 -d "$(jq -n --arg b "$BODY" '{body:$b}')"; then
+              echo "Updated comment ${ID}"
+            else
+              # Never swallow the result: if the edit is refused, say it anew.
+              echo "Could not update comment ${ID}; posting a new one"
+              post_new
+            fi
+          else
+            post_new
+          fi
+
+  rerun-approved:
+    name: Re-run board tests approved late
+    if: github.event_name == 'schedule' && github.event.schedule == '13,43 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: write
+      checks: read
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      WAIT_LABEL: board-tests-awaiting-approval
+    steps:
+      - name: Re-run pull requests whose checks are now approved
+        shell: bash
+        run: |
+          set -euo pipefail
+          API="https://api.github.com/repos/${REPO}"
+          gh_api() {
+            curl -sf -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$@"
+          }
+          # Every page of a GitHub list (100 per page), merged into one answer
+          # of the same shape. $2 is the list's field, or empty for a bare list.
+          get_all() {
+            local dir page=1 n
+            dir=$(mktemp -d -p "$RUNNER_TEMP")
+            while :; do
+              gh_api "${1}&page=${page}" > "${dir}/${page}.json" || { rm -rf "$dir"; return 1; }
+              n=$(jq --arg k "$2" 'if $k == "" then length else (.[$k] // []) | length end' \
+                    "${dir}/${page}.json") || { rm -rf "$dir"; return 1; }
+              if (( n < 100 )); then break; fi
+              if (( page >= 50 )); then echo "::warning::Read only the first ${page} pages"; break; fi
+              page=$(( page + 1 ))
+            done
+            jq -s --arg k "$2" 'if $k == "" then add // []
+                                else {($k): (map(.[$k] // []) | add // [])} end' "${dir}"/*.json \
+              || { rm -rf "$dir"; return 1; }
+            rm -rf "$dir"
+          }
+          RUNS="$RUNNER_TEMP/runs.json"
+          CHECKS="$RUNNER_TEMP/checks.json"
+          COMMENTS="$RUNNER_TEMP/comments.json"
+          if ! OWN_WF=$(gh_api "${API}/actions/runs/${GITHUB_RUN_ID}" | jq -er '.workflow_id'); then
+            echo "::warning::Could not read this run from GitHub; trying again next time"
+            exit 0
+          fi
+          if ! PRS=$(get_all "${API}/pulls?state=open&per_page=100" "" \
+                     | jq -er --arg l "$WAIT_LABEL" '[.[] | select(any(.labels[]?; .name == $l)) | .number] | .[]'); then
+            echo "No pull request is waiting for approval."
+            exit 0
+          fi
+          if [[ -z "$PRS" ]]; then
+            echo "No pull request is waiting for approval."
+            exit 0
+          fi
+          for n in $PRS; do
+            if ! sha=$(gh_api "${API}/pulls/${n}" | jq -er '.head.sha') \
+               || ! get_all "${API}/actions/runs?head_sha=${sha}&per_page=100" workflow_runs > "$RUNS" \
+               || ! get_all "${API}/commits/${sha}/check-runs?per_page=100" check_runs > "$CHECKS" \
+               || ! get_all "${API}/issues/${n}/comments?per_page=100" "" > "$COMMENTS"; then
+              echo "PR #$n: could not be read; trying again next time"
+              continue
+            fi
+            # Anything still waiting for someone to approve it, counted the same
+            # way as the gate does: other workflows' newest runs, only the check
+            # runs of those newest runs, and outside apps' check runs; a re-run
+            # check counts once per run or app.
+            if ! waiting=$(jq -n --argjson me "$OWN_WF" --slurpfile R "$RUNS" --slurpfile C "$CHECKS" '
+                  [$R[0].workflow_runs[]] as $runs
+                  | [$runs[].check_suite_id] as $all
+                  | [$runs | group_by(.workflow_id)[] | max_by(.id) | .check_suite_id] as $newest
+                  | ([$runs[] | select(.workflow_id != $me)] | group_by(.workflow_id) | map(max_by(.id))
+                     | map(select(.status == "waiting" or .status == "action_required"
+                                  or .conclusion == "action_required")) | length)
+                  + ([$C[0].check_runs[]
+                      | .check_suite.id as $s
+                      | ((.app.slug // "") == "github-actions" or ($all | any(.[]; . == $s))) as $gha
+                      | select(($gha | not) or ($newest | any(.[]; . == $s)))
+                      | .key = (if $gha then "run \($s)" else "app \(.app.id // $s)" end)]
+                     | group_by([.key, .name]) | map(max_by(.id // 0))
+                     | map(select(.conclusion == "action_required")) | length)') \
+               || [[ ! "$waiting" =~ ^[0-9]+$ ]]; then
+              echo "PR #$n: could not be read; trying again next time"
+              continue
+            fi
+            if (( waiting > 0 )); then
+              echo "PR #$n: still waiting for approval"
+              continue
+            fi
+            # Approved: re-run the run that gave up waiting. Its gate then waits
+            # for the checks to finish, as usual. That run wrote its id into this
+            # workflow's comment: a pull_request_target run may be listed under
+            # the base branch's commit, so it cannot be found from this one.
+            run=$(jq -r --arg sha "$sha" '[.[] | select(.user.login == "github-actions[bot]") | .body
+                    | select(startswith("<!-- zephyr-board-ci -->"))
+                    | capture("<!-- board-tests-run: (?<id>[0-9]+) (?<sha>[0-9a-f]{40}) -->")
+                    | select(.sha == $sha) | .id] | last // empty' "$COMMENTS") || run=""
+            if [[ -z "$run" ]]; then
+              echo "::warning::PR #$n: approved, but the board run to re-run is not recorded; re-run it by hand (Re-run all jobs) or push again"
+              continue
+            fi
+            if ! info=$(gh_api "${API}/actions/runs/${run}" | jq -ec '{status, workflow_id}'); then
+              echo "PR #$n: could not read run ${run}; trying again next time"
+              continue
+            fi
+            if [[ "$(jq -r '.workflow_id' <<< "$info")" != "$OWN_WF" ]]; then
+              echo "::warning::PR #$n: run ${run} is not a run of this workflow; not re-running it. Re-run the board tests by hand (Re-run all jobs) or push again"
+              continue
+            fi
+            status=$(jq -r '.status' <<< "$info")
+            # Not finished yet: it may be the run that just gave up and is still
+            # posting its comment, so keep the label and look again next time.
+            # A re-run removes the label itself when its wait starts.
+            if [[ "$status" != "completed" ]]; then
+              echo "PR #$n: approved; run ${run} has not finished yet, checking again next time"
+              continue
+            fi
+            if ! gh_api -o /dev/null -X POST "${API}/actions/runs/${run}/rerun"; then
+              echo "::warning::PR #$n: could not re-run its board tests; trying again next time"
+              continue
+            fi
+            echo "PR #$n: approved; board tests re-run"
+            gh_api -o /dev/null -X DELETE "${API}/issues/${n}/labels/${WAIT_LABEL}" \
+              || echo "::warning::PR #$n: could not remove the ${WAIT_LABEL} label"
+          done
