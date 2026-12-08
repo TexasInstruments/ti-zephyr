@@ -187,7 +187,10 @@ through <code class="docutils literal notranslate"><span class="pre">&lt;mathlib
 </thead>
 <tbody>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sinf_tmu()</span></code>, <code class="docutils literal notranslate"><span class="pre">cosf_tmu()</span></code></p></td>
-<td><p>Input in radians.</p></td>
+<td><p>Input in radians, accurate for <code class="docutils literal notranslate"><span class="pre">|x|</span> <span class="pre">&lt;=</span> <span class="pre">100</span></code>. The input is converted
+to turns with a single-precision multiply, which adds about <code class="docutils literal notranslate"><span class="pre">1e-7</span></code>
+absolute error per radian (<code class="docutils literal notranslate"><span class="pre">1e-5</span></code> at 100, <code class="docutils literal notranslate"><span class="pre">1e-4</span></code> at 1000). Reduce
+larger angles first, or use the C library.</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">atanf_tmu()</span></code></p></td>
 <td><p>Result in radians. Valid for any input: the TMU instruction only
@@ -195,7 +198,8 @@ accepts <code class="docutils literal notranslate"><span class="pre">|x|</span> 
 <code class="docutils literal notranslate"><span class="pre">atan(x)</span> <span class="pre">=</span> <span class="pre">+/-pi/2</span> <span class="pre">-</span> <span class="pre">atan(1/x)</span></code> at the cost of one divide.</p></td>
 </tr>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">atan2f_tmu()</span></code>, <code class="docutils literal notranslate"><span class="pre">asinf_tmu()</span></code>, <code class="docutils literal notranslate"><span class="pre">acosf_tmu()</span></code></p></td>
-<td><p>Result in radians, built on the TMU atan and sqrt.</p></td>
+<td><p>Result in radians, built on the TMU atan and sqrt. <code class="docutils literal notranslate"><span class="pre">atan2f_tmu()</span></code>
+handles signed zeros and subnormal inputs like the C library.</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">sqrtf_tmu()</span></code>, <code class="docutils literal notranslate"><span class="pre">expf_tmu()</span></code>, <code class="docutils literal notranslate"><span class="pre">logf_tmu()</span></code>, <code class="docutils literal notranslate"><span class="pre">divf_tmu()</span></code></p></td>
 <td><p>Direct TMU operations.</p></td>
@@ -204,7 +208,10 @@ accepts <code class="docutils literal notranslate"><span class="pre">|x|</span> 
 <code class="docutils literal notranslate"><span class="pre">fastrts_tmu_clear_flags()</span></code></p></td>
 <td><p>Read and modify the TMU underflow (<code class="docutils literal notranslate"><span class="pre">FASTRTS_TMU_FLAGS_LUF</span></code>) and
 overflow (<code class="docutils literal notranslate"><span class="pre">FASTRTS_TMU_FLAGS_LVF</span></code>) status flags. <code class="docutils literal notranslate"><span class="pre">set</span></code> and <code class="docutils literal notranslate"><span class="pre">clear</span></code>
-return the flag value <em>before</em> the change.</p></td>
+return the flag value <em>before</em> the change. The accessors keep their
+order relative to each other, but the compiler may move a <code class="docutils literal notranslate"><span class="pre">*_tmu</span></code>
+math call across them, so the flags do not reliably tell which call
+set them.</p></td>
 </tr>
 </tbody>
 </table>
@@ -219,12 +226,12 @@ with the inputs of the AM13 SDK <code class="docutils literal notranslate"><span
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">logf_tmu()</span></code> matches the C library to within <code class="docutils literal notranslate"><span class="pre">1e-5</span></code> absolute error over
 0.0023 to 6.6e8.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">expf_tmu()</span></code> is accurate to about <code class="docutils literal notranslate"><span class="pre">1e-7</span></code> relative error for inputs up to
-about 2.5 and degrades as the result grows. The relative error against the C
-library is about <code class="docutils literal notranslate"><span class="pre">2e-6</span></code> at 3.2, <code class="docutils literal notranslate"><span class="pre">1e-5</span></code> at 6.4 and <code class="docutils literal notranslate"><span class="pre">1.2e-5</span></code> at 9.2.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">expf_tmu()</span></code> is not usable for large inputs. At 13.86 the result is about
-77 % too high (1.85e6 instead of 1.05e6). Keep the input below about 10, or
-use <code class="docutils literal notranslate"><span class="pre">expf()</span></code> from the C library.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">expf_tmu()</span></code> is valid for <code class="docutils literal notranslate"><span class="pre">|x|</span> <span class="pre">&lt;=</span> <span class="pre">10</span></code>. The relative error against the C
+library is about <code class="docutils literal notranslate"><span class="pre">1e-7</span></code> up to <code class="docutils literal notranslate"><span class="pre">|x|</span> <span class="pre">=</span> <span class="pre">2.5</span></code> and grows with <code class="docutils literal notranslate"><span class="pre">|x|</span></code>: about
+<code class="docutils literal notranslate"><span class="pre">2e-6</span></code> at 3.2, <code class="docutils literal notranslate"><span class="pre">1e-5</span></code> at 6.4 and up to <code class="docutils literal notranslate"><span class="pre">7e-5</span></code> at 9.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">expf_tmu()</span></code> is not usable beyond about <code class="docutils literal notranslate"><span class="pre">|x|</span> <span class="pre">=</span> <span class="pre">11</span></code>, for negative inputs
+too. At 13.86 the result is about 77 % too high (1.85e6 instead of 1.05e6),
+and at -18.94 about 26 % too high. Use <code class="docutils literal notranslate"><span class="pre">expf()</span></code> from the C library there.</p></li>
 </ul>
 <p>The SDK example reports the same four <code class="docutils literal notranslate"><span class="pre">expf</span></code> inputs (3.2, 6.4, 9.2 and 13.9)
 as outside its <code class="docutils literal notranslate"><span class="pre">1e-5</span></code> absolute tolerance. This is a limit of the TMU
