@@ -7240,17 +7240,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
+      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
+      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -567683,24 +567683,24 @@
       <arglist>(name, num_bits)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga190ddc108f45e7649689753c08658eae</anchor>
+      <anchor>ga153c7d3a124e95ddf29e6f65bd124e44</anchor>
       <arglist>(const atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_clear_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga53159437721084da0ec8ee70ec212472</anchor>
+      <anchor>ga4878e529d511f7e11db63fa5728bd352</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_set_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga7ff45e13aa5f8be5d7a550e49f5c720b</anchor>
+      <anchor>ga042174774d12e52519be91ee6aeaf2ec</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -567721,21 +567721,21 @@
       <type>static void</type>
       <name>atomic_set_bit_to</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gad749f16ca51ffc26e7303988de1b8dbf</anchor>
-      <arglist>(atomic_t *target, int bit, bool val)</arglist>
+      <anchor>ga694d6953cc75e92a4d8e387256c0a2ed</anchor>
+      <arglist>(atomic_t *target, int bit, _Bool val)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gab879da5aa1ffcc317adc664c016586f7</anchor>
+      <anchor>gaef275bd78e093e5b5177ef725d0f570a</anchor>
       <arglist>(atomic_t *target, atomic_val_t old_value, atomic_val_t new_value)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_ptr_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga98f03db5ef2b36ff3412506a7f6d9558</anchor>
+      <anchor>gac83bb88616b79ffcfff140377bea983d</anchor>
       <arglist>(atomic_ptr_t *target, atomic_ptr_val_t old_value, atomic_ptr_val_t new_value)</arglist>
     </member>
     <member kind="function">
@@ -569798,7 +569798,7 @@
       <type>#define</type>
       <name>CRC4_POLY</name>
       <anchorfile>group__crc.html</anchorfile>
-      <anchor>gabb5b050bda10c098420e9c420e9caeb06cf7c9</anchor>
+      <anchor>gabb5b050bda10c098420e9caeb06cf7c9</anchor>
       <arglist></arglist>
       <docanchor file="group__crc.html">CRC_POLYNOMIAL</docanchor>
     </member>
@@ -570977,7 +570977,7 @@
     </member>
     <member kind="function">
       <type>void *</type>
-      <name>zvfs_getj</name>
+      <name>zvfs_get_fd_obj</name>
       <anchorfile>fdtable_8h.html</anchorfile>
       <anchor>a8655ab5d3b0776f27eb67d53ef8a431b</anchor>
       <arglist>(int fd, const struct fd_op_vtable *vtable, int err)</arglist>
@@ -572954,7 +572954,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>ONOFF_TRANSITIONS_INITIALIZER</namR</name>
+      <name>ONOFF_TRANSITIONS_INITIALIZER</name>
       <anchorfile>group__resource__mgmt__onoff__apis.html</anchorfile>
       <anchor>ga8c1171a844ef1d9d6541d342124492ff</anchor>
       <arglist>(_start, _stop, _reset)</arglist>
@@ -573993,7 +573993,7 @@
       <type>static void</type>
       <name>sys_slist_append_list</name>
       <anchorfile>group__single-linked-list__apis.html</anchorfile>
-      <anchor>gaaf7393c6bbf6d5c73d95269481</anchor>
+      <anchor>gaaf7393c6bbf6d5cbd303173d95269481</anchor>
       <arglist>(sys_slist_t *list, void *head, void *tail)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -576158,7 +576158,7 @@
     </member>
     <member kind="function">
       <type>size_t</type>
-      <name>hex2bihex2bin</name>
+      <name>hex2bin</name>
       <anchorfile>group__sys-util.html</anchorfile>
       <anchor>ga269a01ffa3f1a3485b79d8a54a78a3f1</anchor>
       <arglist>(const char *hex, size_t hexlen, uint8_t *buf, size_t buflen)</arglist>
@@ -577401,7 +577401,7 @@
       <type>#define</type>
       <name>BT_UUID_IPSS</name>
       <anchorfile>group__bt__uuid.html</anchorfile>
-      <anchor>ga32f10a8bfb452aee43c64eec0f</anchor>
+      <anchor>ga32f10a8bfb452aee43c64eec3c2d5a0f</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -580248,7 +580248,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>BT_UUID_GATT_WEIGHT<EIGHT</name>
+      <name>BT_UUID_GATT_WEIGHT</name>
       <anchorfile>group__bt__uuid.html</anchorfile>
       <anchor>ga637f0da0906948ee5b7e40cc602ed167</anchor>
       <arglist></arglist>
@@ -581788,7 +581788,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>BT_UUID_WRSPEC</name>
+      <name>BT_UUID_GATT_PWRSPEC</name>
       <anchorfile>group__bt__uuid.html</anchorfile>
       <anchor>gad69a1f73335555e9a7c164ebd2474371</anchor>
       <arglist></arglist>
@@ -581885,7 +581885,6 @@
       <arglist></arglist>
     </member>
     <member kind="define">
-    >
       <type>#define</type>
       <name>BT_UUID_GATT_TEMP8</name>
       <anchorfile>group__bt__uuid.html</anchorfile>
@@ -585996,7 +585995,7 @@
       <type>void</type>
       <name>timing_stop</name>
       <anchorfile>group__timing__api.html</anchorfile>
-      <anchor>gade1584bf683c9c61905513efa2</anchor>
+      <anchor>gade1584bf683c9c61905513efa4d99cf2</anchor>
       <arglist>(void)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -588470,7 +588469,7 @@
       <type>#define</type>
       <name>sys_port_trace_k_pipe_reset_enter</name>
       <anchorfile>group__subsys__tracing__apis__pipe.html</anchorfile>
-      <anchor>ga9168b8fbacac753adc76b5fa341ba5f3</anf3</anchor>
+      <anchor>ga9168b8fbacac753adc76b5fa341ba5f3</anchor>
       <arglist>(pipe)</arglist>
     </member>
     <member kind="define">
@@ -589646,7 +589645,7 @@
   <compound kind="file">
     <name>tracing_macros.h</name>
     <path>zephyr/tracing/</path>
-    <filename>tracing___8h.html</filename>
+    <filename>tracing__macros_8h.html</filename>
     <includes id="util__macro_8h" name="util_macro.h" local="no" import="no" module="no" objc="no">zephyr/sys/util_macro.h</includes>
     <member kind="define">
       <type>#define</type>
@@ -591817,7 +591816,7 @@
     <member kind="enumvalue">
       <name>USB_AUDIO_SELECTOR_UNIT</name>
       <anchorfile>usb__audio_8h.html</anchorfile>
-      <anchor>ab5e6c883af53c089c7fcdee4d2249d9aab01072ed5bad284a34cf9a2e8b20988b2098e5</anchor>
+      <anchor>ab5e6c883af53c089c7fcdee4d2249d9aab01072ed5bad284a34cf9a2e8b2098e5</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -593141,7 +593140,7 @@
     <member kind="enumvalue">
       <name>errADDRESS</name>
       <anchorfile>usb__dfu_8h.html</anchorfile>
-      <anchor>abcf2757cf1c6281a06a8a6f25ff2aa31a7465c34dd18ad013e3d395c902</anchor>
+      <anchor>abcf2757cf1c6281a06a8a6f25ff2aa31a7465c34dd18ad03c8cbe13e3d395c902</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -595581,7 +595580,7 @@
       <name>usb_ep_clear_stall</name>
       <anchorfile>group____usb__device__core__api.html</anchorfile>
       <anchor>gae7bc410d0db8a6d2142992153bb1424d</anchor>
-      <arglist>(uint8(uint8_t ep)</arglist>
+      <arglist>(uint8_t ep)</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -597028,7 +597027,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <naC_REG_CC_STATUS_CC2_STATE_MASK</name>
+      <name>TCPC_REG_CC_STATUS_CC2_STATE_MASK</name>
       <anchorfile>tcpci_8h.html</anchorfile>
       <anchor>a24e24cd118532bd78b8c82e5bf896820</anchor>
       <arglist></arglist>
@@ -597488,7 +597487,7 @@
       <anchor>ae431e2003df86a293a89903bc61c42f3</anchor>
       <arglist></arglist>
     </member>
-    <mem  <member kind="define">
+    <member kind="define">
       <type>#define</type>
       <name>TCPC_REG_DEV_CAP_1_SINK_VBUS</name>
       <anchorfile>tcpci_8h.html</anchorfile>
@@ -599607,7 +599606,7 @@
       <arglist></arglist>
     </member>
     <member kind="define">
-<type>#define</type>
+      <type>#define</type>
       <name>VIDEO_PIX_FMT_NV21</name>
       <anchorfile>group__video__pixel__formats.html</anchorfile>
       <anchor>ga171cb239b78ca49b9232dcb9d5e9f43f</anchor>
@@ -600020,7 +600019,7 @@
     <member kind="enumvalue">
       <name>VIDEO_SEL_TGT_CROP</name>
       <anchorfile>group__video__interface.html</anchorfile>
-      <anchor>ggae375c0586e35056e3505632cc69348935c9b54aa42c3de3eeefb5340a2a1877ec8c4b17</anchor>
+      <anchor>ggae375c0586e3505632cc69348935c9b54aa42c3de3eeefb5340a2a1877ec8c4b17</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -600163,7 +600162,7 @@
       <type>static int</type>
       <name>video_set_signal</name>
       <anchorfile>group__video__interface.html</anchorfile>
-      <anchor>gac76cbd6183aee59f3b8243652b</anchor>
+      <anchor>gac67404c76cbd6183aee59f3b8243652b</anchor>
       <arglist>(const struct device *dev, struct k_poll_signal *sig)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -602350,7 +602349,7 @@
       <type>#define</type>
       <name>XEN_SYSCTL_readconsole</name>
       <anchorfile>public_2sysctl_8h.html</anchorfile>
-      <anchor>a4a94c03a94c03a4cd820b91a3e8486614ae3dd</anchor>
+      <anchor>a4a94c03a4cd820b91a3e8486614ae3dd</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -603537,7 +603536,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>GNTTrror_msgs</name>
+      <name>GNTTABOP_error_msgs</name>
       <anchorfile>grant__table_8h.html</anchorfile>
       <anchor>a164e86151574733f6739c37c8f6b9f70</anchor>
       <arglist></arglist>
@@ -605615,7 +605614,7 @@
     </member>
     <member kind="function">
       <type>int</type>
-      <name>zbus_obs_set_chan_notification_mask</name</name>
+      <name>zbus_obs_set_chan_notification_mask</name>
       <anchorfile>group__zbus__apis.html</anchorfile>
       <anchor>ga9513264f912f54b60c4341642f578e5a</anchor>
       <arglist>(const struct zbus_observer *obs, const struct zbus_channel *chan, bool masked)</arglist>
@@ -606784,7 +606783,7 @@
       <type>#define</type>
       <name>PRIdLEAST16</name>
       <anchorfile>inttypes_8h.html</anchorfile>
-      <anchor>ae90ab00cb4417081dc68e9fd9a</anchor>
+      <anchor>ae90ab00cb4417081dc68e9fd6c0e129a</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -609033,7 +609032,7 @@
     <member kind="function">
       <type>psa_status_t</type>
       <name>secure_storage_ps_set</name>
-      <anchorfile>ps_8h.ps_8h.html</anchorfile>
+      <anchorfile>ps_8h.html</anchorfile>
       <anchor>ab0be3c9374c1db65b45c43fdc6c05825</anchor>
       <arglist>(const psa_storage_uid_t uid, size_t data_length, const void *p_data, psa_storage_create_flags_t create_flags)</arglist>
     </member>
@@ -609185,7 +609184,7 @@
     <member kind="function">
       <type>uint32_t</type>
       <name>psa_ps_get_support</name>
-      <anchorfile>protected__storage_8h.html<rfile>
+      <anchorfile>protected__storage_8h.html</anchorfile>
       <anchor>a7e1725cb412be305bd21e3e1af8c2312</anchor>
       <arglist>(void)</arglist>
     </member>
@@ -610242,7 +610241,7 @@
       <name>DECLARE_FAKE_VALUE_FUNC16</name>
       <anchorfile>fff_8h.html</anchorfile>
       <anchor>a2de8127bd0723cf0fbb1fb6816ba87ca</anchor>
-      <arglist>(RETURN_TYPE, FUNCNAME, ARG0_TYPE, ARG1_TARG1_TYPE, ARG2_TYPE, ARG3_TYPE, ARG4_TYPE, ARG5_TYPE, ARG6_TYPE, ARG7_TYPE, ARG8_TYPE, ARG9_TYPE, ARG10_TYPE, ARG11_TYPE, ARG12_TYPE, ARG13_TYPE, ARG14_TYPE, ARG15_TYPE)</arglist>
+      <arglist>(RETURN_TYPE, FUNCNAME, ARG0_TYPE, ARG1_TYPE, ARG2_TYPE, ARG3_TYPE, ARG4_TYPE, ARG5_TYPE, ARG6_TYPE, ARG7_TYPE, ARG8_TYPE, ARG9_TYPE, ARG10_TYPE, ARG11_TYPE, ARG12_TYPE, ARG13_TYPE, ARG14_TYPE, ARG15_TYPE)</arglist>
     </member>
     <member kind="define">
       <type>#define</type>
@@ -610297,7 +610296,7 @@
       <type>#define</type>
       <name>FAKE_VALUE_FUNC18</name>
       <anchorfile>fff_8h.html</anchorfile>
-      <anchor>a1700f2f44a15147ee04a6daeb0</anchor>
+      <anchor>a1700f2f44a151442dde87ee04a6daeb0</anchor>
       <arglist>(RETURN_TYPE, FUNCNAME, ARG0_TYPE, ARG1_TYPE, ARG2_TYPE, ARG3_TYPE, ARG4_TYPE, ARG5_TYPE, ARG6_TYPE, ARG7_TYPE, ARG8_TYPE, ARG9_TYPE, ARG10_TYPE, ARG11_TYPE, ARG12_TYPE, ARG13_TYPE, ARG14_TYPE, ARG15_TYPE, ARG16_TYPE, ARG17_TYPE)</arglist>
     </member>
     <member kind="define">
@@ -612517,7 +612516,7 @@
       <type>#define</type>
       <name>ZTEST_SECTION</name>
       <anchorfile>group__ztest__test.html</anchorfile>
-      <anchor>ga44777f5011728bbff63fe3639ce3639c1b4aa8</anchor>
+      <anchor>ga44777f5011728bbff63fe3639c1b4aa8</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -613611,7 +613610,7 @@
     <member kind="variable">
       <type>int16_t</type>
       <name>in_min</name>
-      <anchorfile>snalog__axis__calibration.html</anchorfile>
+      <anchorfile>structanalog__axis__calibration.html</anchorfile>
       <anchor>a2a0b2c3ec62b66c05b187411a8b3e4db</anchor>
       <arglist></arglist>
     </member>
@@ -616071,7 +616070,7 @@
       <type>bool</type>
       <name>park_high</name>
       <anchorfile>structbl61x__wo__config.html</anchorfile>
-      <anchor>a008fe193acd73529d73529d2cdb1a681209ce3</anchor>
+      <anchor>a008fe193acd73529d2cdb1a681209ce3</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -617314,7 +617313,7 @@
       <name>get_caps</name>
       <anchorfile>structbt__avrcp__ct__cb.html</anchorfile>
       <anchor>a15e7780c8c5c4037434c2ab20f47a8f6</anchor>
-      <arglist>)(struct bt_avrcp_ct *ct, uitid, uint8_t status, struct net_buf *buf)</arglist>
+      <arglist>)(struct bt_avrcp_ct *ct, uint8_t tid, uint8_t status, struct net_buf *buf)</arglist>
     </member>
     <member kind="variable">
       <type>void(*</type>
@@ -619643,7 +619642,7 @@
       <type>uint32_t</type>
       <name>broadcast_id</name>
       <anchorfile>structbt__bap__scan__delegator__recv__state.html</anchorfile>
-      <anchor>abaa80f30cf2e84ee873d18eaedd4159d</a59d</anchor>
+      <anchor>abaa80f30cf2e84ee873d18eaedd4159d</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -620683,8 +620682,8 @@
       <type>struct bt_bap_bass_subgroup</type>
       <name>subgroups</name>
       <anchorfile>structbt__cap__commander__broadcast__reception__start__member__param.html</anchorfile>
-      <anchor>a35c452d019f90988fe19402c6495cecc</anchor>
-      <arglist>[COND_CODE_1(CONFIG_BT_AUDIO,(CONFIG_BT_BAP_BASS_MAX_SUBGROUPS),(0))]</arglist>
+      <anchor>a2222f8ae46afed4760db56079779532d</anchor>
+      <arglist>[BT_BAP_BASS_MAX_SUBGROUPS]</arglist>
     </member>
     <member kind="variable">
       <type>size_t</type>
@@ -620868,7 +620867,7 @@
       <type>struct bt_cap_commander_change_microphone_gain_setting_member_param *</type>
       <name>param</name>
       <anchorfile>structbt__cap__commander__change__microphone__gain__setting__param.html</anchorfile>
-      <anchor>adee8bcff628228664c4a8428a8</anchor>
+      <anchor>ade5a93aee8bcff628228664c4a8428a8</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -623186,7 +623185,7 @@
       <type>int8_t</type>
       <name>delta</name>
       <anchorfile>structbt__conn__le__tx__power__report.html</anchorfile>
-      <anchor>a7c681c7b9f77d994b7d994b2de1febea7c5dc9</anchor>
+      <anchor>a7c681c7b9f77d994b2de1febea7c5dc9</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -624403,7 +624402,7 @@
       <type>uint16_t</type>
       <name>start_handle</name>
       <anchorfile>structbt__gatt__discover__params.html</anchorfile>
-      <anchor>a0d2604e7c3eb5096cbf5793fdb</anchor>
+      <anchor>a0d2604e7c3ee8969cb5096cbf5793fdb</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -624933,7 +624932,7 @@
     </member>
   </compound>
   <compound kind="struct">
-    <name>bt_goep_transport_l2cat_l2cap_server</name>
+    <name>bt_goep_transport_l2cap_server</name>
     <filename>structbt__goep__transport__l2cap__server.html</filename>
     <member kind="variable">
       <type>struct bt_l2cap_server</type>
@@ -633911,7 +633910,7 @@
       <anchor>abd67ec989479eb793e7bf99a4cf371b8</anchor>
       <arglist></arglist>
     </member>
-    <mkind="variable">
+    <member kind="variable">
       <type>uint8_t</type>
       <name>phy</name>
       <anchorfile>structbt__hci__evt__le__per__adv__sync__established__v2.html</anchorfile>
@@ -634752,7 +634751,7 @@
     </member>
     <member kind="variable">
       <type>uint8_t</type>
-      <name>air_mode</mode</name>
+      <name>air_mode</name>
       <anchorfile>structbt__hci__evt__sync__conn__complete.html</anchorfile>
       <anchor>a5f6068569bf649bcd1d13928f56f9703</anchor>
       <arglist></arglist>
@@ -636106,7 +636105,7 @@
       <type>bt_addr_t</type>
       <name>bdaddr</name>
       <anchorfile>structbt__hci__rp__connect__cancel.html</anchorfile>
-      <anchor>a0ccfca067879ab8d7a41bc41c9</anchor>
+      <anchor>a0ccfcbd294aa067879ab8d7a41bc41c9</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -638710,7 +638709,7 @@
       <type>uint8_t</type>
       <name>status</name>
       <anchorfile>structbt__hci__rp__write__conn__accept__timeout.html</anchorfile>
-      <anchor>a1f9eee1a5843747e0d224b86b602a3da</a3da</anchor>
+      <anchor>a1f9eee1a5843747e0d224b86b602a3da</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -639927,7 +639926,7 @@
       <type>uint32_t</type>
       <name>sync_delay</name>
       <anchorfile>structbt__iso__broadcaster__info.html</anchorfile>
-      <anchor>a577370ab24ebd4d80db4d88483</anchor>
+      <anchor>a577370ab24ebd4d80db4d8ffdb918483</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -641302,7 +641301,6 @@
     <member kind="variable">
       <type>enum bt_conn_le_cs_sync_phy</type>
       <name>cs_sync_phy</name>
- ame>
       <anchorfile>structbt__le__cs__create__config__params.html</anchorfile>
       <anchor>a4329d967361e330077ca9064bdc3fc5f</anchor>
       <arglist></arglist>
@@ -644707,7 +644705,6 @@
     <member kind="variable">
       <type>uint16_t</type>
       <name>loc</name>
-      <anchorfme>loc</name>
       <anchorfile>structbt__mesh__comp__p0__elem.html</anchorfile>
       <anchor>a832cdb0a10d364a048971f59f51e841d</anchor>
       <arglist></arglist>
@@ -645702,7 +645699,8 @@
     <member kind="variable">
       <type>enum bt_mesh_dfu_effect</type>
       <name>effect</name>
-      <anchorfile>structbt__mesh__dfu__target__status.html</ancbadbdd7b4b006dc304cd94c1bca4</anchor>
+      <anchorfile>structbt__mesh__dfu__target__status.html</anchorfile>
+      <anchor>aef5cbadbdd7b4b006dc304cd94c1bca4</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -646898,7 +646896,7 @@
       <type>void(*</type>
       <name>input_complete</name>
       <anchorfile>structbt__mesh__prov.html</anchorfile>
-      <anchor>a2717ddf38465b95452724078f780f9e5</anchorb95452724078f780f9e5</anchor>
+      <anchor>a2717ddf38465b95452724078f780f9e5</anchor>
       <arglist>)(void)</arglist>
     </member>
     <member kind="variable">
@@ -717710,17 +717708,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
+      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
+      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -720223,24 +720221,24 @@
       <arglist>(name, num_bits)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga190ddc108f45e7649689753c08658eae</anchor>
+      <anchor>ga153c7d3a124e95ddf29e6f65bd124e44</anchor>
       <arglist>(const atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_clear_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga53159437721084da0ec8ee70ec212472</anchor>
+      <anchor>ga4878e529d511f7e11db63fa5728bd352</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static bool</type>
+      <type>static _Bool</type>
       <name>atomic_test_and_set_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga7ff45e13aa5f8be5d7a550e49f5c720b</anchor>
+      <anchor>ga042174774d12e52519be91ee6aeaf2ec</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -720261,21 +720259,21 @@
       <type>static void</type>
       <name>atomic_set_bit_to</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gad749f16ca51ffc26e7303988de1b8dbf</anchor>
-      <arglist>(atomic_t *target, int bit, bool val)</arglist>
+      <anchor>ga694d6953cc75e92a4d8e387256c0a2ed</anchor>
+      <arglist>(atomic_t *target, int bit, _Bool val)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gab879da5aa1ffcc317adc664c016586f7</anchor>
+      <anchor>gaef275bd78e093e5b5177ef725d0f570a</anchor>
       <arglist>(atomic_t *target, atomic_val_t old_value, atomic_val_t new_value)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>atomic_ptr_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga98f03db5ef2b36ff3412506a7f6d9558</anchor>
+      <anchor>gac83bb88616b79ffcfff140377bea983d</anchor>
       <arglist>(atomic_ptr_t *target, atomic_ptr_val_t old_value, atomic_ptr_val_t new_value)</arglist>
     </member>
     <member kind="function">
@@ -877944,4 +877942,9 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-agfile>
+phyr_2doc_2__doxygen_2mainpage</docanchor>
+  </compound>
+</tagfile>
+le="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
+  </compound>
+</tagfile>
