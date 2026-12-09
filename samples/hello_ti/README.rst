@@ -33,3 +33,5 @@ Sample Output
 
    *** Booting Zephyr OS build v4.4.0-ti ***
    Hello TI! <board target>
+
+.. Board CI test, do not merge.
