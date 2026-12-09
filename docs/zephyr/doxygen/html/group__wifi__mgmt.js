@@ -39,12 +39,12 @@ var group__wifi__mgmt =
     [ "wifi_scan_result", "structwifi__scan__result.html", [
       [ "band", "structwifi__scan__result.html#a38201c9dd798dc11b5bda3ce97b02e92", null ],
       [ "channel", "structwifi__scan__result.html#adbbfd7692ee5ffd6344fe78b9d91c840", null ],
-      [ "mac", "structwifi__scan__result.html#a906e9b48ebd5c0a599221f32cc47cda6", null ],
+      [ "mac", "structwifi__scan__result.html#a4fdbc4dc4d5c8b279223e8c06624f434", null ],
       [ "mac_length", "structwifi__scan__result.html#a8fca0dabec00ebd7ed4800098ec9d451", null ],
       [ "mfp", "structwifi__scan__result.html#acaa3fb30ebf6df22bfac6380698ed28e", null ],
       [ "rssi", "structwifi__scan__result.html#a76aa012136e3721fd4a482a22b93546f", null ],
       [ "security", "structwifi__scan__result.html#af2d3dc5d115e3db76d3bc115510b0a5a", null ],
-      [ "ssid", "structwifi__scan__result.html#a799d0ee0fe9bca7ba7f7ec71a8e0744b", null ],
+      [ "ssid", "structwifi__scan__result.html#aaefb8f5c9510e4f5002ae306d853ade8", null ],
       [ "ssid_length", "structwifi__scan__result.html#a2c1c2f4265b914df08fc75deb8b69d39", null ],
       [ "wpa3_ent_type", "structwifi__scan__result.html#abb7de47c605ec05c8fe0a06ecbd2b7b6", null ]
     ] ],
@@ -53,7 +53,7 @@ var group__wifi__mgmt =
       [ "anon_id", "structwifi__connect__req__params.html#a781456e079357e2e1096218af3bd218c", null ],
       [ "band", "structwifi__connect__req__params.html#aa2fea1881a8ffdf5d7093ae295867f3e", null ],
       [ "bandwidth", "structwifi__connect__req__params.html#a0d44c86d9b9528041bbe7534e0c7597a", null ],
-      [ "bssid", "structwifi__connect__req__params.html#a4d2356cf5eb3bbd51587ec5f3a1a065c", null ],
+      [ "bssid", "structwifi__connect__req__params.html#aa8081b9075ff9244cefd0ac1ef3f42cb", null ],
       [ "channel", "structwifi__connect__req__params.html#a52b6d0323c35d03ec239f40be35cae72", null ],
       [ "eap_id_length", "structwifi__connect__req__params.html#a4da02ff112c09f55dc5bddcda27d16a3", null ],
       [ "eap_identity", "structwifi__connect__req__params.html#ab9c65599409387af65a3c2895c3116da", null ],
@@ -96,7 +96,7 @@ var group__wifi__mgmt =
     [ "wifi_iface_status", "structwifi__iface__status.html", [
       [ "band", "structwifi__iface__status.html#ae1c141a18f4e225af2c22a8cb4f882a8", null ],
       [ "beacon_interval", "structwifi__iface__status.html#a241bfbe70628006b515b5f9e4f97665c", null ],
-      [ "bssid", "structwifi__iface__status.html#a28afad15fc6689669c7b19337a64eaf3", null ],
+      [ "bssid", "structwifi__iface__status.html#a5d5d19056a1a15365fbdd94274a0fc5e", null ],
       [ "channel", "structwifi__iface__status.html#a6432663156e5b2c424d254ed1eae0144", null ],
       [ "current_phy_tx_rate", "structwifi__iface__status.html#a43f239b0bc305e4c1c5f7fd9bb5753bf", null ],
       [ "dtim_period", "structwifi__iface__status.html#aae6c8cbaa16c81d308f08114d5103a3d", null ],
@@ -105,7 +105,7 @@ var group__wifi__mgmt =
       [ "mfp", "structwifi__iface__status.html#aa1a9b644fd355526125ddd32416b7c24", null ],
       [ "rssi", "structwifi__iface__status.html#a4e593147b88eb4938d55a4de72fcc7f6", null ],
       [ "security", "structwifi__iface__status.html#a625ecec1abec8dd65cf155eab21a01b5", null ],
-      [ "ssid", "structwifi__iface__status.html#a8aadeee3d99ee468adb7dfd174e5ecee", null ],
+      [ "ssid", "structwifi__iface__status.html#a3ab671471bcdfeb5b955d156d39f2bb3", null ],
       [ "ssid_len", "structwifi__iface__status.html#ad82f281941e4f6ce1ef0bca008e26d41", null ],
       [ "state", "structwifi__iface__status.html#ac52806155be3d64954ac6d109e76ec57", null ],
       [ "twt_capable", "structwifi__iface__status.html#acfde8d64b463a9f553aa4fb689dc1917", null ],
@@ -196,7 +196,7 @@ var group__wifi__mgmt =
     [ "wifi_11k_params", "structwifi__11k__params.html", [
       [ "enable_11k", "structwifi__11k__params.html#a739c3e94b025aae2fcf5680aecf3d646", null ],
       [ "oper", "structwifi__11k__params.html#ae6029ed4bada41f18df0329d0da7401e", null ],
-      [ "ssid", "structwifi__11k__params.html#aca1262eb043d7f0cb0fc41bdc5341196", null ]
+      [ "ssid", "structwifi__11k__params.html#a64ace23c71837417678ceb9cc8d5f216", null ]
     ] ],
     [ "wifi_reg_chan_info", "structwifi__reg__chan__info.html", [
       [ "center_frequency", "structwifi__reg__chan__info.html#a0addffc11ef29f50c01b700835e59930", null ],
@@ -207,7 +207,7 @@ var group__wifi__mgmt =
     ] ],
     [ "wifi_reg_domain", "structwifi__reg__domain.html", [
       [ "chan_info", "structwifi__reg__domain.html#a4c8c9c11e41123cd7738fdb0d33ae5fb", null ],
-      [ "country_code", "structwifi__reg__domain.html#adfabbe25b049f0dd94c035a82c20a413", null ],
+      [ "country_code", "structwifi__reg__domain.html#abf191495814c227fbbfaccb2f727762e", null ],
       [ "force", "structwifi__reg__domain.html#a567c6fcae8032567aea83c18cd211c33", null ],
       [ "num_channels", "structwifi__reg__domain.html#a3278e9f43893f49ab9f9d0d7f24009c1", null ],
       [ "oper", "structwifi__reg__domain.html#a3bbfdf1497a87bbb6b6211c7035e1002", null ]
@@ -220,7 +220,7 @@ var group__wifi__mgmt =
     ] ],
     [ "wifi_ap_sta_info", "structwifi__ap__sta__info.html", [
       [ "link_mode", "structwifi__ap__sta__info.html#a7d8bd52340d4937a4b5b7d2c00662441", null ],
-      [ "mac", "structwifi__ap__sta__info.html#a2a2fc109525e72ee7f18cced3b881107", null ],
+      [ "mac", "structwifi__ap__sta__info.html#a7db904376ec73b774aa9d8236c15b3f6", null ],
       [ "mac_length", "structwifi__ap__sta__info.html#a7f7c8b144bb3464af5213708591eefda", null ],
       [ "twt_capable", "structwifi__ap__sta__info.html#a838c9a4288c9bc7e97afe2334c678f34", null ]
     ] ],

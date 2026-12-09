@@ -614893,8 +614893,8 @@
       <type>char</type>
       <name>fxsave</name>
       <anchorfile>structarch__esf.html</anchorfile>
-      <anchor>af27c45a02ae939f203f260e21c5efdb5</anchor>
-      <arglist>[X86_FXSAVE_SIZE]</arglist>
+      <anchor>ad8800ab57271ecbd74b382b47400fe4a</anchor>
+      <arglist>[512]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned long</type>
@@ -706794,8 +706794,8 @@
       <type>uint8_t</type>
       <name>ssid</name>
       <anchorfile>structwifi__11k__params.html</anchorfile>
-      <anchor>aca1262eb043d7f0cb0fc41bdc5341196</anchor>
-      <arglist>[32+1]</arglist>
+      <anchor>a64ace23c71837417678ceb9cc8d5f216</anchor>
+      <arglist>[WIFI_SSID_MAX_LEN+1]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -706844,8 +706844,8 @@
       <type>uint8_t</type>
       <name>mac</name>
       <anchorfile>structwifi__ap__sta__info.html</anchorfile>
-      <anchor>a2a2fc109525e72ee7f18cced3b881107</anchor>
-      <arglist>[6]</arglist>
+      <anchor>a7db904376ec73b774aa9d8236c15b3f6</anchor>
+      <arglist>[WIFI_MAC_ADDR_LEN]</arglist>
     </member>
     <member kind="variable">
       <type>uint8_t</type>
@@ -707096,8 +707096,8 @@
       <type>uint8_t</type>
       <name>bssid</name>
       <anchorfile>structwifi__connect__req__params.html</anchorfile>
-      <anchor>a4d2356cf5eb3bbd51587ec5f3a1a065c</anchor>
-      <arglist>[6]</arglist>
+      <anchor>aa8081b9075ff9244cefd0ac1ef3f42cb</anchor>
+      <arglist>[WIFI_MAC_ADDR_LEN]</arglist>
     </member>
     <member kind="variable">
       <type>int</type>
@@ -707716,15 +707716,15 @@
       <type>char</type>
       <name>ssid</name>
       <anchorfile>structwifi__iface__status.html</anchorfile>
-      <anchor>a8aadeee3d99ee468adb7dfd174e5ecee</anchor>
-      <arglist>[32+1]</arglist>
+      <anchor>a3ab671471bcdfeb5b955d156d39f2bb3</anchor>
+      <arglist>[WIFI_SSID_MAX_LEN+1]</arglist>
     </member>
     <member kind="variable">
       <type>char</type>
       <name>bssid</name>
       <anchorfile>structwifi__iface__status.html</anchorfile>
-      <anchor>a28afad15fc6689669c7b19337a64eaf3</anchor>
-      <arglist>[6]</arglist>
+      <anchor>a5d5d19056a1a15365fbdd94274a0fc5e</anchor>
+      <arglist>[WIFI_MAC_ADDR_LEN]</arglist>
     </member>
     <member kind="variable">
       <type>enum wifi_frequency_bands</type>
@@ -708305,8 +708305,8 @@
       <type>uint8_t</type>
       <name>country_code</name>
       <anchorfile>structwifi__reg__domain.html</anchorfile>
-      <anchor>adfabbe25b049f0dd94c035a82c20a413</anchor>
-      <arglist>[2]</arglist>
+      <anchor>abf191495814c227fbbfaccb2f727762e</anchor>
+      <arglist>[WIFI_COUNTRY_CODE_LEN]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned int</type>
@@ -708383,8 +708383,8 @@
       <type>uint8_t</type>
       <name>ssid</name>
       <anchorfile>structwifi__scan__result.html</anchorfile>
-      <anchor>a799d0ee0fe9bca7ba7f7ec71a8e0744b</anchor>
-      <arglist>[32+1]</arglist>
+      <anchor>aaefb8f5c9510e4f5002ae306d853ade8</anchor>
+      <arglist>[WIFI_SSID_MAX_LEN+1]</arglist>
     </member>
     <member kind="variable">
       <type>uint8_t</type>
@@ -708439,8 +708439,8 @@
       <type>uint8_t</type>
       <name>mac</name>
       <anchorfile>structwifi__scan__result.html</anchorfile>
-      <anchor>a906e9b48ebd5c0a599221f32cc47cda6</anchor>
-      <arglist>[6]</arglist>
+      <anchor>a4fdbc4dc4d5c8b279223e8c06624f434</anchor>
+      <arglist>[WIFI_MAC_ADDR_LEN]</arglist>
     </member>
     <member kind="variable">
       <type>uint8_t</type>
@@ -709012,8 +709012,8 @@
       <type>char</type>
       <name>fxsave</name>
       <anchorfile>structx86__ssf.html</anchorfile>
-      <anchor>a50e764f5066662238d2b3b117d199db2</anchor>
-      <arglist>[X86_FXSAVE_SIZE]</arglist>
+      <anchor>ac00879a99d2369b2832ab41febe08ced</anchor>
+      <arglist>[512]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned long</type>
@@ -877942,9 +877942,8 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-"index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
-  </compound>
+ </compound>
 </tagfile>
-index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
+page</docanchor>
   </compound>
 </tagfile>
