@@ -1,0 +1,27 @@
+# SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
+#
+# SPDX-License-Identifier: LicenseRef-TI-TFL
+
+menuconfig REALTIMELIB
+	bool "TI realtime control library"
+	depends on CPU_CORTEX_M33 && CPU_HAS_FPU && ZEPHYR_CMSIS_DSP_MODULE
+	select MATHLIB
+	select FPU
+	help
+	  Motor-control building blocks (transforms, filters, PI/PID,
+	  observers, datalog, ...) plus the prebuilt FAST estimator archive.
+	  The application must link the "realtimelib" CMake target.
+
+if REALTIMELIB
+
+config REALTIMELIB_APP_PORT
+	bool "Build components that need application-provided headers"
+	help
+	  Some sources include headers that belong to the application, not
+	  to this library: hal_foc_interface.h, Platform_Types.h (ipd),
+	  mtr_config.h (mtpa, vsf), user.h (est_lib user.c), device.h
+	  (dlog_2ch/4ch/6ch), motor_common.h and motorvision_uart_hal.h
+	  (motorvision). Enable only when the application puts those on its
+	  include path.
+
+endif # REALTIMELIB
