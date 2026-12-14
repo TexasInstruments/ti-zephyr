@@ -123,43 +123,6 @@ void HAL_SetupThreeShuntPWMConfig(const HAL_PWM_Config_t *handle)
 
     *handle->pwmDownCountTriggerSource = handle->gateDriverDelay;
 }
-void HAL_SetupSingleShuntPWMConfig(const HAL_PWM_Config_t *handle)
-{
-    // /* Configure the Trigger Rate for the ADC , Single Shunt sampling based on the PWM Frequency */
-
-    /* Stop PWM counter before reconfiguration */
-    DL_MCPWM_setTimeBaseCounterMode((MCPWM_Regs *)handle->pwmTrigHandle, DL_MCPWM_COUNTER_MODE_STOP_FREEZE);
-
-    // create the PWM trigger sources for all the four SOC events
-    DL_MCPWM_setADCTriggerEventPrescale((MCPWM_Regs *)handle->pwmTrigHandle,
-                                        (DL_MCPWM_SOC_TYPE)handle->adcTrigPWMUpCountASource,
-                                        handle->numPWMTicksPerISRTick);
-
-    DL_MCPWM_setADCTriggerEventPrescale((MCPWM_Regs *)handle->pwmTrigHandle,
-                                        (DL_MCPWM_SOC_TYPE)handle->adcTrigPWMUpCountBSource,
-                                        handle->numPWMTicksPerISRTick);
-
-    DL_MCPWM_setADCTriggerEventPrescale((MCPWM_Regs *)handle->pwmTrigHandle,
-                                        (DL_MCPWM_SOC_TYPE)handle->adcTrigPWMDownCountASource,
-                                        handle->numPWMTicksPerISRTick);
-
-    DL_MCPWM_setADCTriggerEventPrescale((MCPWM_Regs *)handle->pwmTrigHandle,
-                                        (DL_MCPWM_SOC_TYPE)handle->adcTrigPWMDownCountBSource,
-                                        handle->numPWMTicksPerISRTick);
-
-    // /* Set the Trigger Points to the Center of PWM's */
-
-    *handle->pwmUpCountTriggerSourceA   = ((uint32_t)(handle->pwmPeriod >> 1) & 0xFFFF);
-    *handle->pwmUpCountTriggerSourceB   = ((uint32_t)(handle->pwmPeriod >> 1) & 0xFFFF);
-    *handle->pwmDownCountTriggerSourceA = ((uint32_t)(handle->pwmPeriod >> 1) & 0xFFFF);
-    *handle->pwmDownCountTriggerSourceB = ((uint32_t)(handle->pwmPeriod >> 1) & 0xFFFF);
-
-    // Configure time base period parameters
-    DL_MCPWM_setTimeBasePeriodActive((MCPWM_Regs *)handle->pwmTrigHandle, handle->pwmPeriod);
-    DL_MCPWM_setTimeBasePeriodShadow((MCPWM_Regs *)handle->pwmTrigHandle, handle->pwmPeriod);
-
-    DL_MCPWM_setTimeBaseCounterMode((MCPWM_Regs *)handle->pwmTrigHandle, DL_MCPWM_COUNTER_MODE_UP_DOWN);
-}
 
 void HAL_setupPWMs(const HAL_PWM_Config_t *handle)
 {

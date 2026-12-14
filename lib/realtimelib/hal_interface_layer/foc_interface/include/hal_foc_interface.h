@@ -263,75 +263,8 @@ __attribute__((always_inline)) static inline void HAL_ReadPhaseCurrents(const HA
 }
 // #TAG_THREE_SHUNT_END#
 
-// #TAG_SINGLE_SHUNT_START#
-#elif defined(MOTOR_SINGLE_SHUNT)
-
-#include "hal_1sh_foc_interface.h"
-
-/**
- * \brief Set phase voltages (single-shunt)
- * \param[in] interfaceHandle  FOC interface handle
- */
-__attribute__((always_inline)) static inline void HAL_SetPhaseVoltages(const HAL_FOC_Interface_t *interfaceHandle)
-{
-    HAL_1S_FOC_SetPhaseVoltages_inline(interfaceHandle->halFOCConfigHandle, interfaceHandle->halFOCDataHandle);
-}
-
-/**
- * \brief Read inverter voltages (single-shunt)
- * \param[in] interfaceHandle  FOC interface handle
- */
-__attribute__((always_inline)) static inline void HAL_ReadInverterVoltages(const HAL_FOC_Interface_t *interfaceHandle)
-{
-    HAL_1S_FOC_ReadInverterVoltages_inline(interfaceHandle->halFOCConfigHandle, interfaceHandle->halFOCDataHandle);
-}
-
-/**
- * \brief Read phase currents (single-shunt)
- * \param[in] interfaceHandle  FOC interface handle
- */
-__attribute__((always_inline)) static inline void HAL_ReadPhaseCurrents(const HAL_FOC_Interface_t *interfaceHandle)
-{
-    HAL_1S_FOC_ReadPhaseCurrents_inline(interfaceHandle->halFOCConfigHandle, interfaceHandle->halFOCDataHandle);
-}
-// #TAG_SINGLE_SHUNT_END#
-
-// #TAG_MULTI_TOPOLOGY_START#
-#elif defined(MOTOR_MULTI_TOPOLOGY)
-
-/**
- * \brief Set phase voltages — vtable dispatch for mixed topologies
- * \param[in] interfaceHandle  FOC interface handle
- */
-__attribute__((always_inline)) static inline void HAL_SetPhaseVoltages(const HAL_FOC_Interface_t *interfaceHandle)
-{
-    interfaceHandle->vFOCTable->SetPhaseVoltages(interfaceHandle->halFOCConfigHandle,
-                                                 interfaceHandle->halFOCDataHandle);
-}
-
-/**
- * \brief Read inverter voltages — vtable dispatch for mixed topologies
- * \param[in] interfaceHandle  FOC interface handle
- */
-__attribute__((always_inline)) static inline void HAL_ReadInverterVoltages(const HAL_FOC_Interface_t *interfaceHandle)
-{
-    interfaceHandle->vFOCTable->ReadInverterVoltages(interfaceHandle->halFOCConfigHandle,
-                                                     interfaceHandle->halFOCDataHandle);
-}
-
-/**
- * \brief Read phase currents — vtable dispatch for mixed topologies
- * \param[in] interfaceHandle  FOC interface handle
- */
-__attribute__((always_inline)) static inline void HAL_ReadPhaseCurrents(const HAL_FOC_Interface_t *interfaceHandle)
-{
-    interfaceHandle->vFOCTable->ReadPhaseCurrents(interfaceHandle->halFOCConfigHandle,
-                                                  interfaceHandle->halFOCDataHandle);
-}
-// #TAG_MULTI_TOPOLOGY_END#
-
 #else
-#error "hal_foc_interface.h: define MOTOR_THREE_SHUNT, MOTOR_SINGLE_SHUNT, or MOTOR_MULTI_TOPOLOGY"
+#error "hal_foc_interface.h: define MOTOR_THREE_SHUNT"
 #endif /* topology selector */
 
 /* Sets the comparator overcurrent limits */

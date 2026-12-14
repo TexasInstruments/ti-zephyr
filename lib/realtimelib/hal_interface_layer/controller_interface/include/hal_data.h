@@ -80,26 +80,6 @@ typedef struct _HAL_PWMData_t_
 } HAL_PWMData_t;
 
 /**
- * \brief ADC data structure for single-shunt current sensing
- *
- * Contains measured values and calibration parameters for
- * single-shunt current reconstruction.
- */
-typedef struct _HAL_1S_ADCData_t_
-{
-    float32_t VdcBus_V;        /**< \brief DC bus voltage in Volts */
-    MATH_Vec3 I_A;             /**< \brief Three-phase currents in Amps */
-    MATH_Vec3 V_V;             /**< \brief Three-phase voltages in Volts */
-    MATH_Vec2 Idc1_A;          /**< \brief DC-link current up-count samples in Amps */
-    MATH_Vec2 Idc2_A;          /**< \brief DC-link current down-count samples in Amps */
-    float32_t offset_Idc_ad;   /**< \brief DC current offset in ADC counts */
-    MATH_Vec3 offset_V_sf;     /**< \brief Voltage offset scale factors */
-    float32_t current_sf;      /**< \brief Current scale factor in Amps/count */
-    float32_t voltage_sf;      /**< \brief Phase voltage scale factor in Volts/count */
-    float32_t dcBusvoltage_sf; /**< \brief DC bus voltage scale factor in Volts/count */
-} HAL_1S_ADCData_t;
-
-/**
  * \brief ADC data structure for three-shunt current sensing
  *
  * Contains measured values and calibration parameters for

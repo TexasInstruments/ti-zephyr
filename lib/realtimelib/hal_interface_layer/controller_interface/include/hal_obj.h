@@ -168,15 +168,6 @@ typedef struct _HAL_PWM_Config_t_
 } HAL_PWM_Config_t;
 
 /**
- * \brief Single-shunt comparator configuration structure
- */
-typedef struct _HAL_1S_CMP_Config_t_
-{
-    uint32_t    cmpssHandle[1]; /**< \brief Comparator handle */
-    COMP_Type_e compType[1];    /**< \brief Comparator type */
-} HAL_1S_CMP_Config_t;
-
-/**
  * \brief ECAP configuration structure for IPD pulse measurement
  */
 typedef struct _HAL_ECAP_Config_t_
@@ -226,20 +217,6 @@ typedef struct
     uint16_t InitStatus[3]; /**< \brief Comparator filter-output status captured at cal start */
     uint8_t  Done[3];       /**< \brief 1 = binary search converged for this channel */
 } HAL_3S_CompCalCtx_t;
-
-/**
- * \brief Single-shunt comparator DAC offset calibration context
- *
- * Holds the binary-search state for the DC-link comparator channel.
- * One static instance is kept per translation unit in hal_1sh_foc_interface.c.
- */
-typedef struct
-{
-    uint16_t DacVal; /**< \brief Last DAC midpoint written */
-    uint16_t Lo;     /**< \brief Binary search lower bound (inclusive) */
-    uint16_t Hi;     /**< \brief Binary search upper bound (inclusive) */
-    uint8_t  Done;   /**< \brief 1 = binary search converged */
-} HAL_1S_CompCalCtx_t;
 
 /**
  * \brief ADC result configuration structure

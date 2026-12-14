@@ -255,57 +255,6 @@ static inline void HAL_clearPWMFaultStatus(const HAL_PWM_Config_t *handle)
 
 } /* end of HAL_clearMtrFaultStatus() function */
 
-/* PWM phase shift and ADC SOC timing for dc_link current sensing.
- * PWM phase shift compensation based on each phase duty and min duration.
- * dc_link current sampling point is calculated with shifted PWM compare value.
- */
-static inline void HAL_runSingleShuntCompensation(const HAL_PWM_Config_t *handle, DCLINK_SS_Handle dclinkHandle,
-                                                  const MATH_vec2 *pVab_out, HAL_PWMData_t *pPWMData,
-                                                  const float32_t Vdc_V)
-{
-    MATH_ui_vec2 upSoc, downSoc;
-    MATH_ui_vec3 pwmCMPA, pwmCMPB;
-
-    /* get EPWMx CMPA/CMPB values */
-    pwmCMPA.value[0] = pwmCMPB.value[0] = pPWMData->cmpValue[0];
-    pwmCMPA.value[1] = pwmCMPB.value[1] = pPWMData->cmpValue[1];
-    pwmCMPA.value[2] = pwmCMPB.value[2] = pPWMData->cmpValue[2];
-    /* run PWM compensation for single-shunt */
-
-    DCLINK_SS_runPWMCompensation(dclinkHandle, pVab_out, Vdc_V, &pwmCMPA, &pwmCMPB, &upSoc, &downSoc);
-
-    //     pPWMData->cmpAValue[0] = pwmCMPA.value[0];
-    //     pPWMData->cmpBValue[0] = pwmCMPB.value[0];
-    //     pPWMData->cmpAValue[1] = pwmCMPA.value[1];
-    //     pPWMData->cmpBValue[1] = pwmCMPB.value[1];
-    //     pPWMData->cmpAValue[2] = pwmCMPA.value[2];
-    //     pPWMData->cmpBValue[2] = pwmCMPB.value[2];
-    //     pPWMData->upSoc[0] = upSoc.value[0];
-    //     pPWMData->upSoc[1] = upSoc.value[1];
-    //     pPWMData->downSoc[0] = downSoc.value[0];
-    //     pPWMData->downSoc[1] = downSoc.value[1];
-
-    DL_MCPWM_setCounterCompareShadowValue((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_COMPARE_1A,
-                                          pwmCMPA.value[0]);
-    DL_MCPWM_setCounterCompareShadowValue((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_COMPARE_1B,
-                                          pwmCMPB.value[0]);
-    DL_MCPWM_setCounterCompareShadowValue((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_COMPARE_2A,
-                                          pwmCMPA.value[1]);
-    DL_MCPWM_setCounterCompareShadowValue((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_COMPARE_2B,
-                                          pwmCMPB.value[1]);
-    DL_MCPWM_setCounterCompareShadowValue((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_COMPARE_3A,
-                                          pwmCMPA.value[2]);
-    DL_MCPWM_setCounterCompareShadowValue((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_COMPARE_3B,
-                                          pwmCMPB.value[2]);
-
-    *handle->pwmUpCountTriggerSourceA   = ((uint32_t)upSoc.value[0] & MCPWM_CMPCS_CMPCS_MASK);
-    *handle->pwmUpCountTriggerSourceB   = ((uint32_t)upSoc.value[1] & MCPWM_CMPCS_CMPCS_MASK);
-    *handle->pwmDownCountTriggerSourceA = ((uint32_t)downSoc.value[0] & MCPWM_CMPCS_CMPCS_MASK);
-    *handle->pwmDownCountTriggerSourceB = ((uint32_t)downSoc.value[1] & MCPWM_CMPCS_CMPCS_MASK);
-
-    return;
-} /* end of HAL_singleShuntCompensation() function */
-
 /* Writes PWM data to the PWM comparators for motor control */
 static inline void HAL_writePWMData(const HAL_PWM_Config_t *handle, HAL_PWMData_t *pPWMData)
 {
@@ -644,9 +593,6 @@ extern void HAL_setupPIE(HAL_Handle handle);
 
 //! Configure the Three Shunt PWM Based Trigger Configurations
 void HAL_SetupThreeShuntPWMConfig(const HAL_PWM_Config_t *handle);
-
-//! Configure the Single Shunt PWM Based Trigger Configurations
-void HAL_SetupSingleShuntPWMConfig(const HAL_PWM_Config_t *handle);
 
 //! Setup the EPWM Run-Time Parameters
 extern void HAL_setupPWMs(const HAL_PWM_Config_t *handle);
