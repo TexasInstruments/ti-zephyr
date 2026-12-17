@@ -21,8 +21,6 @@
 
 #include "board.h"
 
-extern void CC23xx_shutDownExtFlash(void);
-
 #define OP_ONOFF_SET_UNACK BT_MESH_MODEL_OP_2(0x82, 0x03)
 #define OP_ONOFF_STATUS    BT_MESH_MODEL_OP_2(0x82, 0x04)
 
@@ -316,8 +314,6 @@ int main(void)
 	int err = -1;
 
 	printk("Initializing...\n");
-
-	CC23xx_shutDownExtFlash();
 
 	if (IS_ENABLED(CONFIG_HWINFO)) {
 		err = hwinfo_get_device_id(dev_uuid, sizeof(dev_uuid));
