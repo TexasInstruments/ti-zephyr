@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: Apache-2.0
-.. Copyright (c) 2025 Texas Instruments Incorporated
+.. Copyright (c) 2026 Texas Instruments Incorporated
 
 .. _simplelink_connect_mesh_guide_mesh_blob:
 

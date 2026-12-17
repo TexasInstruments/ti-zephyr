@@ -7240,17 +7240,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
+      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
+      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -145235,6 +145235,13 @@
     <path>zephyr/drivers/sensor/</path>
     <filename>veml6046_8h.html</filename>
     <includes id="veml60xx-common_8h" name="veml60xx-common.h" local="no" import="no" module="no" objc="no">zephyr/drivers/sensor/veml60xx-common.h</includes>
+    <member kind="define">
+      <type>#define</type>
+      <name>ZEPHYR_INCLUDE_DRIVERS_SENSOR_VEML6046_H_</name>
+      <anchorfile>veml6046_8h.html</anchorfile>
+      <anchor>a8b1aa2eefaeeaf17b6e4b5f1dcf72429</anchor>
+      <arglist></arglist>
+    </member>
     <member kind="enumeration">
       <type></type>
       <name>veml6046_pdd</name>
@@ -718238,17 +718245,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
+      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
+      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -878472,12 +878479,4 @@
     <filename>index.html</filename>
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
-</tagfile>
-x</name>
-    <title>Introduction</title>
-    <filename>index.html</filename>
-    <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
-  </compound>
-</tagfile>
-
 </tagfile>
