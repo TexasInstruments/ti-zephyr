@@ -18,6 +18,7 @@ var dir_2c6c4fbd167577104b7f1b7148586168 =
     [ "b91-pinctrl.h", "b91-pinctrl_8h.html", "b91-pinctrl_8h" ],
     [ "bcm2711-pinctrl.h", "bcm2711-pinctrl_8h.html", "bcm2711-pinctrl_8h" ],
     [ "bee-pinctrl.h", "bee-pinctrl_8h.html", "bee-pinctrl_8h" ],
+    [ "cc13x4_cc26x4-pinctrl.h", "cc13x4__cc26x4-pinctrl_8h.html", "cc13x4__cc26x4-pinctrl_8h" ],
     [ "cc13xx_cc26xx-pinctrl.h", "cc13xx__cc26xx-pinctrl_8h.html", "cc13xx__cc26xx-pinctrl_8h" ],
     [ "cc23x0-pinctrl.h", "cc23x0-pinctrl_8h.html", "cc23x0-pinctrl_8h" ],
     [ "cc27xx-pinctrl.h", "cc27xx-pinctrl_8h.html", "cc27xx-pinctrl_8h" ],
