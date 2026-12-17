@@ -4,7 +4,7 @@
  */
 
 #include <zephyr/drivers/dma.h>
-#include <zephyr/dt-bindings/dma/ti-mspm0-dma.h>
+#include <zephyr/drivers/dma/dma_ti_mspm0.h>
 #include <zephyr/ztest.h>
 
 /* needs to be a 64 bit aligned for table mode */
@@ -117,7 +117,7 @@ static int gather_mode(enum dma_addr_adj src_adj)
 		return TC_FAIL;
 	}
 
-	dma_cfg.dma_slot = TI_MSPM0_DMA_SLOT(0, GATHER);
+	dma_cfg.channel_direction = DMA_TI_MSPM0_DIRECTION_GATHER;
 
 	dma_block_cfg = (struct dma_block_config){
 		.block_size = CONFIG_DMA_XFER_SIZE,
@@ -168,7 +168,7 @@ static int table_mode(enum dma_addr_adj src_adj)
 		tx32[i * 2 + 1] = i;
 	}
 
-	dma_cfg.dma_slot = TI_MSPM0_DMA_SLOT(0, TABLE);
+	dma_cfg.channel_direction = DMA_TI_MSPM0_DIRECTION_TABLE;
 
 	dma_block_cfg = (struct dma_block_config){
 		.block_size = CONFIG_DMA_XFER_SIZE,
@@ -211,7 +211,7 @@ static int fill_mode(uint8_t delta, enum dma_addr_adj src_adj, uint8_t width)
 	}
 
 	TC_PRINT("[FILL] increment=%+d width=%u started...\n", increment, width);
-	dma_cfg.dma_slot = TI_MSPM0_DMA_SLOT(0, FILL);
+	dma_cfg.channel_direction = DMA_TI_MSPM0_DIRECTION_FILL;
 	dma_cfg.source_data_size = delta;
 	dma_cfg.dest_data_size = width;
 
