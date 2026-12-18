@@ -85428,7 +85428,7 @@
       <type></type>
       <name>cellular_event</name>
       <anchorfile>group__cellular__interface.html</anchorfile>
-      <anchor>ga27c0b71128c782a7f42832b82eb94411</anchor>
+      <anchor>ga27c0b71128c782a7f42832b2b82eb94411</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -86642,7 +86642,7 @@
       <type>#define</type>
       <name>CLKMGR_ALTERA_JTAG</name>
       <anchorfile>clock__agilex__ll_8h.html</anchorfile>
-      <anchor>a99f91779ac440853879974133e2a18d9</anchor>
+      <anchor>a99f91779ac440853879974133e28d9</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -92553,7 +92553,7 @@
       <type>#define</type>
       <name>ESP32_DT_INST_DMA_CELL</name>
       <anchorfile>dma__esp32_8h.html</anchorfile>
-      <anchor>a9ec5b758fb8c44f3e0e1005e9534beb5</anchor>
+      <anchor>a9ec5b758fb8c44f3e0e0e1005e9534beb5</anchor>
       <arglist>(n, name, cell)</arglist>
     </member>
     <member kind="enumeration">
@@ -93821,7 +93821,7 @@
       <name>DECLARE_FAKE_VALUE_FUNC</name>
       <anchorfile>eeprom__fake_8h.html</anchorfile>
       <anchor>ac45f5d2518a923c2c95f490f73b997cc</anchor>
-      <arglist>(size_t, fake_eeprom_size, const struct device *)</arglist>
+      <arglist>(size_t, fake_eeprom_size, const struct device)</arglist>
     </member>
     <member kind="function">
       <type>size_t</type>
@@ -94903,7 +94903,7 @@
       <name>espi_saf_activate</name>
       <anchorfile>group__espi__saf__interface.html</anchorfile>
       <anchor>gaafe30738c18a16b056ed8dcf8638eb84</anchor>
-      <arglist>(const struct device *dev)</arglist>
+      <arglisist>(const struct device *dev)</arglist>
     </member>
     <member kind="function">
       <type>bool</type>
@@ -96815,7 +96815,7 @@
     <member kind="enumvalue">
       <name>FLASH_EX_OP_IS_BAD_BLOCK</name>
       <anchorfile>group__flash__interface.html</anchorfile>
-      <anchor>ggae401e7b13d22a0f405e8d2ca0ef33c51a56ea1df211a928c8bd2ade61df9cce34</anchor>
+      <anchor>ggae401e7b13d22a0f405e8d2ca0ef33c51a56ea1df211a928c8bd2ade61df9c34</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -98293,7 +98293,7 @@
     </member>
     <member kind="enumvalue">
       <name>GNSS_SYSTEM_SBAS</name>
-      <anchorfile>group__gnss__interface.html</anchorfile>
+      <anchorfile>group__gnss__interface.h.html</anchorfile>
       <anchor>gga928a05b4e820a9fcc8bc2db81f5f8c79a3e759b71b7e531d6c2c3068108e263dd</anchor>
       <arglist></arglist>
     </member>
@@ -98656,13 +98656,13 @@
       <name>gpio_emul_input_set_dt</name>
       <anchorfile>group__gpio__emul.html</anchorfile>
       <anchor>gab937159126e992126de136f6b1523191</anchor>
-      <arglist>(const struct gpio_dt_spec *spec, int value)</arglist>
+      <arglis(const struct gpio_dt_spec *spec, int value)</arglist>
     </member>
     <member kind="function">
       <type>int</type>
       <name>gpio_emul_output_get_masked</name>
       <anchorfile>group__gpio__emul.html</anchorfile>
-      <anchor>gaa6e4c5c2c53d421e9635c0a977172205</anchor>
+      <anchor>gaa6e4c5c2c53d4d421e9635c0a977172205</anchor>
       <arglist>(const struct device *port, gpio_port_pins_t pins, gpio_port_value_t *values)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -99374,7 +99374,7 @@
       <name>DRV2605_MODE_EXTERNAL_LEVEL_TRIGGER</name>
       <anchorfile>group__drv2605__interface.html</anchorfile>
       <anchor>gga01ec80a028b1101fbdf3e624800ca02aa8303fe0cf8044350d6be89eb0865b254</anchor>
-      <arglist></arglist>
+      <arglis</arglist>
     </member>
     <member kind="enumvalue">
       <name>DRV2605_MODE_PWM_ANALOG_INPUT</name>
@@ -99787,6 +99787,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
+>
       <name>I2C_SPEED_HIGH</name>
       <anchorfile>group__i2c__interface.html</anchorfile>
       <anchor>gac7bce1bbfb422a123d3228e97e2cbb71</anchor>
@@ -99873,7 +99874,7 @@
       <type>#define</type>
       <name>I2C_DT_SPEC_INST_GET</name>
       <anchorfile>group__i2c__interface.html</anchorfile>
-      <anchor>ga2197cbc5122f0d8b2e0788113bcb5963</anchor>
+      <anchor>ga2197c5122f0d8b2e0788113bcb5963</anchor>
       <arglist>(inst)</arglist>
     </member>
     <member kind="define">
@@ -126454,7 +126455,7 @@
       <anchorfile>group__pcie__host__interface.html</anchorfile>
       <anchor>ga5c2f2d310dc6a73530b6909ce2c2536e</anchor>
       <arglist>(w)</arglist>
-    </member>
+    </member>r>
     <member kind="define">
       <type>#define</type>
       <name>PCIE_CONF_INTR_IRQ_NONE</name>
@@ -134628,7 +134629,7 @@
     <member kind="enumvalue">
       <name>SENSOR_CHAN_GAUGE_MAX_LOAD_CURRENT</name>
       <anchorfile>group__sensor__interface.html</anchorfile>
-      <anchor>ggaaa1b502bc029b10d7b23b0a25ef4e934a603335f6a91846c5089a2a541d9053cf</anchor>
+      <anchor>ggaaa1b502bc029b10d7b23b0a25ef4e934a603335f6a91845089a2a541d9053cf</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -136010,7 +136011,7 @@
       <name>APDS9960_ENABLE_WEN</name>
       <anchorfile>apds9960_8h.html</anchorfile>
       <anchor>a954f94890807de08a2fabbe654548e77</anchor>
-      <arglist></arglist>
+      <arglist><></arglist>
     </member>
     <member kind="define">
       <type>#define</type>
@@ -136490,7 +136491,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>APDS9960_CONFIG3_SAI</name>
+      <name>APDS9960_CONFIG3_SAI</ne>
       <anchorfile>apds9960_8h.html</anchorfile>
       <anchor>abf446ca3a93c94caa85a478a58c3c8f5</anchor>
       <arglist></arglist>
@@ -136793,7 +136794,7 @@
       <type>#define</type>
       <name>APDS9960_GCONFIG3_GDIMS</name>
       <anchorfile>apds9960_8h.html</anchorfile>
-      <anchor>a430e7fbcf335dbb01c58ac458d9a8658</anchor>
+      <anchor>a430e7fbcf335dbb01c58ac458d9a865858</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -137974,7 +137975,7 @@
     <member kind="enumvalue">
       <name>SENSOR_ATTR_R502A_TEMPLATE_CREATE</name>
       <anchorfile>group__grow__r502a__interface.html</anchorfile>
-      <anchor>gga638da7a83d9339b17e5d9c8ce92b684ba773495d23834e9fd2eb9ee02909be965</anchor>
+      <anchor>gga638da7a83d9339b17e5d9c8ce92b684ba773495d23834fd2eb9ee02909be965</anchor>
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
@@ -138169,6 +138170,7 @@
       <type></type>
       <name>sensor_attribute_icm4268x</name>
       <anchorfile>drivers_2sensor_2icm4268x_8h.html</anchorfile>
+>
       <anchor>a31c9177c953fcc83378318205c7f7cba</anchor>
       <arglist></arglist>
     </member>
@@ -146987,7 +146989,7 @@
       <type>#define</type>
       <name>SIP_SVC_PROTO_CMD_SYNC</name>
       <anchorfile>sip__svc__proto_8h.html</anchorfile>
-      <anchor>a6ea30874bbe6393807ccc8c02038cc30</anchor>
+      <anchor>a6ea30874b6393807ccc8c02038cc30</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -372891,6 +372893,543 @@
       <anchorfile>bee-pinctrl_8h.html</anchorfile>
       <anchor>a8f41b2c504605d3605c4e57957255168</anchor>
       <arglist>(fun)</arglist>
+    </member>
+  </compound>
+  <compound kind="file">
+    <name>cc13x4_cc26x4-pinctrl.h</name>
+    <path>zephyr/dt-bindings/pinctrl/</path>
+    <filename>cc13x4__cc26x4-pinctrl_8h.html</filename>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_GPIO</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a28f8e101ae30e86989a5c7b35be8f2d1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_AON_CLK32K</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a2dade73b9db2292ee357ec1ae92ed2d0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_AUX_IO</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a1b04b35124c351075fe3974adeb4d9aa</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a1de8839add658e53533a63f50a274ca0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a4867713ddba339c7d7f815d3cc77f3a4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acde4ce789aecf3021f69398049f80ca2</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aad08b2136657ab812140b47a43e1533f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3ee91cd12de013161c91f231676b279c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a984735dec2b09061ab1be699a708367f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5e72bbc3a52d1bd643059f9a2037db03</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acfeabd6ba536f550b52c98eba600f99c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C_MSSDA</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aa318c337f1371b5f81ebf427a43cf318</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C_MSSCL</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a7d3e1312e3803326770e4d734e25b2eb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aab1fbb3fbc8a90bd4d8fb1b55f69eb44</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac1adc319c3a412383fbd03d4dc9f08f5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ad86b00b6011d22d55d31c8c2681edea8</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acdc4b3216e14a0525a9bff563c618505</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a81eb684c41b27ab5c2e434f74cac653a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aabad6396786ac0fba4e030fa3bafaebe</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3891eea57014086f4d9665c5659df9f9</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a07f27135f53b5f70c9cf611fee1da81c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>abb2e44fdb358359785db59197e43bf77</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a53158c583bdc22b05a3ab803976f86f3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT2</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3c31d2aee7d57f0b939678d24489b288</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT3</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af74865ea575600cdef510d96b765fcaa</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT4</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8c29bb202c04366637a067403cb04798</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT5</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5018eb7bb384ce6240bc5ce37f684fd4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT6</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a627f8281323ce4d84edc61c921e5fc35</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT7</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ae058c9773b968e08c17f848e8a17e33e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SWV</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5bf13b897900e2f62c82d84d23558c9b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac2da59308a6cb5ef0d4fd796a4d93c3e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5fa876628eeaec84db348837f60f75cb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a464c5db969fdb1b4692ad07d3695f4f6</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a7d56ed3c4409d112a5ddaeb5b9869c99</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>adc4c2aa534badaa6a40a994012968226</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a9024a0c4d78a72ff56c12d9ef6bce984</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8517079f7b23895467d0c6c5cee74051</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aa657dc9b3b551a535207a5c70944c7ad</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_AD0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ad8d7633125f181d03a832504ca0333af</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_AD1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3e3c593f43d20f8b976104e4370e2bfe</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_WCLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a87f51f7808c53fb7a1d0ab0cfc7c3bfb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_BCLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a27b5fe5cdbd768684939c52662ed919a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_MCLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a72287ec0a2c5f0423e785d3e371a120e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_TRC</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ae6a1e66015d48324657ede92613381be</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a00a019e1ddf52b2913e8358c18095ed4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a00ea75c9456ac6b11e666757750ae342</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO2</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5f19fce0ef7c834714af2e7f1c2bd06d</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO3</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac940779073013ae6912da19fe598d999</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPI0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af0c7ce805a62bed97029d997406e8ec7</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPI1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a6f1fc00a44a3311866187ce0c7470b1f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_DL_OUT</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a34286b14818f96f8e3955eebc3f453eb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_DL_IN</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a38268821c556568eb9b8d0bd1b6bf4a4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_CL_OUT</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8fa600a45bb7210a0a869232883a36d7</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_CL_IN</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8955bb4c29c837e71983307d2fc46155</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af6f5a062dbafea36092930dafb1ec4bf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a86fa5620d73fc6c4fd74b2bf63c0a3b0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aa27b515a5c222926952cfe1c90f1a8e1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aff8f41b18b5bccaa0eaab30ffbf8aacf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a6485e1b83de3deaab0ee6222167969bb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a7654b32f83aa93f697d7dd0b18097d8b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac844d4644e2efbc5255d287b1793f871</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8000e5d02e613153da2ad9e78398f625</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aaee71d4a3070eeb34cab35f5e0de9e3d</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a542ca4db54254c92ea95d7eacbe0fe57</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a23fcb57ed36b575b8f883fbbc5a80903</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acfe97d2a2f76567c19a73bfd83c50f17</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a012ee725b737eeea31252d2cd1d4535a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ae6f82897d0d72e931e072bb4a3d16f17</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5416f2b07a9c116626f3ff7fed61ccfa</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af0a29ceb96a1dfad54caf44ac2cbb188</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C1_MSSDA</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a29c9b8db54f559b4d207b6f87388e20f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C1_MSSCL</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5acaad4ed39570fe524ec96dfac97304</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_NO_EDGE</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a86134934e741c66f26bd4490e1f48553</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_FALLING_EDGE</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a812505ce5828cd40a9030f37445b7860</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_RISING_EDGE</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac7124cf50c094bfc24313d88aa8c06f4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_BOTH_EDGES</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aff5b936c3bbd5bd0e9429c8c7ac5f6a8</anchor>
+      <arglist></arglist>
     </member>
   </compound>
   <compound kind="file">
@@ -876405,6 +876944,7 @@
     <file>b91-pinctrl.h</file>
     <file>bcm2711-pinctrl.h</file>
     <file>bee-pinctrl.h</file>
+    <file>cc13x4_cc26x4-pinctrl.h</file>
     <file>cc13xx_cc26xx-pinctrl.h</file>
     <file>cc23x0-pinctrl.h</file>
     <file>cc27xx-pinctrl.h</file>
@@ -877942,5 +878482,4 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-und>
-</tagfile>
+le>
