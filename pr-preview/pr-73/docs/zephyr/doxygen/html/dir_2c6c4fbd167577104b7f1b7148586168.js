@@ -21,6 +21,7 @@ var dir_2c6c4fbd167577104b7f1b7148586168 =
     [ "cc13x4_cc26x4-pinctrl.h", "cc13x4__cc26x4-pinctrl_8h.html", "cc13x4__cc26x4-pinctrl_8h" ],
     [ "cc13xx_cc26xx-pinctrl.h", "cc13xx__cc26xx-pinctrl_8h.html", "cc13xx__cc26xx-pinctrl_8h" ],
     [ "cc23x0-pinctrl.h", "cc23x0-pinctrl_8h.html", "cc23x0-pinctrl_8h" ],
+    [ "cc23x1-pinctrl.h", "cc23x1-pinctrl_8h.html", "cc23x1-pinctrl_8h" ],
     [ "cc27xx-pinctrl.h", "cc27xx-pinctrl_8h.html", "cc27xx-pinctrl_8h" ],
     [ "ch32v003-pinctrl.h", "ch32v003-pinctrl_8h.html", "ch32v003-pinctrl_8h" ],
     [ "ch32v00x-pinctrl.h", "ch32v00x-pinctrl_8h.html", "ch32v00x-pinctrl_8h" ],
