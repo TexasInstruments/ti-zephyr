@@ -8,19 +8,19 @@
     -->
     <style>.wy-nav-content { max-width: none; !important }</style>
 
-.. dtcompatible:: ti,cc27xx-flash-controller
-.. _dtbinding_ti_cc27xx_flash_controller:
+.. dtcompatible:: ti,lpf3-pinctrl
+.. _dtbinding_ti_lpf3_pinctrl:
 
-ti,cc27xx-flash-controller
-##########################
+ti,lpf3-pinctrl
+###############
 
 .. sidebar:: Overview
 
-   :Name: ``ti,cc27xx-flash-controller``
+   :Name: ``ti,lpf3-pinctrl``
    :Vendor: :ref:`Texas Instruments <dt_vendor_ti>`
-   :Used in: :zephyr:board-catalog:`List of boards <#compatibles=ti,cc27xx-flash-controller>` using
+   :Used in: :zephyr:board-catalog:`List of boards <#compatibles=ti,lpf3-pinctrl>` using
                this compatible
-   :Driver: :zephyr_file:`drivers/flash/soc_flash_cc27xx.c`
+   :Driver: :zephyr_file:`drivers/pinctrl/pinctrl_lpf3.c`
 
 Description
 ***********
@@ -29,10 +29,43 @@ Description
 
 .. code-block:: none
 
-   Texas Instruments CC27XX flash controller
+   TI SimpleLink LPF3 Pin Controller
+
+   Device pin configuration should be placed in the child nodes of this node.
+   Populate the 'pinmux' field with a pair consisting of a pin number and its IO
+   functions.
+
+   The node has the 'pinctrl' node label set in your SoC's devicetree,
+   so you can modify it like this:
+
+     &pinctrl {
+             /* your modifications go here */
+     };
+
+   All device pin configurations should be placed in child nodes of the
+   'pinctrl' node, as in the i2c0 example shown at the end.
+
+   Here is a list of
+   supported standard pin properties:
+
+   - bias-disable: Disable pull-up/down.
+   - bias-pull-down: Enable pull-down resistor.
+   - bias-pull-up: Enable pull-up resistor.
+   - drive-open-drain: Output driver is open-drain.
+   - drive-open-source: Output driver is open-source.
+   - input-enable: enable input.
+   - input-schmitt-enable: enable input schmitt circuit.
 
 Properties
 **********
+
+Top level properties
+====================
+
+
+These property descriptions apply to "ti,lpf3-pinctrl"
+nodes themselves. This page also describes child node
+properties in the following sections.
 
 .. tabs::
 
@@ -52,7 +85,7 @@ Properties
 
       Properties inherited from the base binding file, which defines
       common properties that may be set on many nodes. Not all of these
-      may apply to the "ti,cc27xx-flash-controller" compatible.
+      may apply to the "ti,lpf3-pinctrl" compatible.
 
       .. list-table::
          :widths: 1 1 4
@@ -395,5 +428,76 @@ Properties
 
 
 
+
+
+Child node properties
+=====================
+
+.. list-table::
+   :widths: 1 1 4
+   :header-rows: 1
+
+   * - Name
+     - Type
+     - Details
+
+   * - ``pinmux``
+     - ``array``
+     - .. code-block:: none
+
+          LPF3 pin's configuration (IO pin, IO function).
+
+
+
+       This property is **required**.
+
+   * - ``bias-disable``
+     - ``boolean``
+     - .. code-block:: none
+
+          disable any pin bias
+
+
+   * - ``bias-pull-up``
+     - ``boolean``
+     - .. code-block:: none
+
+          enable pull-up resistor
+
+
+   * - ``bias-pull-down``
+     - ``boolean``
+     - .. code-block:: none
+
+          enable pull-down resistor
+
+
+   * - ``drive-open-drain``
+     - ``boolean``
+     - .. code-block:: none
+
+          drive with open drain (hardware AND)
+
+
+   * - ``drive-open-source``
+     - ``boolean``
+     - .. code-block:: none
+
+          drive with open source (hardware OR)
+
+
+   * - ``input-enable``
+     - ``boolean``
+     - .. code-block:: none
+
+          enable input on pin (e.g. enable an input buffer, no effect on output)
+
+
+
+   * - ``input-schmitt-enable``
+     - ``boolean``
+     - .. code-block:: none
+
+          enable schmitt-trigger mode
 
 

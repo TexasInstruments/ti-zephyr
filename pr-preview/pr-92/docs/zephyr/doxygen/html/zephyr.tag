@@ -7240,17 +7240,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
+      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
+      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -372894,6 +372894,543 @@
     </member>
   </compound>
   <compound kind="file">
+    <name>cc13x4_cc26x4-pinctrl.h</name>
+    <path>zephyr/dt-bindings/pinctrl/</path>
+    <filename>cc13x4__cc26x4-pinctrl_8h.html</filename>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_GPIO</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a28f8e101ae30e86989a5c7b35be8f2d1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_AON_CLK32K</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a2dade73b9db2292ee357ec1ae92ed2d0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_AUX_IO</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a1b04b35124c351075fe3974adeb4d9aa</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a1de8839add658e53533a63f50a274ca0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a4867713ddba339c7d7f815d3cc77f3a4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acde4ce789aecf3021f69398049f80ca2</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI0_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aad08b2136657ab812140b47a43e1533f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3ee91cd12de013161c91f231676b279c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a984735dec2b09061ab1be699a708367f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5e72bbc3a52d1bd643059f9a2037db03</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI0_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acfeabd6ba536f550b52c98eba600f99c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C_MSSDA</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aa318c337f1371b5f81ebf427a43cf318</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C_MSSCL</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a7d3e1312e3803326770e4d734e25b2eb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aab1fbb3fbc8a90bd4d8fb1b55f69eb44</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac1adc319c3a412383fbd03d4dc9f08f5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ad86b00b6011d22d55d31c8c2681edea8</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART0_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acdc4b3216e14a0525a9bff563c618505</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a81eb684c41b27ab5c2e434f74cac653a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aabad6396786ac0fba4e030fa3bafaebe</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3891eea57014086f4d9665c5659df9f9</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART1_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a07f27135f53b5f70c9cf611fee1da81c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>abb2e44fdb358359785db59197e43bf77</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a53158c583bdc22b05a3ab803976f86f3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT2</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3c31d2aee7d57f0b939678d24489b288</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT3</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af74865ea575600cdef510d96b765fcaa</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT4</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8c29bb202c04366637a067403cb04798</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT5</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5018eb7bb384ce6240bc5ce37f684fd4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT6</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a627f8281323ce4d84edc61c921e5fc35</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_PORT_EVENT7</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ae058c9773b968e08c17f848e8a17e33e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SWV</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5bf13b897900e2f62c82d84d23558c9b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac2da59308a6cb5ef0d4fd796a4d93c3e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5fa876628eeaec84db348837f60f75cb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a464c5db969fdb1b4692ad07d3695f4f6</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI1_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a7d56ed3c4409d112a5ddaeb5b9869c99</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>adc4c2aa534badaa6a40a994012968226</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a9024a0c4d78a72ff56c12d9ef6bce984</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8517079f7b23895467d0c6c5cee74051</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SSI1_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aa657dc9b3b551a535207a5c70944c7ad</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_AD0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ad8d7633125f181d03a832504ca0333af</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_AD1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a3e3c593f43d20f8b976104e4370e2bfe</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_WCLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a87f51f7808c53fb7a1d0ab0cfc7c3bfb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_BCLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a27b5fe5cdbd768684939c52662ed919a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2S_MCLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a72287ec0a2c5f0423e785d3e371a120e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_TRC</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ae6a1e66015d48324657ede92613381be</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a00a019e1ddf52b2913e8358c18095ed4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a00ea75c9456ac6b11e666757750ae342</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO2</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5f19fce0ef7c834714af2e7f1c2bd06d</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPO3</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac940779073013ae6912da19fe598d999</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPI0</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af0c7ce805a62bed97029d997406e8ec7</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_GPI1</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a6f1fc00a44a3311866187ce0c7470b1f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_DL_OUT</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a34286b14818f96f8e3955eebc3f453eb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_DL_IN</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a38268821c556568eb9b8d0bd1b6bf4a4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_CL_OUT</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8fa600a45bb7210a0a869232883a36d7</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_RFC_SMI_CL_IN</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8955bb4c29c837e71983307d2fc46155</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af6f5a062dbafea36092930dafb1ec4bf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a86fa5620d73fc6c4fd74b2bf63c0a3b0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aa27b515a5c222926952cfe1c90f1a8e1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI2_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aff8f41b18b5bccaa0eaab30ffbf8aacf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a6485e1b83de3deaab0ee6222167969bb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a7654b32f83aa93f697d7dd0b18097d8b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_FSS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac844d4644e2efbc5255d287b1793f871</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_SPI3_CLK</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a8000e5d02e613153da2ad9e78398f625</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aaee71d4a3070eeb34cab35f5e0de9e3d</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a542ca4db54254c92ea95d7eacbe0fe57</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a23fcb57ed36b575b8f883fbbc5a80903</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART2_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>acfe97d2a2f76567c19a73bfd83c50f17</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_RX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a012ee725b737eeea31252d2cd1d4535a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_TX</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ae6f82897d0d72e931e072bb4a3d16f17</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_CTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5416f2b07a9c116626f3ff7fed61ccfa</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_UART3_RTS</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>af0a29ceb96a1dfad54caf44ac2cbb188</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C1_MSSDA</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a29c9b8db54f559b4d207b6f87388e20f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORT_MCU_I2C1_MSSCL</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a5acaad4ed39570fe524ec96dfac97304</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_NO_EDGE</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a86134934e741c66f26bd4490e1f48553</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_FALLING_EDGE</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>a812505ce5828cd40a9030f37445b7860</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_RISING_EDGE</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>ac7124cf50c094bfc24313d88aa8c06f4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_BOTH_EDGES</name>
+      <anchorfile>cc13x4__cc26x4-pinctrl_8h.html</anchorfile>
+      <anchor>aff5b936c3bbd5bd0e9429c8c7ac5f6a8</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="file">
     <name>cc13xx_cc26xx-pinctrl.h</name>
     <path>zephyr/dt-bindings/pinctrl/</path>
     <filename>cc13xx__cc26xx-pinctrl_8h.html</filename>
@@ -374404,6 +374941,1362 @@
       <type>#define</type>
       <name>DIO25_ADC6</name>
       <anchorfile>cc23x0-pinctrl_8h.html</anchorfile>
+      <anchor>a1646bb58bfa079d72088be6dbacf1699</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="file">
+    <name>cc23x1-pinctrl.h</name>
+    <path>zephyr/dt-bindings/pinctrl/</path>
+    <filename>cc23x1-pinctrl_8h.html</filename>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_BASE</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aa502a06b1e9f31be173481ff4626bb70</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_PFUNC1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a4ac7f9fbb7a989da2815fa48a2c63bd9</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_PFUNC2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a469848941ebbce5b2fc1b54d57f7d965</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_PFUNC3</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a420b3a48d4a6010feb9866b97a7492dd</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_PFUNC4</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3f27b6bb5191b2c2def7b74afa0c0019</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_PFUNC5</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af33d2e20e5de9cc53b70a3e826624837</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_ANA</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a375a32390601a0a7e8daf034bf696482</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>IOC_PORTCFG_DTB</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a6c1e87a84343d63b8ab60e53b14944d3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO0_GPIO0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ade776b707cd244b692be71202a7e08cb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO0_SPI0_CSN</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a92c899e5d01e371e4abee45e3f31c5f4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO0_I2C0_SDA</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a1da175a81e69788efebd00db91beba6e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO0_LPGT3_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a8f51a60213386911f301b875d6e44ed0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO0_I2S0_MCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a289ea13845511f2b86ec0574e0fb770c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO0_I2C1_SDA</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a881ee4fbfc864687f5eb3ce48d01600c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO0_ADC5</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab256a8550b3c03978e5c6b707ba6d1ce</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_GPIO1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ac38ece6a277c436f774ab4b0392ea635</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_T3_C1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2b5d4a0a786d41a76b959a976c3435a4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_LRF_D7</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a511deec3624c4a14377934ef34754422</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_T1_F</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a522504deec63fc7e124ee2628e21158c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_UART0_RTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a6f9ff300c12b1d0f6291da925d53d049</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_SPI1_PICO</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a0ffa0199d31aeba0e0977ea98d8a9799</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_ADC4</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ac1db8b2eec7a587f2777ec42bc741332</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO1_DTB2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a22d9f90c38345c7487044591caaa5a60</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO2_GPIO2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>acce8374fb4d805494ebaf78834d431d6</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO2_T0_PE</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae1e1837425d79845e84a9551c6ce90d3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO2_T2_C1N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a943d0d0497b8d939b4bdf6eb1ed7af03</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO2_UART0_CTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aebfe126f475d93068b93eb195049f586</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO2_EXTCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae8b552dbea890b245bc13038695f5572</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO2_SPI1_PICO</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a393f28b60c5c929a1be34349f36c458a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO2_ADC3</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a592b7a2687e97ac64b684681a43dbc0b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_GPIO3</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a02eb22dc2b9867c418e972a64c4e549c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_LFCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a9babb38598d110fa6972313e4a5f90ac</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_T0_C1N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ad5f0fade34b37ed25a23b27a101f9796</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_LRFD0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2680e26e7c1dd92e43413727f9f4c415</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_T3_C1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3856eb90a0dec21a3055041edf7c975a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_T1_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a31ecae7e3f360d17dee9b78b2a8f18b1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_LFXT_P</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a6d5fd06f8df458a27ee0cb75746203df</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO3_DTB7</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a95e01bbcdcd732983e0bca7cf02fcf33</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_GPIO4</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae3239b06b452ff8757f9990f5f091a61</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_T0_C2N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a040b8faba6859f0decc43d318cee6ed1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_UART0_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a4ee4d6b4e97e0053b9dfdadd47ffd55e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_LRFD1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a5f4c955ea6d875eb53f8575a59b8fc1a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_SPI0_PICO</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af8204758a8980036a12a328760f99f2e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_T0_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab42c816bea20237638d790ffcee2b2cf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_LFXT_N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae5bbef3a760612759307039d94ae8d4c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO4_DTB8</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>abebb35dde4a811b0237b9fb24517b41f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO5_GPIO5</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae860734b858834f5024b4f35377c56cb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO5_T2_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>abbada75153e0f5b9c352a2cfd6669037</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO5_SPI1_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a6b86494b5850bd2a3a5d06112d992c36</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO5_LRFD6</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aff51e9eb6eb949038b5cccb4fa074212</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO5_UART1_CTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a064b0caf0b8dde817691dee6d7ae9515</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO5_UART1_RTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af1585f427ab90d84bdc6bcb7928a12be</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO5_ADC2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a09619eb634cab8068134cb40a152f17b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_GPIO6</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a56f5afccece122855f957668e81d1bcd</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_SPI0_CSN</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a38d80b5fc0894b55beba01019350edca</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_I2C0_SCL</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a914b6a41adb66c2f65413c46ff620c5c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_T1_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ad17cc424f3421617c753d1387da6c6bf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_LRFD2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a834af6e67831d342dbef9084a4bc422e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_UART0_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ac55e5ce877a5e57cf565830193c076e6</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_ADC1_AREFP</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a39e4a39c6d312c974b37acac1b1054da</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO6_DTB6</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aac1e3c63427f92bd1d73d472ca215eb1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO7_GPIO7</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae0e5f07c43371d3602b4353f6178a214</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO7_T3_C1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae60dd20c9960b001a992d37fbfa05956</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO7_SPI1_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab38a68057a39653c4499190d27af08d3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO7_LRFD4</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a8a354e58d7f6425c9cb91137dc4aa766</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO7_UART1_CTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ad90503865e5e1b3e9a2c1101f585d032</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO7_ADC0_AREFM</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3c92801ae0b96fae2be1a9b018022aea</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO8_GPIO8</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>afe29503f0e97bf76bea3ed2ec3fe4b64</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO8_SPI0_SCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3d22644d12be2b507ed4a4a05097b29f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO8_UART0_RTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a82f64fe945445f96be0db2aa2d021e6b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO8_T1_C0N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab32d21fdbcde3256731b561d9f5f2ad1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO8_I2C0_SDA</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2b845037d4c448c3847ba408ba98720d</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO8_T0_C0N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aff36d54d77c72974b870285fb6d8b801</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO8_DTB3</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a82913b1243033ac74f06eeaf4aff7df4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO9_GPIO9</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a74d0f7de1cb705b147947312f67e273a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO9_T3_C0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a87eac578bb6d3ba94be53508d81ddae8</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO9_SPI1_SCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a159d50d1f3d62294736cfc7418866a2c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO9_LRFD3</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a069db119313663a8bd1052992e12e85a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO9_I2S0SD0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a75a712e799a38d1f3a75bcbc99311b90</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO9_UART1_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae94af91e62289448a7ca47af3b1a453f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO10_GPIO10</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a4d4ecf52202b89bd18fd07df9f8cf23c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO10_LPC0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a7c38cc0d168019884b5d0e022be58047</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO10_T2_PE</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a401c41789d4f0730631c8d95c95356f1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO10_T3_C0N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a132cf71891f6ac14dd1f3cdae463b369</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO10_I2S0SD1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a9b6bf12b43702376cca0aad1f00f4045</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO10_UART1_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>afae67b27a1a04b0ee21a9ea0988d76c5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO11_GPIO11</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a406be9c9748d230aaa5f6a0936a59fa1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO11_SPI0_CSN</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ac4ad3c53ba96f31cc859d3126c477049</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO11_T1_C2N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ac72ec42df93ef20cc55b1d33bea8a3b7</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO11_T0_C0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af351c707516ced033891623bdacf3b4f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO11_LRFD0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a8e5989e85216c9b9fa9e7e66d9339371</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO11_SPI0_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2fe49d756c1b882aa68fa9abfbc58d4c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO11_DTB9</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a14a9531e81aa7d43ab54d458ab6ea221</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO12_GPIO12</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2ad2d410f5ff120cb65fd6b899ddc165</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO12_SPI0_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a7fda428da6d265c18c693468e3ae2dcf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO12_SPI0_PICO</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>adb494e682cb772e2131b2b880a05971f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO12_UART0_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a1dda1b7dd1213db83dac067a3995419e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO12_T1_C1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>adc65e540bd2e34316f283cedc4cccfea</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO12_I2C0_SDA</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a6b0c99c8c413097f40eac6523b9d5924</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO12_DTB13</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a693aebfd8e479fe790e147df42ffa526</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO13_GPIO13</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a13e07e2b2ebb2fbd832e032046b18ad4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO13_SPI0_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2536f358bfd39f9fbb8d5cb621f5a944</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO13_SPI0_PICO</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a7052c32b7e3953ec80fb36023044faab</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO13_UART0_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>abb44537be4746bbcf1d3e0d32bfa3cba</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO13_T0_C0N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a856cc517f1a799d293114daaa33aeb38</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO13_T1_F</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>acec3eda273c31b29324b3bfe2afdc070</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO13_DTB4</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a9400a3fa8fc3e8d07191a9c72d551fb5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO14_GPIO14</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae30591306137378af20de546bfbc402e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO14_T3_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a0c7457a723d316668a3aabd0404a0a65</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO14_T1_C2N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>abc3f5cb7c0f595fc80d3285d902ba829</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO14_LRFD5</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af9774a009ad29c47036e7b07960ae463</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO14_T1_F</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a696088726823aa9e47180eadf02d3313</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO14_SPI1_CSN</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab584e46ca40f487725412fac07819816</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO15_GPIO15</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a7b466888d002460d0428519529ea5801</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO15_UART0_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a7af48be34e0d425d8ccc4fceb79d94d6</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO15_T2_C0N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>acebedef69b351c4431523381334adcb1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO15_CKMIN</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>afddb1472afadde08d88f6abd1dc5d5ff</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO15_I2S0SCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a69da52a7e5f070eab81d77e196ed11e3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO15_SPI1_CSN</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae8f35b10acf6753a1eaced66d7dbc32b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO16_GPIO16</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a076f8c5d1093fd600d3e9ba2edad8431</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO16_SPI0_PICO</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ad56215fea94f44ce110059c49c4e99c6</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO16_UART0_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a04c17e95330f4aaa17d886d2f5053cc9</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO16_I2C0_SDA</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a68ae64d639cab3dbadcaf50c92a13fbd</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO16_T1_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a280b489d7c4528ec5a0775c3b83ba551</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO16_T1_C0N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aa1e519e01cb798538022755aaf81574a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO16_DTB10</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab14227b4703363152450eefdfe5f0186</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO17_GPIO17</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aa6695223061a1bf458e6b5cf667a4ef3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO17_SPI0_SCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a01082d3bb0958749c3a705ebd381d304</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO17_UART0_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a6af94601226f5b9da48be2449edf12c3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO17_I2C0_SCL</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a724128f152f9c8153925c0b433aa46aa</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO17_T1_C1N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ad690f4824516a3f08fd8cbb1e4baec5e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO17_T0_C2</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a885ff00b679ea6922cb8177310871aee</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO17_DTB11</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a79ba035326c60d89c4ab8b8de50eee6b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO18_GPIO18</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>abbcd9337ffa2c9120d74cf17bcc7092f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO18_T3_C0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a5e9c6406866d7aaa23929a4cec8fc828</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO18_LPC0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3944baa4569ea0dccccedf1729c962f7</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO18_UART0_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab9c8fac3f7501cf6303771c87040cb78</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO18_SPI0_SCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2751e01acf954ff4bb4a10bab7d39153</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO18_I2C1_SCL</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ad8b322d69a108407d49ebed9f190b7a8</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO18_DTB12</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>afe75a43f8da9e6ac26d98d11e62a7f0f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO19_GPIO19</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a7c21093db3bdff8c498afd0564a58ff8</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO19_T3_C1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a516468dc4fd432493b9686d9c295c1a0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO19_T2_PE</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aa055d07c9295649e85dbc84e210bfe8a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO19_UART1_RTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a5b4461a7aba2480fdb6506749a8a04a5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO19_SPI0_PICO</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a9214efd974a8444bda9e6a18651734f0</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO19_I2C1_SDA</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a26e3a0ab65edd8353495005fd822fbcb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO19_DTB0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>accad3142e44944f617f4b6ade2f07c1e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_GPIO20</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a9dde4d0ddc64a4c2e78c050210e467dc</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_LPC0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab590e7f2abe46b464f1e9d6a89059e25</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_UART0_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aa68e87bb88d59212e0768800c7aa7f48</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_UART0_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a0ae35f4a7376bb6980832c871ab714d5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_T1_C0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a032c884bb4ad0772aa26e2f41f49310f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_SPI0_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a50c1b8ce71264ebadded5af0bc25017f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_ADC11</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af160531047627880d2c9a45fc4e78d3c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO20_DTB14</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ad45e111439f668b6b3b2c2a8dc197685</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_GPIO21</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3543027e96dd24a8f423642793f9231f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_UART0_CTS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aeda0333fb8765d7a24d514ee25d1b4b2</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_T1_C1N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a938311835000f5598aa29b4140fe6886</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_T0_C1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae217ff4c8cf56f66ad3bec48d95ea87f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_SPI0_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a46caa25836518ef717a669a09f0895d1</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_LRFD1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>adc4c2c233df06c2f52ccd24dee3c6664</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_ADC10_LPCP</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a9351b7540ddc91c96c7eb06c6e3160e9</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO21_DTB15</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a58b92ea2552dd70802efc1c996e47db7</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_GPIO22</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a0a59e5293cbce628fb9ed582ed8640f5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_T2_C0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab4318e5a3f89c6d0a09e11f5cba9938a</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_UART0_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af1e0eff63be94a61ba5910793796f2eb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_T3_C1N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af2086537e03f4e02f8edbfab24e1e0cc</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_UART1_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a226f54ed00f47098620d9e140497d939</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_UART1_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a5ea93af75a3f77747bf92745e236a1ec</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_ADC9</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a124a45cbc60d6e3b80d2242483a4e48e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO22_DTB1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aee614c39986f53d769971914fe0f09bf</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO23_GPIO23</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a7b6e8fc88c08014e5f55fb61b631f630</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO23_T2_C1</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a458eb72bee3bc88ae42b099da2a8d8b5</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO23_SPI1_SCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aa6b6e20e4084688504e482feeb281e00</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO23_T3_C2N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a24e0baa35ebf15509fa6df01161b550c</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO23_UART1_RXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a0c8e144bf07ec00c70bd0698f7efdaae</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO23_UART1_TXD</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3a4421b37fa409cb945eaaa334297a77</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO23_ADC8_LPCP_LPCM</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a3680907697a966084193c02a0a9b092b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_GPIO24</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ab007c4540993b710800e31b01c59ac45</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_SPI0_SCLK</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a449c49cd104260e5c8d8af85121d3a1e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_T1_C0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>aee83a92878c7892d370985a85f49982f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_T3_C0</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a9ada17b86400635fe102fc2525d792fc</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_T0_PE</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a0fb7b862a44272d6fd564d472ea31e21</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_I2C0_SCL</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a110d85e1d37be48932cbf1d89c0be29e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_ADC7_LPCP_LPCM</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a8ac3818f8c180ff363102c1037a39bb3</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO24_DTB5</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a90d085bab2b84b19d92eee13c3760f97</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO25_GPIO25</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>ae8f1ccd4414f0b0bf1724eb52fc5e2f4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO25_SPI0_POCI</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af174411d774bc5bf9ec2c5a11399dd62</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO25_I2C0_SCL</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a2b4cca3f5437f8e8f7889194b566a21f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO25_T2_C2N</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a5d80e2f09069929f0fd4801a953a7684</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO25_I2S0WS</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>a56bc7ee5085b2ba4c4003328990e5121</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO25_I2C1_SCL</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
+      <anchor>af6bb14e64e95b46a8b4b353dbd9ac3c8</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>DIO25_ADC6</name>
+      <anchorfile>cc23x1-pinctrl_8h.html</anchorfile>
       <anchor>a1646bb58bfa079d72088be6dbacf1699</anchor>
       <arglist></arglist>
     </member>
@@ -717708,17 +719601,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
+      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
+      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -876405,8 +878298,10 @@
     <file>b91-pinctrl.h</file>
     <file>bcm2711-pinctrl.h</file>
     <file>bee-pinctrl.h</file>
+    <file>cc13x4_cc26x4-pinctrl.h</file>
     <file>cc13xx_cc26xx-pinctrl.h</file>
     <file>cc23x0-pinctrl.h</file>
+    <file>cc23x1-pinctrl.h</file>
     <file>cc27xx-pinctrl.h</file>
     <file>ch32v003-pinctrl.h</file>
     <file>ch32v00x-pinctrl.h</file>
@@ -877942,5 +879837,5 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
- </compound>
+
 </tagfile>
