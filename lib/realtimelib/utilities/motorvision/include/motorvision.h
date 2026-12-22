@@ -38,6 +38,7 @@
 #include "motorvision_hash.h"
 #include <stdbool.h>
 #include <stdint.h>
+#include <zephyr/device.h>
 
 //
 // Stream Skip Variable Externs
@@ -75,7 +76,7 @@ extern bool     MV_writeWhileStreaming;
 //                  MotorVision communication (e.g. APP_UART_0_INST).
 //
 //*****************************************************************************
-void MOTORVISION_init(void *uartInst);
+void MOTORVISION_init(const struct device *uartInst);
 
 //*****************************************************************************
 //

@@ -72,7 +72,13 @@
 
 #ifndef DLOG_6CH_F_H
 #define DLOG_6CH_F_H
-#include "device.h"
+#include <stdint.h>
+
+/* NOTE-MT: float32_t was previously provided by the SDK device.h. */
+#ifndef FLOAT32_T_DEFINED
+#define FLOAT32_T_DEFINED
+typedef float float32_t;
+#endif
 
 #define DLOG_CH_NUM     6
 #define DLOG_BUF_SIZE   512

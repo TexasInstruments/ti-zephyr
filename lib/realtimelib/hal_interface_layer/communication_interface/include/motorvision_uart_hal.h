@@ -54,7 +54,7 @@ extern "C" {
 #endif
 
 #include <stdint.h>
-#include "ti_sdk_dl_config.h"
+#include <zephyr/device.h>
 
 /**
  * \brief Initialize the MotorVision UART HAL with the given UART instance.
@@ -62,12 +62,9 @@ extern "C" {
  * Must be called before any transmit functions. Stores the UART instance
  * for use by all subsequent TX operations.
  *
- * \param[in] uartInst Opaque pointer to the UART peripheral registers.
- *                     Passed as void* to keep this header device-agnostic.
- *                     Cast to UART_Regs* internally in motorvision_uart_hal.c.
- *                     (e.g. APP_UART_0_INST from ti_sdk_dl_config.h)
+ * \param[in] uartDev Zephyr UART device.
  */
-void MV_Uart_Init(void *uartInst);
+void MV_Uart_Init(const struct device *uartDev);
 
 /**
  * \brief Transmit a byte array via UART (non-blocking).
@@ -90,7 +87,7 @@ int32_t MV_Uart_Transmit(const char *data, uint16_t length);
  * \brief Handle a UART RX interrupt for the MotorVision communication channel.
  *
  * Non-blocking ISR handler. Drains all bytes currently available in the RX
- * FIFO using DL_UART_isRXFIFOEmpty() / DL_UART_receiveData() without ever
+ * FIFO using uart_fifo_read() without ever
  * blocking. Bytes are accumulated in a module-level buffer across multiple
  * ISR invocations (the RX FIFO threshold is NOT_EMPTY, so the interrupt may
  * fire with fewer than EXPORT_RX_BUFFER_SIZE bytes present).
@@ -102,10 +99,10 @@ int32_t MV_Uart_Transmit(const char *data, uint16_t length);
  * communication stack logic is contained in the HAL/library layer and the
  * ISR body remains a single call.
  *
- * \param[in] uartInst Opaque pointer to the UART peripheral registers
+ * \param[in] uartDev Zephyr UART device
  *                     (e.g. SERIAL_DATA_PLOT_INST from ti_sdk_dl_config.h)
  */
-void MV_Uart_HandleRxInterrupt(void *uartInst);
+void MV_Uart_HandleRxInterrupt(const struct device *uartDev);
 
 #ifdef __cplusplus
 }

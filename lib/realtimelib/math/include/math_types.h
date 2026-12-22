@@ -95,7 +95,7 @@ extern "C" {
 #include "types.h"
 
 // Include TMU functions for hardware-accelerated math on ARM M33
-#include "fastrts_tmu.h"
+#include <mathlib/fastrts_tmu.h> /* NOTE-MT: was "fastrts_tmu.h"; header now lives in ti-zephyr/include/mathlib */
 
 //*****************************************************************************
 //

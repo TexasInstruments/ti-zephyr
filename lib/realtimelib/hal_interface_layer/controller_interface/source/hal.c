@@ -63,101 +63,82 @@ HAL_Handle HAL_init(void *pMemory, const size_t numBytes)
 
     return (handle);
 }
+/* NOTE-MT: the ISR is connected statically by the application (IRQ_CONNECT in isr.c, line + priority must be
+ * compile-time constants). Here the line is only enabled, once the rest of the system is initialised. */
 void HAL_enableCtrlInts(const HAL_INT_Config_t *handle)
 {
-    // // enable the ADC interrupts
-    NVIC_SetPriority(handle->intNVICNum, 0);
-
-    NVIC_EnableIRQ(handle->intNVICNum);
-
-    // return;
+    irq_enable(handle->irqNum);
 }  // end of HAL_enableCtrlInts() function
+
+/* NOTE-MT: the lock key is kept in a file-scope variable because the SDK API is an unpaired disable/enable. Not
+ * nestable; only used by main() around start-up. */
+static unsigned int halIrqKey;
 
 void HAL_disableGlobalInts()
 {
-    // enable global interrupts
-    __disable_irq();
-
-}  // end of HAL_enableGlobalInts() function
+    halIrqKey = irq_lock();
+}  // end of HAL_disableGlobalInts() function
 
 void HAL_enableGlobalInts()
 {
-    // enable global interrupts
-    __enable_irq();
-
+    irq_unlock(halIrqKey);
 }  // end of HAL_enableGlobalInts() function
 
 void HAL_setParams(HAL_Handle handle)
 {
-    //     // // disable global interrupts
-    /* Power-up adc converter core */
-    DL_ADC_powerUp(ADC0);
-    DL_ADC_powerUp(ADC1);
-    DL_ADC_powerUp(ADC2);
-
-    DL_Common_delayCycles(200U * 5000U); /* Internal Reference Mode */
-
-    DL_MCPWM_enableTBCLK();
-
-    // #ifdef _FLASH
-    //     //
-    //     // Copy time critical code and flash setup code to RAM. This includes the
-    //     // following functions: InitFlash();
-    //     //
-    //     // The RamfuncsLoadStart, RamfuncsLoadSize, and RamfuncsRunStart symbols
-    //     // are created by the linker. Refer to the device .cmd file.
-    //     //
-    //     memcpy(&runStart_ctrlfuncs, &loadStart_ctrlfuncs, (size_t)&loadSize_ctrlfuncs);
-    // #endif  // _FLASH
-
-    //     // Sets up the timers for CPU usage diagnostics
-    //     HAL_setupCPUUsageTimer(handle);
-
-    //     return;
+    /* TODO-MT: removed, handled by the Zephyr driver init and devicetree: ADC0/1/2 power-up (DL_ADC_powerUp) and the
+     * 1 ms reference settle delay (the hsadc driver does PWREN/ADCPWDNZ in its init) -- the adc nodes are still
+     * disabled in the overlay, see the NOTE-MT there. The RAM-function copy of the _FLASH build is not needed
+     * either: Zephyr's linker script copies __ramfunc to RAM at boot. */
+    ARG_UNUSED(handle);
 }  // end of HAL_setParams() function
 
 void HAL_SetupThreeShuntPWMConfig(const HAL_PWM_Config_t *handle)
 {
-    DL_MCPWM_setADCTriggerEventPrescale((MCPWM_Regs *)handle->pwmHandle, (DL_MCPWM_SOC_TYPE)handle->adcTrigPWMSource,
-                                        handle->numPWMTicksPerISRTick);
-
-    *handle->pwmDownCountTriggerSource = handle->gateDriverDelay;
+    /* TODO-MT: ADC start-of-conversion trigger generation is missing from the MCPWM driver and from the
+     * ti,am13e2-mcpwm binding (neither has any ETSEL/ETPS/CMPCS handling). The ADC current/voltage sampling and the
+     * control ISR are both started by this trigger, so it is required for the application to run at all.
+     *
+     * This is init-time configuration, so it belongs in devicetree + driver init rather than a runtime API. The
+     * original applied, once, to the MCPWM instance:
+     *   1. SOC-A trigger event prescale = handle->numPWMTicksPerISRTick (USER_M1_NUM_PWM_TICKS_PER_ISR_TICK): one SOC
+     *      pulse every N PWM periods, i.e. the control ISR rate. DL_MCPWM_setADCTriggerEventPrescale() on SOC type
+     *      handle->adcTrigPWMSource (DL_MCPWM_SOC_A).
+     *   2. SOC compare value CMPCS = handle->gateDriverDelay (DRV8323_GD_PROP_DELAY * USER_SYSTEM_FREQ_MHz), written
+     *      to the MCPWM CMPCS register. In the symmetric (up-down) counter this places the SOC on the
+     *      down-count so the current is sampled after the gate-driver propagation delay.
+     *
+     * Suggested binding properties on the MCPWM node: ti,soc-a-prescale, ti,soc-a-compare (in TB counts) and the
+     * trigger event source (compare on down-count). With that, handle->numPWMTicksPerISRTick and handle->gateDriverDelay
+     * become unused and can be removed from HAL_PWM_Config_t and system_config.c. */
+    ARG_UNUSED(handle);
 }
 
 void HAL_setupPWMs(const HAL_PWM_Config_t *handle)
 {
-    DL_XBAR_setInputXBAR((DL_XBAR_InputNum)handle->MotorStoptripInputXBARSource, DL_XBAR_DRIVE_LOW);
+    /* Removed as config handled by the MCPWM driver and devicetree: TBCTL counter mode (up-down, the `symmetric` DT
+     * property), TBPRD/TBPRDS (written by pwm_set_cycles() from handle->pwmPeriod in HAL_writePWMData()), and the
+     * STOP_FREEZE / UP_DOWN sequence around them, since the time base is only started when the first channel is
+     * enabled. */
 
-    /* Re-configure PWM */
-    /* Stop PWM counter before reconfiguration */
-    DL_MCPWM_setTimeBaseCounterMode((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_MODE_STOP_FREEZE);
-
-    // Configure time base period parameters
-    DL_MCPWM_setTimeBasePeriodActive((MCPWM_Regs *)handle->pwmHandle, handle->pwmPeriod);
-    DL_MCPWM_setTimeBasePeriodShadow((MCPWM_Regs *)handle->pwmHandle, handle->pwmPeriod);
-
-    /* Run PWM counter after reconfiguration */
-    DL_MCPWM_setTimeBaseCounterMode((MCPWM_Regs *)handle->pwmHandle, DL_MCPWM_COUNTER_MODE_UP_DOWN);
-
-    DL_XBAR_setInputXBAR((DL_XBAR_InputNum)handle->MotorStoptripInputXBARSource, DL_XBAR_DRIVE_HIGH);
+    /* TODO-MT: the original wrapped the reconfiguration in a motor-stop pulse: input XBAR channel
+     * INPUTXBAR1 (feeds TZ one-shot OST1) was driven constant LOW first
+     * (DL_XBAR_DRIVE_LOW) and constant HIGH last (DL_XBAR_DRIVE_HIGH). The first call guarantees that the outputs are
+     * tripped (latched in OST1) while the time base is reprogrammed; the second releases the XBAR input but the OST1
+     * latch stays set until HAL_enablePWM() clears it, so the power stage stays off after this function.
+     *
+     * Blocked by the same driver gap as HAL_enablePWM()/HAL_disablePWM() in hal.h: the xbar-in mux driver cannot
+     * produce a constant level (INPUTSELECT 0xFE/0xFF is rejected). Once it can, this is mux_control_set() LOW then
+     * HIGH, or just LOW if the DT initial state already is the released state. Until then no trip is generated here. */
+    ARG_UNUSED(handle);
     return;
 }
 
 void HAL_setupCPUUsageTimer(HAL_Handle handle)
 {
-    //     HAL_Obj  *obj = (HAL_Obj *)handle;
-
-    // use timer 2 for CPU usage diagnostics
-    // CPUTimer_setPreScaler(obj->timerHandle[2], 0);
-
-    // CPUTimer_setEmulationMode(obj->timerHandle[2],
-    //                          CPUTIMER_EMULATIONMODE_RUNFREE);
-
-    //     CPUTimer_setPeriod(obj->timerHandle[2], 0xFFFFFFFF);
-    //
-    //     CPUTimer_startTimer(obj->timerHandle[2]);
-
-    return;
+    /* TODO-MT: CPU-usage timer (free-running 32-bit down counter, period 0xFFFFFFFF) not ported. On Zephyr use the
+     * cycle counter (k_cycle_get_32()) in cpu_time.c instead; nothing to set up here. */
+    ARG_UNUSED(handle);
 }  // end of HAL_setupCPUUsageTimer() function
 
 void HAL_clearDataRAM(void *pMemory, uint32_t lengthMemory)

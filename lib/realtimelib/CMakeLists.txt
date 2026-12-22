@@ -43,9 +43,8 @@ target_include_directories(realtimelib
          utilities/cpu_time/include
          utilities/motorvision/include)
 
-# math_types.h pulls in fastrts_tmu.h; linking carries its include path and
-# the CDE -march option to the sources here and to the application.
-zephyr_library_link_libraries(fastrts)
+# NOTE-MT: math_types.h pulls in <mathlib/fastrts_tmu.h>, found through the global include/ dir; the cdecp0 CPU feature comes
+# from CONFIG_ARMV8_M_CDE_CP0 (selected by the SoC), so no separate fastrts target is needed.
 
 zephyr_library_sources(
   control/dclink_ss/source/dclink_ss.c
@@ -77,18 +76,19 @@ zephyr_library_sources(
 
 # observers/flux_obs/source/flux_obs.c is left out: FLUX_OBS_Obj is only
 # defined in observers/flux_obs/private, which is not part of this tree.
+# NOTE-MT: observers/est_lib/source/user.c is intentionally not built: it needs a user.h that does not exist anywhere
+# in the SDK, and no SDK CMake target compiles it (legacy C2000 FAST code).
 # Likewise the dead_time_comp, ti_tune, ipd and flux_obs prebuilt archives
 # are not shipped, so those modules are header-only here.
 
 # These sources include headers the application must supply (hal.h-style
 # ports): hal_foc_interface.h and Platform_Types.h (ipd), mtr_config.h
-# (mtpa, vsf), user.h (est_lib), device.h (dlog_*), motor_common.h and
+# (mtpa, vsf), device.h (dlog_*), motor_common.h and
 # motorvision_uart_hal.h (motorvision).
 zephyr_library_sources_ifdef(CONFIG_REALTIMELIB_APP_PORT
   control/ipd/source/ipd.c
   control/mtpa/source/mtpa.c
   control/vsf/source/vsf.c
-  observers/est_lib/source/user.c
   utilities/datalog/source/dlog_2ch_f.c
   utilities/datalog/source/dlog_4ch_f.c
   utilities/datalog/source/dlog_6ch_f.c

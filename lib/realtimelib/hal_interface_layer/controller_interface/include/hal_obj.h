@@ -54,8 +54,8 @@ extern "C" {
 #endif
 
 /* modules */
+#include <zephyr/device.h>
 #include "hal_data.h"
-#include "soc.h"
 
 /**
  * \brief Maximum DAC value (12-bit resolution)
@@ -127,9 +127,11 @@ typedef enum
  */
 typedef struct _HAL_INT_Config_t_
 {
-    uint32_t      intPeripheralBase; /**< \brief Peripheral base address for interrupt */
-    ADC_IntNumber intPeripheralNum;  /**< \brief Peripheral interrupt number */
-    IRQn_Type     intNVICNum;        /**< \brief NVIC interrupt number */
+    /* NOTE-MT: the ADC base/INT-number pair used by the SDK to clear the ADC interrupt flag is gone, there is no
+     * driver API for it yet (see HAL_ackMtrADCInt() in hal.h). Only the IRQ line that is enabled by
+     * HAL_enableCtrlInts() remains. The ISR itself is connected statically with IRQ_CONNECT() in the application
+     * (isr.c), because the line number and priority must be compile-time constants there. */
+    uint32_t irqNum; /**< \brief Zephyr IRQ line of the control interrupt (ADC0 INT1), from DT_IRQN() */
 } HAL_INT_Config_t;
 
 /**
@@ -140,31 +142,13 @@ typedef struct _HAL_INT_Config_t_
  */
 typedef struct _HAL_PWM_Config_t_
 {
-    uint32_t pwmHandle;                    /**< \brief PWM peripheral handle */
-    uint32_t pwmTrigHandle;                /**< \brief PWM trigger handle for single shunt */
-    uint16_t pwmPeriod;                    /**< \brief PWM period value */
-    uint16_t numPWMTicksPerISRTick;        /**< \brief PWM ticks per ISR tick */
-    uint16_t MotorStoptripInputXBARSource; /**< \brief Motor stop trip XBAR source */
-    uint32_t overCurrentTZSouce;           /**< \brief Over-current trip zone source */
-    uint32_t GateDriverFaultTZSource;      /**< \brief Gate driver fault trip zone source */
-    uint32_t MotorStopTZSource;            /**< \brief Motor stop trip zone source */
-
-    /* Triggers for Three Shunt */
-    uint16_t adcTrigPWMSource; /**< \brief ADC trigger PWM source */
-
-    /* Triggers for Single Shunt */
-    uint16_t adcTrigPWMUpCountASource;   /**< \brief ADC trigger up-count A source */
-    uint16_t adcTrigPWMUpCountBSource;   /**< \brief ADC trigger up-count B source */
-    uint16_t adcTrigPWMDownCountASource; /**< \brief ADC trigger down-count A source */
-    uint16_t adcTrigPWMDownCountBSource; /**< \brief ADC trigger down-count B source */
-
-    /* Trigger registers for Single Shunt support */
-    volatile uint32_t *pwmDownCountTriggerSource;  /**< \brief Down-count trigger register */
-    volatile uint32_t *pwmUpCountTriggerSourceA;   /**< \brief Up-count trigger A register */
-    volatile uint32_t *pwmUpCountTriggerSourceB;   /**< \brief Up-count trigger B register */
-    volatile uint32_t *pwmDownCountTriggerSourceA; /**< \brief Down-count trigger A register */
-    volatile uint32_t *pwmDownCountTriggerSourceB; /**< \brief Down-count trigger B register */
-    volatile uint16_t  gateDriverDelay;
+    const struct device *pwmDev;      /**< \brief Zephyr MCPWM device, resolved via DEVICE_DT_GET() */
+    uint16_t pwmPeriod;               /**< \brief PWM period value */
+    uint16_t numPWMTicksPerISRTick;   /**< \brief PWM ticks per ISR tick */
+    uint32_t overCurrentTZSouce;      /**< \brief Over-current trip zone flag, TI_MCPWM_TZ_FLAG_OST(n) */
+    uint32_t GateDriverFaultTZSource; /**< \brief Gate driver fault trip zone flag, TI_MCPWM_TZ_FLAG_OST(n) */
+    uint32_t MotorStopTZSource;       /**< \brief Motor stop trip zone flag, TI_MCPWM_TZ_FLAG_OST(n) */
+    volatile uint16_t gateDriverDelay;
 } HAL_PWM_Config_t;
 
 /**
@@ -172,7 +156,9 @@ typedef struct _HAL_PWM_Config_t_
  */
 typedef struct _HAL_ECAP_Config_t_
 {
-    uint32_t    base;      /**< \brief ECAP base address */
+    /* TODO-MT: there is no ECAP devicetree node or driver. The IPD pulse measurement needs one: capture-event
+     * timestamp (event 1 = rising edge of OUTPUTXBAR5 / PA11), start/stop/reset of the counter. Until then this
+     * struct carries no handle. */
     ECAP_Events highEvent; /**< \brief High event capture for IPD pulse */
 } HAL_ECAP_Config_t;
 
@@ -181,7 +167,7 @@ typedef struct _HAL_ECAP_Config_t_
  */
 typedef struct _HAL_3S_CMP_Config_t_
 {
-    uint32_t    cmpssHandle[3]; /**< \brief Comparator handles for 3 phases */
+    const struct device *cmpDev[3]; /**< \brief Zephyr comparator devices (ti,am13-cmpss-comparator) per phase */
     COMP_Type_e compType[3];    /**< \brief Comparator types for 3 phases */
 } HAL_3S_CMP_Config_t;
 
@@ -200,8 +186,9 @@ typedef struct _HAL_3S_CMP_Config_t_
 #define HAL_COMP_DAC_SWEEP_HIGH_COUNTS (4095)
 /** \brief DAC midpoint fallback value, raw 12-bit counts */
 #define HAL_COMP_DAC_SWEEP_MID_COUNTS  (2047U)
-/** \brief Comparator settle time in CPU cycles (2 ms at 200 MHz) */
-#define HAL_COMP_DAC_SETTLE_CYCLES     (400000U)
+    /* TODO-MT: recheck this claim, based on the peripheral clock if this holds true*/
+/** \brief Comparator settle time in microseconds (was 400000 CPU cycles = 2 ms at 200 MHz) */
+#define HAL_COMP_DAC_SETTLE_US         (2000U)
 
 /**
  * \brief Three-shunt comparator DAC offset calibration context
@@ -223,7 +210,11 @@ typedef struct
  */
 typedef struct _HAL_ADC_Result_Config_t_
 {
-    uint32_t      adcResultBase; /**< \brief ADC result register base address */
+    /* TODO-MT: no ADC runtime API that returns a single SOC result from ISR context. The Zephyr adc API is
+     * blocking/sequence based (adc_read), the control loop needs "read result register of SOC n" in a few cycles.
+     * adcResultBase is therefore a raw result-block address (DT "result" reg of adc0/1/2) and socNum the SOC
+     * index; both are currently unused. See HAL_ControllerReadMtrCurrentAdcData() in hal.h. */
+    uint32_t      adcResultBase; /**< \brief ADC result register block base address (placeholder) */
     ADC_SOCNumber socNum;        /**< \brief Start-of-conversion number */
 } HAL_ADC_Result_Config_t;
 

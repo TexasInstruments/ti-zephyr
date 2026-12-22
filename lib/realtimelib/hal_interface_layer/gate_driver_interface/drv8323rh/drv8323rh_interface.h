@@ -49,7 +49,8 @@ extern "C" {
 
 #ifdef BSXL8323RH_REVB
 
-#include "stdint.h"
+#include <stdint.h>
+#include <zephyr/drivers/gpio.h>
 
 // *****************************************************************************
 // the defines
@@ -135,15 +136,12 @@ extern "C" {
 /**
  * \brief HAL Gate Driver object for DRV8323RH
  *
- * Contains GPIO configuration for gate driver calibration and enable pins.
+ * Contains the devicetree GPIO specs for the gate driver calibration and enable pins.
  */
 typedef struct HAL_DRV8323_Obj
 {
-    uint32_t gateCalGPIO;     //!< GPIO port base address for calibration pin
-    uint32_t gateCalGPIONum;  //!< GPIO pin number for calibration
-
-    uint32_t gateEnableGPIO;     //!< GPIO port base address for enable pin
-    uint32_t gateEnableGPIONum;  //!< GPIO pin number for enable
+    struct gpio_dt_spec gateCal;     //!< Calibration pin (CAL), active level starts DRV8323 amplifier calibration
+    struct gpio_dt_spec gateEnable;  //!< Gate enable pin (ENABLE), active level enables the DRV8323 gate drivers
 
 } HAL_DRV8323_Obj;
 

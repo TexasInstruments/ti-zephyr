@@ -33,24 +33,30 @@
 #ifdef BSXL8323RH_REVB
 #include "drv8323rh_interface.h"
 #include "hal_gate_driver.h"
+#include "hal.h"
 
 // HAL_setupGate & HAL_enableDRV
 
 void HAL_DRV8323_Init(void const *handle)
 {
+    /* NOTE-MT: nothing to do at run time. The gate-enable, gate-cal, mode, gain, nFAULT and fault-output pads are
+     * configured at boot by the gpio-hog nodes in boards/lp_am13e230.overlay. Do not configure them here instead:
+     * main() calls HAL_enableDRV8323() (via initMotor1CtrlParameters) BEFORE HAL_DRV8323_Init() (via
+     * initMotorControlSystem), so re-configuring the enable pin here would override the level that was just set. */
+    ARG_UNUSED(handle);
 }
 
 // HAL_setupGate() function
 
 void HAL_enableDRV8323(void const *handle)
 {
-    HAL_DRV8323_Obj *obj = (HAL_DRV8323_Obj *)handle;
+    const HAL_DRV8323_Obj *obj = (const HAL_DRV8323_Obj *)handle;
     // Set EN_GATE to high for enabling the DRV
 
-    HAL_setGPIOHigh(obj->gateEnableGPIO, obj->gateEnableGPIONum);
+    HAL_setGPIOHigh(&obj->gateEnable);
 
     // disable calibrate mode
-    HAL_setGPIOLow(obj->gateCalGPIO, obj->gateCalGPIONum);
+    HAL_setGPIOLow(&obj->gateCal);
 
     return;
 }  // HAL_setupGate() function

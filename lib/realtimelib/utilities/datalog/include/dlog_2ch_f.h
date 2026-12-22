@@ -73,7 +73,13 @@
 #ifndef DLOG_2CH_F_H
 #define DLOG_2CH_F_H
 
-#include "device.h"
+#include <stdint.h>
+
+/* NOTE-MT: float32_t was previously provided by the SDK device.h. */
+#ifndef FLOAT32_T_DEFINED
+#define FLOAT32_T_DEFINED
+typedef float float32_t;
+#endif
 
 //*********** Structure Definition ********//
 typedef struct

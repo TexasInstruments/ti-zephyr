@@ -28,7 +28,7 @@ static volatile uint32_t rxPacketCount = 0;
 /*                          Function Definitions                              */
 /* ========================================================================== */
 
-void EXPORT_init(void* uartInst)
+void EXPORT_init(const struct device *uartInst)
 {
     /* Initialize the UART HAL with the injected instance */
     MV_Uart_Init(uartInst);

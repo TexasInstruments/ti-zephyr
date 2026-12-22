@@ -48,8 +48,11 @@ extern "C" {
 #endif
 
 #include "math_types.h"
-#include "Platform_Types.h"
-#include "ti_sdk_dl_config.h"
+#include <stdint.h>
+#include <stdbool.h>
+#include <zephyr/kernel.h>
+#include <zephyr/drivers/dac.h>
+#include <zephyr/drivers/uart.h>
 #include <string.h>
 
 /**
@@ -87,19 +90,19 @@ typedef struct
 typedef struct
 {
     /**
-     * \brief Pointer to DAC peripheral instance
+     * \brief Zephyr DAC device used for the oscilloscope debug output
      *
      * Used for DAC output register access
      */
-    uint32_t dacInst;
+    const struct device *dacDev;
 
     /**
      * \brief UART peripheral instance for serial plot transmission
      *
-     * Cast of UART_Regs* — set from systemVars.commUartInst in initDACOutputs().
+     * Zephyr UART device, set from systemVars.commUartInst in initDACOutputs().
      * Used by HAL_updateSerialPlot() to transmit debug data to the host.
      */
-    uint32_t uartInst;
+    const struct device *uartDev;
 
     /**
      * \brief DAC Channel 1 control structure
@@ -148,19 +151,17 @@ typedef struct
 /** @} */
 
 /* Writes bytes to UART in non-blocking mode, returns when FIFO is full */
-static inline void SCI_writeBytesNonBlocking(DL_UNICOMM_Inst_Regs *base, uint8_t *data, uint16_t *idx, uint16_t len)
+static inline void SCI_writeBytesNonBlocking(const struct device *uartDev, uint8_t *data, uint16_t *idx, uint16_t len)
 {
-    while (*idx < len)
+    /* NOTE-MT: uart_fifo_fill() needs CONFIG_UART_INTERRUPT_DRIVEN and returns how many bytes fit in the TX FIFO, which
+     * keeps the original "send what fits, finish next ISR tick" behaviour. */
+    if ((uartDev != NULL) && (*idx < len))
     {
-        if (!DL_UART_isTXFIFOFull(base))
+        int sent = uart_fifo_fill(uartDev, &data[*idx], (int)(len - *idx));
+
+        if (sent > 0)
         {
-            /* Only lower 8 bits are sent */
-            DL_UART_transmitData(base, data[*idx]);
-            (*idx)++;
-        }
-        else
-        {
-            break; /* no room; finish next ISR tick */
+            *idx += (uint16_t)sent;
         }
     }
 }
@@ -199,8 +200,7 @@ static inline void HAL_updateSerialPlot(HAL_DebugConfig_t *config)
             *config->pIdx                 = 0U;
         }
 
-        SCI_writeBytesNonBlocking((DL_UNICOMM_Inst_Regs *)config->uartInst, config->pSerialPlotBuffer, config->pIdx,
-                                  10U);
+        SCI_writeBytesNonBlocking(config->uartDev, config->pSerialPlotBuffer, config->pIdx, 10U);
         plotCount = 0U;
     }
     else
@@ -242,12 +242,15 @@ static inline void HAL_updateDACOutputs(HAL_DebugConfig_t *config)
         }
         if ((config->pDacCtrl1->dacData < 4095U) && (config->pDacCtrl1->dacData > 0U))
         {
-            DL_CMPSSLITE_setDACValueLow((CMPSS_LITE_Regs *)config->dacInst, config->pDacCtrl1->dacData);
+            if (config->dacDev != NULL)
+            {
+                (void)dac_write_value(config->dacDev, 0U, config->pDacCtrl1->dacData);
+            }
         }
     }
 
     /* DAC Channel 2 */
-    if (config->pDacCtrl2->dacEn == TRUE)
+    if (config->pDacCtrl2->dacEn == 1U)
     {
         /* Read volatile values into locals first to avoid Pa082 */
         dacOutVal     = *config->pDacCtrl2->pDacOutAddr;
@@ -261,8 +264,8 @@ static inline void HAL_updateDACOutputs(HAL_DebugConfig_t *config)
         {
             config->pDacCtrl2->dacData = (uint32_t)(dacOutVal * scalingFactor);
         }
-        /* TODO: Syscfg Dependency - Uncomment when DAC2 is configured in SysConfig */
-        /* DL_CMPSSLITE_setDACValueLow(FOC_DAC_OUT_INST, config->pDacCtrl2->dacData); */
+        /* TODO-MT: DAC channel 2 was never configured in the SDK solution either (SysConfig dependency). When a
+         * second DAC channel exists in DT, write pDacCtrl2->dacData to it here with dac_write_value(). */
     }
 }
 

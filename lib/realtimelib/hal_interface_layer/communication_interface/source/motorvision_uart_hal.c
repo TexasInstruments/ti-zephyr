@@ -41,6 +41,7 @@
  * delegates all communication stack logic to MV_Uart_HandleRxInterrupt().
  */
 
+#include <zephyr/drivers/uart.h>
 #include "motorvision_uart_hal.h"
 #include "export.h"
 
@@ -51,9 +52,8 @@
 /* Context struct -- all module-level state in one place (compliance rule 10). */
 typedef struct
 {
-    /* UART instance set by MV_Uart_Init() -- stored as void* to match the
-     * device-agnostic header; cast to UART_Regs* at point of use. */
-    void *UartInst;
+    /* Zephyr UART device set by MV_Uart_Init(). */
+    const struct device *UartDev;
 
     /* Accumulation buffer for incoming MotorVision RX packets.
      * Bytes are collected across multiple ISR invocations (one byte per
@@ -71,72 +71,69 @@ static MV_Uart_ContextType MV_Uart_Ctx = {NULL, {0U}, 0U};
 /*                          Function Definitions                              */
 /* ========================================================================== */
 
-void MV_Uart_Init(void *uartInst)
+/* NOTE-MT: Zephyr has no per-instance ISR symbol like SERIAL_DATA_PLOT_INT_Handler. Interrupt-driven UART needs
+ * CONFIG_UART_INTERRUPT_DRIVEN=y and the callback registered here. The RX interrupt is on FIFO-not-empty.
+ * TODO-MT: MotorVision needs 7,812,500 baud on a UART with its own pins; the board console already uses unicomm4
+ * (PA0/PA1, 115200). Needs a second UART node in the overlay (or the console moved) and a driver able to hit
+ * that baud rate. */
+static void MV_Uart_IsrCallback(const struct device *dev, void *userData)
 {
-    MV_Uart_Ctx.UartInst = uartInst;
+    ARG_UNUSED(userData);
+    MV_Uart_HandleRxInterrupt(dev);
+}
+
+void MV_Uart_Init(const struct device *uartDev)
+{
+    MV_Uart_Ctx.UartDev = uartDev;
+
+    if (uartDev != NULL)
+    {
+        uart_irq_callback_user_data_set(uartDev, MV_Uart_IsrCallback, NULL);
+        uart_irq_rx_enable(uartDev);
+    }
 }
 
 int32_t MV_Uart_Transmit(const char *data, uint16_t length)
 {
-    DL_UNICOMM_Inst_Regs *uartPtr;
-    uint16_t              i;
-    int32_t               retVal = 0;
+    int32_t retVal = 0;
 
-    if (MV_Uart_Ctx.UartInst == NULL)
+    if (MV_Uart_Ctx.UartDev == NULL)
     {
         retVal = -1;
     }
     else
     {
-        uartPtr = (DL_UNICOMM_Inst_Regs *)MV_Uart_Ctx.UartInst;
+        /* Non-blocking: uart_fifo_fill() copies only what fits in the TX FIFO */
+        int sent = uart_fifo_fill(MV_Uart_Ctx.UartDev, (const uint8_t *)data, (int)length);
 
-        for (i = 0U; i < length; i++)
+        if (sent < (int)length)
         {
-            if (DL_UART_isTXFIFOFull(uartPtr))
-            {
-                /* TX FIFO full -- non-blocking: report error without spinning */
-                retVal = -2;
-                break;
-            }
-            else
-            {
-                DL_UART_transmitData(uartPtr, (uint8_t)data[i]);
-            }
+            retVal = -2; /* TX FIFO full */
         }
     }
 
     return retVal;
 }
 
-void MV_Uart_HandleRxInterrupt(void *uartInst)
+void MV_Uart_HandleRxInterrupt(const struct device *uartDev)
 {
-    DL_UNICOMM_Inst_Regs *uartPtr = (DL_UNICOMM_Inst_Regs *)uartInst;
-    uint32_t              uartStatus;
+    uint8_t byte;
 
-    uartStatus = DL_UART_getPendingInterrupt(uartPtr);
+    uart_irq_update(uartDev);
 
-    if ((uartStatus & DL_UART_IIDX_RX) != 0U)
+    if (uart_irq_rx_ready(uartDev) != 0)
     {
-        /* Drain all bytes currently available in the RX FIFO without blocking.
-         * The RX interrupt threshold is NOT_EMPTY, so this ISR may fire with
-         * fewer than EXPORT_RX_BUFFER_SIZE bytes present. Bytes are accumulated
-         * in MV_Uart_Ctx.RxBuffer across multiple ISR invocations.
-         * EXPORT_rxCallback() is only dispatched once a complete packet has
-         * been assembled. */
-        while (!DL_UART_isRXFIFOEmpty(uartPtr))
+        /* Drain the RX FIFO; bytes accumulate across ISR invocations until a full packet is assembled. */
+        while (uart_fifo_read(uartDev, &byte, 1) == 1)
         {
-            MV_Uart_Ctx.RxBuffer[MV_Uart_Ctx.RxIndex] = (uint16_t)DL_UART_receiveData(uartPtr);
+            MV_Uart_Ctx.RxBuffer[MV_Uart_Ctx.RxIndex] = (uint16_t)byte;
             MV_Uart_Ctx.RxIndex++;
 
             if (MV_Uart_Ctx.RxIndex >= EXPORT_RX_BUFFER_SIZE)
             {
-                /* Complete packet received -- dispatch and reset accumulator */
                 EXPORT_rxCallback(MV_Uart_Ctx.RxBuffer, EXPORT_RX_BUFFER_SIZE);
                 MV_Uart_Ctx.RxIndex = 0U;
             }
         }
-
-        /* Clear RX interrupt status */
-        DL_UART_clearInterruptStatus(uartPtr, DL_UART_INTERRUPT_RX);
     }
 }

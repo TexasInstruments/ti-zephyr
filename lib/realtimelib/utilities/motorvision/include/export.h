@@ -13,6 +13,7 @@
 #define EXPORT_H
 
 #include <stdint.h>
+#include <zephyr/device.h>
 #include <stdbool.h>
 
 /* ========================================================================== */
@@ -36,7 +37,7 @@
  *                 Cast to UART_Regs* by the solution-layer motorvision_uart_hal.c.
  *                 (e.g. APP_UART_0_INST from ti_sdk_dl_config.h)
  */
-void EXPORT_init(void* uartInst);
+void EXPORT_init(const struct device *uartInst);
 
 /**
  * @brief Transmit a single character via UART (blocking at application layer).

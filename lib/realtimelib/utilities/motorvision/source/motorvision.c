@@ -210,7 +210,7 @@ static void MOTORVISION_resetStates(void)
 // Motor Vision Initialization function
 //
 //*****************************************************************************
-void MOTORVISION_init(void* uartInst)
+void MOTORVISION_init(const struct device *uartInst)
 {
     EXPORT_init(uartInst);
     MOTORVISION_resetStates();

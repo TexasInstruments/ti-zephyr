@@ -9,7 +9,46 @@
 #define MOTOR_THREE_SHUNT
 #endif
 
+#include <zephyr/kernel.h>
+#include <zephyr/drivers/comparator.h>
 #include "hal_foc_interface.h"
+
+/* NOTE-MT: the SDK read the CMPSS "filter output" bit (DL_CMPSSLITE_getStatus() & STS_HI_FILOUT / STS_LO_FILOUT) in
+ * the offset calibration. The Zephyr comparator API only exposes comparator_get_output() (0/1), which for the
+ * configured ti,ctrip-source = "filter" is the closest equivalent. 
+ * TODO-MT: confirm in the driver that get_output returns the digital-filter output and not the raw comparator output; 
+ * if it is raw, the calibration sweep sees noise, and a driver API returning the filter output is needed. */
+static inline uint16_t HAL_3S_getCompStatus(const struct device *cmpDev)
+{
+    int out = comparator_get_output(cmpDev);
+
+    return (out > 0) ? 1U : 0U;
+}
+
+/* Writes the DAC of the selected comparator type, see TODO-MT of HAL_Set_PhHighCompVal() in hal.h */
+static inline void HAL_3S_setCompDac(const struct device *cmpDev, COMP_Type_e type, uint16_t value)
+{
+    if (type == COMP_HIGH)
+    {
+        HAL_Set_PhHighCompVal(cmpDev, value);
+    }
+    else
+    {
+        HAL_Set_PhLowCompVal(cmpDev, value);
+    }
+}
+
+static inline void HAL_3S_clearCompLatch(const struct device *cmpDev, COMP_Type_e type)
+{
+    if (type == COMP_HIGH)
+    {
+        HAL_clear_CMPHigh_FaultStatus(cmpDev);
+    }
+    else
+    {
+        HAL_clear_CMPLow_FaultStatus(cmpDev);
+    }
+}
 
 static inline void HAL_3S_ClearCompStatus(const HAL_3S_CMP_Config_t *cmpCfg)
 {
@@ -18,11 +57,11 @@ static inline void HAL_3S_ClearCompStatus(const HAL_3S_CMP_Config_t *cmpCfg)
     {
         if (cmpCfg->compType[index] == COMP_HIGH)
         {
-            HAL_clear_CMPHigh_FaultStatus(cmpCfg->cmpssHandle[index]);
+            HAL_clear_CMPHigh_FaultStatus(cmpCfg->cmpDev[index]);
         }
         else
         {
-            HAL_clear_CMPLow_FaultStatus(cmpCfg->cmpssHandle[index]);
+            HAL_clear_CMPLow_FaultStatus(cmpCfg->cmpDev[index]);
         }
     }
 }
@@ -55,11 +94,11 @@ static inline void HAL_3S_setCompIlimConfig(float32_t currentLimit, const HAL_FO
 
         if (configHandle->cmpCfg.compType[index] == COMP_HIGH)
         {
-            HAL_Set_PhHighCompVal(configHandle->cmpCfg.cmpssHandle[index], (uint16_t)cmpValue);
+            HAL_Set_PhHighCompVal(configHandle->cmpCfg.cmpDev[index], (uint16_t)cmpValue);
         }
         else
         {
-            HAL_Set_PhLowCompVal(configHandle->cmpCfg.cmpssHandle[index], (uint16_t)cmpValue);
+            HAL_Set_PhLowCompVal(configHandle->cmpCfg.cmpDev[index], (uint16_t)cmpValue);
         }
     }
 }
@@ -274,42 +313,22 @@ void HAL_3S_CompOffsetCalInit(const HAL_FOC_Config_t *configHandle, HAL_FOC_Data
 
     for (; index <= 2U; index++)
     {
+        const struct device *cmpDev = configHandle->cmpCfg.cmpDev[index];
+        COMP_Type_e          type   = configHandle->cmpCfg.compType[index];
+
         /* Set DAC to sweep start value */
-        if (configHandle->cmpCfg.compType[index] == COMP_HIGH)
-        {
-            DL_CMPSSLITE_setDACValueHigh((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index],
-                                         HAL_COMP_DAC_SWEEP_LOW_COUNTS);
-        }
-        else
-        {
-            DL_CMPSSLITE_setDACValueLow((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index],
-                                        HAL_COMP_DAC_SWEEP_LOW_COUNTS);
-        }
+        HAL_3S_setCompDac(cmpDev, type, HAL_COMP_DAC_SWEEP_LOW_COUNTS);
 
         /* Clear filter latch so status reflects the new DAC value */
-        if (configHandle->cmpCfg.compType[index] == COMP_HIGH)
-        {
-            DL_CMPSSLITE_clearFilterLatchHigh((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index]);
-        }
-        else
-        {
-            DL_CMPSSLITE_clearFilterLatchLow((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index]);
-        }
+        HAL_3S_clearCompLatch(cmpDev, type);
 
         /* Wait for comparator to settle at the start DAC value */
-        DL_Common_delayCycles(HAL_COMP_DAC_SETTLE_CYCLES);
+        k_busy_wait(HAL_COMP_DAC_SETTLE_US);
 
         /* Capture initial filter-output status */
-        initStatus = DL_CMPSSLITE_getStatus((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index]);
+        initStatus = HAL_3S_getCompStatus(cmpDev);
 
-        if (configHandle->cmpCfg.compType[index] == COMP_HIGH)
-        {
-            HAL_3S_CompCalCtx.InitStatus[index] = (uint16_t)(initStatus & (uint16_t)DL_CMPSSLITE_STS_HI_FILOUT);
-        }
-        else
-        {
-            HAL_3S_CompCalCtx.InitStatus[index] = (uint16_t)(initStatus & (uint16_t)DL_CMPSSLITE_STS_LO_FILOUT);
-        }
+        HAL_3S_CompCalCtx.InitStatus[index] = initStatus;
 
         HAL_3S_CompCalCtx.DacVal[index] = HAL_COMP_DAC_SWEEP_LOW_COUNTS;
         HAL_3S_CompCalCtx.Lo[index]     = HAL_COMP_DAC_SWEEP_LOW_COUNTS;
@@ -325,7 +344,6 @@ uint8_t HAL_3S_CompOffsetCalStep(const HAL_FOC_Config_t *configHandle, HAL_FOC_D
 {
     uint8_t  index        = 0U;
     uint8_t  allDone      = 1U;
-    uint16_t curStatus    = 0U;
     uint16_t maskedStatus = 0U;
     uint8_t  retVal       = 0U;
 
@@ -347,30 +365,13 @@ uint8_t HAL_3S_CompOffsetCalStep(const HAL_FOC_Config_t *configHandle, HAL_FOC_D
             HAL_3S_CompCalCtx.DacVal[index] =
                 (uint16_t)((HAL_3S_CompCalCtx.Lo[index] + HAL_3S_CompCalCtx.Hi[index]) / 2U);
 
-            if (configHandle->cmpCfg.compType[index] == COMP_HIGH)
-            {
-                DL_CMPSSLITE_setDACValueHigh((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index],
-                                             HAL_3S_CompCalCtx.DacVal[index]);
-            }
-            else
-            {
-                DL_CMPSSLITE_setDACValueLow((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index],
-                                            HAL_3S_CompCalCtx.DacVal[index]);
-            }
+            HAL_3S_setCompDac(configHandle->cmpCfg.cmpDev[index], configHandle->cmpCfg.compType[index],
+                              HAL_3S_CompCalCtx.DacVal[index]);
 
             /* Wait 2 ms for comparator to settle at the new DAC value */
-            DL_Common_delayCycles(HAL_COMP_DAC_SETTLE_CYCLES);
+            k_busy_wait(HAL_COMP_DAC_SETTLE_US);
 
-            curStatus = DL_CMPSSLITE_getStatus((CMPSS_LITE_Regs *)configHandle->cmpCfg.cmpssHandle[index]);
-
-            if (configHandle->cmpCfg.compType[index] == COMP_HIGH)
-            {
-                maskedStatus = (uint16_t)(curStatus & (uint16_t)DL_CMPSSLITE_STS_HI_FILOUT);
-            }
-            else
-            {
-                maskedStatus = (uint16_t)(curStatus & (uint16_t)DL_CMPSSLITE_STS_LO_FILOUT);
-            }
+            maskedStatus = HAL_3S_getCompStatus(configHandle->cmpCfg.cmpDev[index]);
 
             if (maskedStatus == HAL_3S_CompCalCtx.InitStatus[index])
             {

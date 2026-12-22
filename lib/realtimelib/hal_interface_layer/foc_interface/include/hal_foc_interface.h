@@ -150,8 +150,8 @@ typedef struct _HAL_FOC_Config_t
     /** \brief ECAP configuration used to measure IPD injection pulse width */
     const HAL_ECAP_Config_t ecapIPDConfig;
 
-    /** \brief DAC instance index used for comparator threshold debug output */
-    uint32_t dacInst;
+    /** \brief Zephyr DAC device used for comparator threshold debug output (DT: dac0, CMPSS2 DACL) */
+    const struct device *dacDev;
 } HAL_FOC_Config_t;
 
 //! \brief Handle to HAL FOC Configuration

@@ -70,7 +70,8 @@
 #include "ipd_lib.h"
 #include "hal_foc_interface.h"
 #include <string.h>
-#include "Platform_Types.h"
+#include <stdint.h>
+#include <stdbool.h>
 
 static void ipdClearTimes(IPD_Obj *);
 
