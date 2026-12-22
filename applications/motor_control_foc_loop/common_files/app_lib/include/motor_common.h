@@ -48,15 +48,15 @@ extern "C" {
 #endif
 
 // Platform types for boolean and standard types (TRUE/FALSE definitions)
-#include "Platform_Types.h"
-
-#include "dl_common.h"
+#include <stdint.h>
+#include <stdbool.h>
+#include <zephyr/toolchain.h>
 
 /*
  * Motor Control RAM Function Placement Macro
  *
- * TI ARM Clang / GCC: uses RAMFUNC from dl_common.h which places functions in
- * the .TI.ramfunc section (RAM_C) via BINIT copy at startup.
+ * NOTE-MT: Zephyr/GCC uses __ramfunc (zephyr/toolchain/gcc.h). It places the function in the .ramfunc section,
+ * which the Zephyr linker script copies to RAM at boot, but only when CONFIG_XIP=y; otherwise it expands to nothing.
  *
  * IAR: expands to nothing (flash execution). IAR's __ramfunc enforces a
  * transitive call restriction that is impractical for the motor control ISR
@@ -69,7 +69,7 @@ extern "C" {
 #if defined(__IAR_SYSTEMS_ICC__)
 #define MOTOR_CTRL_RAMFUNC
 #else
-#define MOTOR_CTRL_RAMFUNC RAMFUNC
+#define MOTOR_CTRL_RAMFUNC __ramfunc
 #endif
 
 // ARM M33 math library with TMU support

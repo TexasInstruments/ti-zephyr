@@ -67,6 +67,10 @@ extern "C" {
  * \name System Configuration
  * @{
  */
+/* NOTE-MT: CPUCLK_FREQ_HZ used to come from SysConfig (ti_sdk_dl_config.h). Now from the Zephyr clock config. */
+#ifndef CPUCLK_FREQ_HZ
+#define CPUCLK_FREQ_HZ CONFIG_SYS_CLOCK_HW_CYCLES_PER_SEC
+#endif
 #define USER_SYSTEM_FREQ_MHz (float32_t)(CPUCLK_FREQ_HZ / 1000000)  //!< System clock frequency in MHz
 /** @} */
 

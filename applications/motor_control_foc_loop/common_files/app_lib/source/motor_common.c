@@ -46,6 +46,7 @@
 
 #include "motor_common.h"
 #include "ti_tune.h"
+#include <zephyr/irq.h>
 #include "hal.h"
 #include "hal_communication.h"
 
@@ -110,6 +111,7 @@ void stopMotorControl(MOTOR_Handle handle)
 // Sets up control parameters for restarting motor
 void restartMotorControl(MOTOR_Handle handle)
 {
+    unsigned int irqKey;
     MOTOR_Vars_t *obj = (MOTOR_Vars_t *)handle;
 
     USER_Params *objUser = (USER_Params *)(handle->userParamsHandle);
@@ -131,14 +133,14 @@ void restartMotorControl(MOTOR_Handle handle)
 
             // #TAG_FAST_OBS_START#
             // disable interrupts
-            __disable_irq();
+            irqKey = irq_lock();
 
             // set the default estimator parameters
             EST_setParams(obj->estHandle, obj->userParamsHandle);
 
             // enable interrupts
 
-            __enable_irq();
+            irq_unlock(irqKey);
 
             // #TAG_FAST_OBS_END#
         }
@@ -165,14 +167,14 @@ void restartMotorControl(MOTOR_Handle handle)
 
         // disable interrupts
 
-        __disable_irq();
+        irqKey = irq_lock();
 
         // set the default estimator parameters
         EST_setParams(obj->estHandle, obj->userParamsHandle);
 
         // enable interrupts
 
-        __enable_irq();
+        irq_unlock(irqKey);
 
         // disable the estimator
         EST_enable(obj->estHandle);

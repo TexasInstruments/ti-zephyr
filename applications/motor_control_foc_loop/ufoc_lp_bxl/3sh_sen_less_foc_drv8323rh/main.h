@@ -59,6 +59,11 @@ extern "C" {
 // modules
 
 #include "math.h"
+#include <zephyr/device.h>
+
+/* Connects motor1CtrlISR_Handler() to the ADC0 INT1 IRQ (isr.c) */
+void motor1CtrlISR_Connect(void);
+void motor1CtrlISR_Handler(const void *arg);
 
 #include "motor_common.h"
 #include "application.h"
@@ -122,10 +127,10 @@ typedef struct _SYSTEM_Vars_t_
     uint32_t data1;                 //!< Debug data variable 1
     uint32_t data2;                 //!< Debug data variable 2
     uint16_t idx;                   //!< General purpose index
-    uint32_t dacInst;               //!< DAC peripheral instance
+    const struct device *dacDev;    //!< Zephyr DAC device
 
     /* Communication peripheral */
-    uint32_t commUartInstPtr;  //!< MotorVision GUI UART peripheral instance (cast of UART_Regs*)
+    const struct device *commUartDev;  //!< MotorVision GUI Zephyr UART device (NULL until a UART node exists)
 } SYSTEM_Vars_t;
 
 /** \brief Motor control variables for Motor 1 (instantiated in main.c) */
@@ -158,7 +163,7 @@ static inline void initDACOutputs(SYSTEM_Vars_t *sysVarsPtr, MOTOR_Handle motorH
     MOTOR_Vars_t *obj     = (MOTOR_Vars_t *)motorHandle;
     USER_Params  *objUser = (USER_Params *)(motorHandle->userParamsHandle);
 
-    sysVarsPtr->dacInst        = (uint32_t)motorHandle->halInterface->halFOCConfigHandle->dacInst;
+    sysVarsPtr->dacDev         = motorHandle->halInterface->halFOCConfigHandle->dacDev;
     sysVarsPtr->dacCtrl1.dacEn = 1U;
 
     sysVarsPtr->dacCtrl1.pDacOutAddr      = (float32_t *)&obj->outVars.angleFOC_rad;
@@ -168,8 +173,8 @@ static inline void initDACOutputs(SYSTEM_Vars_t *sysVarsPtr, MOTOR_Handle motorH
     sysVarsPtr->dacCtrl2.dacScalingFactor = (DAC_MAX_VALUE / objUser->maxCurrent_A);
 
     /* Initialize debug configuration once */
-    sysVarsPtr->debugConfig.dacInst           = sysVarsPtr->dacInst;
-    sysVarsPtr->debugConfig.uartInst          = sysVarsPtr->commUartInstPtr;
+    sysVarsPtr->debugConfig.dacDev            = sysVarsPtr->dacDev;
+    sysVarsPtr->debugConfig.uartDev           = sysVarsPtr->commUartDev;
     sysVarsPtr->debugConfig.pDacCtrl1         = (volatile RAM_DAC_CNTRL_T *)&sysVarsPtr->dacCtrl1;
     sysVarsPtr->debugConfig.pDacCtrl2         = (volatile RAM_DAC_CNTRL_T *)&sysVarsPtr->dacCtrl2;
     sysVarsPtr->debugConfig.pSerialPlotBuffer = &sysVarsPtr->serialPlotBuffer[0U];

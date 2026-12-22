@@ -36,14 +36,22 @@
 #include "main.h"
 #include "motorvision.h"
 #include "motorvision_uart_hal.h"
-#include "ti_sdk_dl_config.h"
+#include <zephyr/irq.h>
 
-MOTOR_CTRL_RAMFUNC void motor1CtrlISR_Handler(void)
+/* NOTE-MT: scope pin (PA23) that is high for the duration of the control ISR, so ISR execution time can be measured
+ * externally. The pad is configured by a gpio-hog node in the overlay; this spec is only the runtime handle. Each
+ * HAL_setGPIO*() is a driver API call (device -> api -> port_set_bits_raw) and therefore adds ISR time that the
+ * original single-register write did not have, so timing measured with this pin is slightly pessimistic. */
+static const struct gpio_dt_spec isrTimingGpio = GPIO_DT_SPEC_GET(DT_PATH(zephyr_user), isr_timing_gpios);
+
+MOTOR_CTRL_RAMFUNC void motor1CtrlISR_Handler(const void *arg)
 {
+    ARG_UNUSED(arg);
+
     /* Acknowledge ADC interrupt */
     HAL_ackMtrADCInt(&motorVars_M1.halInterface->halFOCConfigHandle->intCfg);
 
-    HAL_setGPIOHigh((uint32_t)MTR1_FOC_CTRL_ISR_TIMING_PORT, MTR1_FOC_CTRL_ISR_TIMING_PIN);
+    HAL_setGPIOHigh(&isrTimingGpio);
 
     /* Runs the FOC Control for the Motor 1 */
     application_run((MOTOR_Handle)&motorVars_M1);
@@ -52,19 +60,19 @@ MOTOR_CTRL_RAMFUNC void motor1CtrlISR_Handler(void)
 
     MOTORVISION_capturePlotData();  // Capture to ping-pong buffer
 
-    HAL_setGPIOLow((uint32_t)MTR1_FOC_CTRL_ISR_TIMING_PORT, MTR1_FOC_CTRL_ISR_TIMING_PIN);
+    HAL_setGPIOLow(&isrTimingGpio);
 
     systemVars.timerCntFOCCtrlISR++;
 }
 
 /**
- * \brief UART RX ISR for MotorVision GUI communication.
+ * \brief Connect the control ISR to the ADC0 INT1 interrupt, priority 0.
  *
- * The ISR lives here because SERIAL_DATA_PLOT_INT_Handler is a
- * SysConfig-generated vector table symbol specific to this solution.
- * All communication stack logic is handled inside MV_Uart_HandleRxInterrupt().
+ * NOTE-MT: replaces HAL_registerInterrupt()/the SDK vector table. IRQ_CONNECT is static, so it must use compile-time
+ * values. The MotorVision UART RX ISR no longer lives here: it is a callback registered by MV_Uart_Init() through
+ * uart_irq_callback_user_data_set().
  */
-void SERIAL_DATA_PLOT_INT_Handler(void)
+void motor1CtrlISR_Connect(void)
 {
-    MV_Uart_HandleRxInterrupt(SERIAL_DATA_PLOT_INST);
+    IRQ_CONNECT(DT_IRQN(DT_NODELABEL(adc0)), 0, motor1CtrlISR_Handler, NULL, 0);
 }

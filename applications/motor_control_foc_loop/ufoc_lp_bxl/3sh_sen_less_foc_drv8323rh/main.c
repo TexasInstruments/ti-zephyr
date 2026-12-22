@@ -39,8 +39,9 @@
 #include "motorvision.h"
 
 /* SDK includes */
-#include "device.h"
-#include "log.h"
+#include <zephyr/kernel.h>
+#include <zephyr/drivers/mux.h>
+#include <zephyr/devicetree/mux.h>
 #include "hal.h"
 
 /* Linker symbols for motor control variables section */
@@ -71,17 +72,38 @@ SYSTEM_Vars_t systemVars;
 // the functions
 // !!! Please make sure that you had gone through the user guide, and follow the
 // !!! guide to set up the kit and load the right code
+/* NOTE-MT: applies the XBAR routes listed in the mtr1_xbar_routes node of the overlay (input-XBAR pad -> TRIPx).
+ * The MCPWM driver does not consume mux-states itself. Remove this once it does. */
+#define MTR_XBAR_ROUTES DT_NODELABEL(mtr1_xbar_routes)
+
+MUX_STATE_DT_SPEC_DEFINE_ALL(MTR_XBAR_ROUTES)
+
+#define MTR_XBAR_APPLY(node, prop, idx)                                                                  \
+    do                                                                                                   \
+    {                                                                                                    \
+        (void)mux_state_apply(MUX_STATE_DT_DEV_GET_BY_IDX(node, idx), MUX_STATE_DT_GET_BY_IDX(node, idx)); \
+    } while (0);
+
+static void motor_apply_xbar_routes(void)
+{
+    DT_FOREACH_PROP_ELEM(MTR_XBAR_ROUTES, mux_states, MTR_XBAR_APPLY)
+}
+
 int main(void)
 {
-    Device_Init();
-    SYSCFG_DL_init();
+    /* NOTE-MT: Device_Init() / SYSCFG_DL_init() are gone: clocks, pinctrl, GPIO hogs and peripheral init now run in
+     * Zephyr's driver init before main(). */
+    motor_apply_xbar_routes();
 
     HAL_disableGlobalInts();
 
-    // Serial Communication
-    DL_UART_enable(SERIAL_DATA_PLOT_INST);
-    systemVars.commUartInstPtr = (uint32_t)SERIAL_DATA_PLOT_INST;
-    MOTORVISION_init((void *)systemVars.commUartInstPtr);
+    motor1CtrlISR_Connect();
+
+    /* Serial Communication */
+    /* TODO-MT: no dedicated MotorVision UART in DT yet (see the overlay). While commUartDev is NULL, MV_Uart_Transmit()
+     * reports -1 and nothing is sent. */
+    systemVars.commUartDev = NULL;
+    MOTORVISION_init(systemVars.commUartDev);
 
     // initialize the Peripherals
     halHandle = HAL_init(&hal, sizeof(hal));
