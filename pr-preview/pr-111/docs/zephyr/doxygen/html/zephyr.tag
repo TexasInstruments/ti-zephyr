@@ -145235,13 +145235,6 @@
     <path>zephyr/drivers/sensor/</path>
     <filename>veml6046_8h.html</filename>
     <includes id="veml60xx-common_8h" name="veml60xx-common.h" local="no" import="no" module="no" objc="no">zephyr/drivers/sensor/veml60xx-common.h</includes>
-    <member kind="define">
-      <type>#define</type>
-      <name>ZEPHYR_INCLUDE_DRIVERS_SENSOR_VEML6046_H_</name>
-      <anchorfile>veml6046_8h.html</anchorfile>
-      <anchor>a8b1aa2eefaeeaf17b6e4b5f1dcf72429</anchor>
-      <arglist></arglist>
-    </member>
     <member kind="enumeration">
       <type></type>
       <name>veml6046_pdd</name>
@@ -534391,6 +534384,13 @@
     </member>
     <member kind="enumeration">
       <type></type>
+      <name>http_e>
+      <anchorfile>group__http__server.html</anchorfile>
+      <anchor>gga53f208642bc31b937ce0b330054604f6acafd3ffbcec7a27be5fc71a8a20e51eb</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="enumeration">
+      <type></type>
       <name>http_header_status</name>
       <anchorfile>group__http__server.html</anchorfile>
       <anchor>ga6c15e872ece1b9a740b6dca3974101b3</anchor>
@@ -536639,13 +536639,7 @@
     <includes id="include_2zephyr_2types_8h" name="types.h" local="no" import="no" module="no" objc="no">zephyr/types.h</includes>
     <includes id="net__if_8h" name="net_if.h" local="no" import="no" module="no" objc="no">zephyr/net/net_if.h</includes>
     <includes id="net__ip_8h" name="net_ip.h" local="no" import="no" module="no" objc="no">zephyr/net/net_ip.h</includes>
-    <class kind="struct">igmp_param</class>
-    <member kind="function" static="yes">
-      <type>static int</type>
-      <name>net_ipv4_igmp_join</name>
-      <anchorfile>group__igmp.html</anchorfile>
-      <anchor>gad41f6f3d566de753a35e346bb2819a2b</anchor>
-      <arglist>(struct net_if *iface, const struct net_in_addr *addr, const struct igmp_param *param)</arglist>
+    <clasglist>(struct net_if *iface, const struct net_in_addr *addr, const struct igmp_param *param)</arglist>
     </member>
     <member kind="function" static="yes">
       <type>static int</type>
@@ -552219,6 +552213,12 @@
       <arglist></arglist>
     </member>
     <member kind="enumvalue">
+      <name>WIFI_STATUS_CONN_LAST_STATUame>
+      <anchorfile>group__wifi__mgmt.html</anchorfile>
+      <anchor>gga86a5741e54aeb3e290142b0de217b8a8a2ae79fa389bb447fa108e0107aeff2f4</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="enumvalue">
       <name>WIFI_STATUS_CONN_LAST_STATUS</name>
       <anchorfile>group__wifi__mgmt.html</anchorfile>
       <anchor>gga86a5741e54aeb3e290142b0de217b8a8aeee5fb8d8c3e7905554d08331f06191f</anchor>
@@ -560004,15 +560004,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>CLOCK_MONOTONIC</name>
-      <anchorfile>posix__time_8h.html</anchorfile>
-      <anchor>a6fb83f5e91e704391ff796553d5e0f46</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="define">
-      <type>#define</type>
-      <name>TIMER_ABSTIME</name>
-      <anchorfile>posix__time_8h.html</anchorfile>
+      <name>CLOCK_MONorfile>posix__time_8h.html</anchorfile>
       <anchor>adde83d9ea51f12d4149f016eededde54</anchor>
       <arglist></arglist>
     </member>
@@ -602752,6 +602744,13 @@
       <arglist></arglist>
     </member>
     <member kind="define">
+      <type>#define</tye</type>
+      <name>VIDEO_PIX_FMT_NV42</name>
+      <anchorfile>group__video__pixel__formats.html</anchorfile>
+      <anchor>gace39ba88d298b1991412f73fb4fe9d18</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
       <type>#define</type>
       <name>VIDEO_FOREACH_YUV_FULL_PLANAR</name>
       <anchorfile>group__video__pixel__formats.html</anchorfile>
@@ -602937,14 +602936,7 @@
       <type>#define</type>
       <name>VIDEO_MIPI_CSI2_DT_RAW12</name>
       <anchorfile>group__video__interface.html</anchorfile>
-      <anchor>gadadb66f582b5e014336e29c1dafc3631</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="define">
-      <type>#define</type>
-      <name>VIDEO_MIPI_CSI2_DT_RAW14</name>
-      <anchorfile>group__video__interface.html</anchorfile>
-      <anchor>ga2ad6b8870c5dca6a8d19b1f80d83b81b</anchor>
+      <anchor>gadadb66f582b5ed19b1f80d83b81b</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -603667,6 +603659,13 @@
       <name>XEN_DOMCTL_ioport_permission</name>
       <anchorfile>public_2domctl_8h.html</anchorfile>
       <anchor>ab00adfd7a0a99504c0d74fb9a730535e</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="define">
+      <type>#define</type>
+      <name>XEN_DOMCTL_hypercall_init</name>
+      <anchorfile>public_2domctl_8h.html</anchorfile>
+      <anchor>a131e1409d1d50a9ba638b194430fd63e</anchor>e</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -609907,15 +609906,7 @@
       <type>__INT64_TYPE__</type>
       <name>int64_t</name>
       <anchorfile>stdint_8h.html</anchorfile>
-      <anchor>ac714c0d2c1a4adb10e73cab29623314b</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="typedef">
-      <type>__INT64_TYPE__</type>
-      <name>intmax_t</name>
-      <anchorfile>stdint_8h.html</anchorfile>
-      <anchor>a9d6c1dc12f73927ba41516de04a5fdb8</anchor>
-      <arglist></arglist>
+      <anchor>ac714c0d2c1a4adb10e73cab296233></arglist>
     </member>
     <member kind="typedef">
       <type>__INT_FAST8_TYPE__</type>
@@ -616786,8 +616777,8 @@
       <type>char</type>
       <name>fxsave</name>
       <anchorfile>structarch__esf.html</anchorfile>
-      <anchor>ad8800ab57271ecbd74b382b47400fe4a</anchor>
-      <arglist>[512]</arglist>
+      <anchor>af27c45a02ae939f203f260e21c5efdb5</anchor>
+      <arglist>[X86_FXSAVE_SIZE]</arglist>
     </member>
     <member kind="variable">
       <type>unsigned long</type>
@@ -645338,6 +645329,10 @@
       <arglist>)(const struct bt_mesh_blob_io *io, const struct bt_mesh_blob_xfer *xfer, const struct bt_mesh_blob_block *block)</arglist>
     </member>
     <member kind="variable">
+      <type>int(*</type>57381249bf63924b2345ece6e12909cb</anchor>
+      <arglist>)(const struct bt_mesh_blob_io *io, const struct bt_mesh_blob_xfer *xfer, const struct bt_mesh_blob_block *block)</arglist>
+    </member>
+    <member kind="variable">
       <type>int(*</type>
       <name>wr</name>
       <anchorfile>structbt__mesh__blob__io.html</anchorfile>
@@ -645632,8 +645627,8 @@
       <type>uint8_t</type>
       <name>missing</name>
       <anchorfile>structbt__mesh__blob__target__pull.html</anchorfile>
-      <anchor>af6343d963c94e89420f391644044bc22</anchor>
-      <arglist>[DIV_ROUND_UP(0, 8)]</arglist>
+      <anchor>a19fc9a8a0b5202887e7fd73028805774</anchor>
+      <arglist>[DIV_ROUND_UP(CONFIG_BT_MESH_BLOB_CHUNK_COUNT_MAX, 8)]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -646096,14 +646091,7 @@
     <member kind="variable">
       <type>struct bt_mesh_cdb_subnet::@255320146034363322047346143277156274244242036001</type>
       <name>keys</name>
-      <anchorfile>structbt__mesh__cdb__subnet.html</anchorfile>
-      <anchor>a2f04c34ebbb8ae1e33f6679f94690c9a</anchor>
-      <arglist>[2]</arglist>
-    </member>
-  </compound>
-  <compound kind="struct">
-    <name>bt_mesh_cfg_cli</name>
-    <filename>structbt__mesh__cfg__cli.html</filename>
+      <anchorfile>stcfg__cli.html</filename>
     <member kind="variable">
       <type>const struct bt_mesh_model *</type>
       <name>model</name>
@@ -646978,6 +646966,14 @@
       <name>upload</name>
       <anchorfile>structbt__mesh__dfd__srv.html</anchorfile>
       <anchor>a26e4b13a8688f26c3330a2b0948bfc8d</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="struct">
+    <name>bt_mesh_dfd_srv_cb</name>
+    <filename>structbt__mesh__dfd__srv__cb.html</filename>
+    <member kind="variable">
+      <type>8f26c3330a2b0948bfc8d</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -649544,13 +649540,7 @@
       <name>connect</name>
       <anchorfile>structbt__obex__client__ops.html</anchorfile>
       <anchor>ac47ffc1353bef9d4d3725e05b75461f2</anchor>
-      <arglist>)(struct bt_obex_client *client, uint8_t rsp_code, uint8_t version, uint16_t mopl, struct net_buf *buf)</arglist>
-    </member>
-    <member kind="variable">
-      <type>void(*</type>
-      <name>disconnect</name>
-      <anchorfile>structbt__obex__client__ops.html</anchorfile>
-      <anchor>a1e7227232515d875123e6f8ed2bfd993</anchor>
+      <arglist>)(struct bt_obex_client *client, uint8_t rsp_code, uint8_t version,ed2bfd993</anchor>
       <arglist>)(struct bt_obex_client *client, uint8_t rsp_code, struct net_buf *buf)</arglist>
     </member>
     <member kind="variable">
@@ -650395,6 +650385,13 @@
       <name>sent</name>
       <anchorfile>structbt__rfcomm__dlc__ops.html</anchorfile>
       <anchor>a3ba98c41e03c88f330cba0e3539a1cec</anchor>
+      <arglist>)(struct bt_rfcomm_dlc *dlc, int err)</arglist>
+    </member>
+  </compound>
+  <compound kind="struct">
+    <name>bt_rfcomm_rpn</name>
+    <filename>structbt__rfcomm__rpn.html</filename>
+    <member kind="vari0cba0e3539a1cec</anchor>
       <arglist>)(struct bt_rfcomm_dlc *dlc, int err)</arglist>
     </member>
   </compound>
@@ -879837,10 +879834,5 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-canchor>
-  </compound>
-</tagfile>
- </compound>
-</tagfile>
-compound>
+
 </tagfile>
