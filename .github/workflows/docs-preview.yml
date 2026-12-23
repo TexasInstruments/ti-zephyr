@@ -57,6 +57,7 @@ jobs:
           HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
         run: |
           info=$(gh api -X GET "repos/${REPO}/pulls" \
             -f state=all -f head="${HEAD_OWNER}:${HEAD_BRANCH}" -f per_page=1 \
@@ -69,9 +70,14 @@ jobs:
             exit 0
           fi
 
+          # A run for a PR without documentation changes succeeds without a
+          # docs-site artifact: there is nothing to deploy then.
+          has_site=$(gh api "repos/${REPO}/actions/runs/${RUN_ID}/artifacts" \
+            --jq '[.artifacts[] | select(.name == "docs-site" and (.expired | not))] | length')
+
           if [ "${state}" = "closed" ]; then
             action=remove
-          elif [ "${sha}" = "${HEAD_SHA}" ] && [ "${CONCLUSION}" = "success" ]; then
+          elif [ "${sha}" = "${HEAD_SHA}" ] && [ "${CONCLUSION}" = "success" ] && [ "${has_site}" != "0" ]; then
             action=deploy
           else
             # Stale run (newer push) or failed build: leave the preview alone
