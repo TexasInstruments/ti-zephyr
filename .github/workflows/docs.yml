@@ -21,19 +21,15 @@ on:
       - 'applications/**/*.rst'
       - '.github/workflows/docs.yml'
       - '.github/workflows/generate_docs_index.py'
+  # No paths filter here: the "Docs status" job is a required check, so it must
+  # report on every pull request. The "changes" job applies the same paths as
+  # the push trigger above and the build jobs are skipped without them.
   pull_request:
     types:
       - opened
       - reopened
       - synchronize
       - closed
-    paths:
-      - 'doc/**'
-      - 'samples/**/*.rst'
-      - 'tests/**/*.rst'
-      - 'applications/**/*.rst'
-      - '.github/workflows/docs.yml'
-      - '.github/workflows/generate_docs_index.py'
   workflow_dispatch:
 
 permissions:
@@ -44,6 +40,49 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  changes:
+    name: Detect doc changes
+    if: github.event.action != 'closed'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      pull-requests: read
+    outputs:
+      docs: ${{ steps.filter.outputs.docs }}
+    steps:
+      # Keep the patterns in sync with the push trigger above. Pushes and
+      # manual runs always build.
+      - name: Check changed files
+        id: filter
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" != pull_request ]; then
+            echo "docs=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          gh api --paginate "repos/$REPO/pulls/$PR/files" \
+            --jq '.[] | .filename, (.previous_filename // empty)' > files.txt
+          # The files endpoint stops at 3000 files. A PR with more may have
+          # documentation past the cut, so build in that case.
+          total=$(gh api "repos/$REPO/pulls/$PR" --jq .changed_files)
+          listed=$(gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[].filename' | wc -l)
+          if [ "$listed" -lt "$total" ]; then
+            echo "Only $listed of $total files listed, the build is not skipped."
+            echo "docs=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if grep -qE '^(doc/|(samples|tests|applications)/.*\.rst$|\.github/workflows/(docs\.yml|generate_docs_index\.py)$)' files.txt; then
+            echo "docs=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "docs=false" >> "$GITHUB_OUTPUT"
+            echo "No documentation files changed, the build is skipped."
+          fi
+
   socs:
     name: List SoC families
     if: github.event.action != 'closed'
@@ -68,7 +107,8 @@ jobs:
 
   build:
     name: Build docs (${{ matrix.soc }})
-    needs: socs
+    needs: [socs, changes]
+    if: needs.changes.outputs.docs == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     strategy:
@@ -134,7 +174,8 @@ jobs:
 
   assemble:
     name: Assemble site
-    needs: build
+    needs: [build, changes]
+    if: needs.changes.outputs.docs == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -172,6 +213,39 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+  # The one check to require in the ruleset instead of the Build docs legs and
+  # Assemble site: those are skipped when no documentation changed, and a
+  # skipped matrix job is reported under an unexpanded name that a required
+  # check cannot match. This job always runs, passes when the docs were built
+  # successfully or did not need to be, and fails otherwise.
+  status:
+    name: Docs status
+    needs: [changes, build, assemble]
+    if: always() && github.event.action != 'closed'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check results
+        env:
+          CHANGES: ${{ needs.changes.result }}
+          DOCS: ${{ needs.changes.outputs.docs }}
+          BUILD: ${{ needs.build.result }}
+          ASSEMBLE: ${{ needs.assemble.result }}
+        run: |
+          echo "changes=$CHANGES docs=$DOCS build=$BUILD assemble=$ASSEMBLE"
+          if [ "$CHANGES" != success ]; then
+            echo "::error::Could not detect which files changed"
+            exit 1
+          fi
+          if [ "$DOCS" != true ]; then
+            echo "No documentation files changed, nothing to build."
+            exit 0
+          fi
+          if [ "$BUILD" != success ] || [ "$ASSEMBLE" != success ]; then
+            echo "::error::The documentation build did not succeed"
+            exit 1
+          fi
+
   publish:
     name: Publish to GitHub Pages
     needs: assemble
@@ -202,9 +276,10 @@ jobs:
 
   preview:
     name: Deploy PR preview
-    needs: assemble
+    needs: [assemble, changes]
     if: >-
       github.event_name == 'pull_request' &&
+      needs.changes.outputs.docs == 'true' &&
       github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -248,12 +323,18 @@ jobs:
           deploy-commit-message: "Deploy docs preview for PR #${{ github.event.number }}"
           remove-commit-message: "Remove docs preview for PR #${{ github.event.number }}"
 
+  # Also runs when a push to a PR that had a preview leaves it without any
+  # documentation change, so the old preview does not stay until the PR is
+  # closed. Not when the detection failed: then it is unknown.
   preview-remove:
     name: Remove PR preview
+    needs: changes
     if: >-
+      always() &&
       github.event_name == 'pull_request' &&
-      github.event.action == 'closed' &&
-      github.event.pull_request.head.repo.full_name == github.repository
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (github.event.action == 'closed' ||
+       (needs.changes.result == 'success' && needs.changes.outputs.docs == 'false'))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
