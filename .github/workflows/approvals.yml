@@ -1,0 +1,151 @@
+# Copyright (c) 2026 Texas Instruments Incorporated
+# SPDX-License-Identifier: LicenseRef-TI-TFL
+
+name: Approvals Check
+
+# Require MIN_APPROVALS approvals from the listed reviewers. Reviewers need no
+# write access: approvals are read from the reviews API, so external
+# contributors can be listed. The result is posted as the "Approvals" commit
+# status, which the branch ruleset must require.
+#
+# workflow_run always executes the workflow file from the default branch, so a
+# PR cannot change the list or the check that judges it.
+#
+# It can also be started by hand for one PR, for example for a PR whose merge
+# ref predates this workflow and so never ran the trigger:
+#   gh workflow run "Approvals Check" -f pr_number=<N>
+
+on:
+  workflow_run:
+    workflows: ["Approvals Trigger"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Pull request number to check
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  pull-requests: read
+  statuses: write
+
+env:
+  MIN_APPROVALS: 2
+  # The approver list is not kept here: it is read from the workflow of
+  # TexasInstruments/zephyr, see APPROVERS_SOURCE.
+  APPROVERS_SOURCE: repos/TexasInstruments/zephyr/contents/.github/workflows/approvals.yml?ref=v4.4.0-ti-next
+
+jobs:
+  # Find the PR first: the concurrency group of "check" is keyed on it, and the
+  # number is only known after reading the artifact of the trigger run.
+  resolve:
+    runs-on: ubuntu-latest
+    outputs:
+      pr: ${{ steps.pr.outputs.pr }}
+    steps:
+      - name: Download PR number
+        if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          name: pr_number
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - name: Read PR number
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_INPUT: ${{ inputs.pr_number }}
+          RUN_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN_HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
+          RUN_EVENT: ${{ github.event.workflow_run.event }}
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            # Started by someone with write access, nothing to verify.
+            PR=$PR_INPUT
+          else
+            PR=$(tr -dc '0-9' < pr_number)
+          fi
+          case "$PR" in
+            ''|*[!0-9]*) echo "::error::Invalid PR number"; exit 1;;
+          esac
+          if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
+            # The artifact is written by the workflow run of the PR, which the
+            # PR author controls, so the number is only a hint. Use it only if
+            # that PR really is the one the run was started for. The head
+            # commit is set by GitHub for both events. The head repository is
+            # reported as the fork by pull_request runs but as this repository
+            # by pull_request_review runs, so it is only compared for the
+            # first.
+            read -r sha repo < <(gh api "repos/$REPO/pulls/$PR" \
+              --jq '[.head.sha, .head.repo.full_name] | @tsv')
+            if [ "$sha" != "$RUN_HEAD_SHA" ]; then
+              echo "::error::PR $PR does not belong to the trigger run ($RUN_HEAD_SHA)"
+              exit 1
+            fi
+            if [ "$RUN_EVENT" = pull_request ] && [ "$repo" != "$RUN_HEAD_REPO" ]; then
+              echo "::error::PR $PR does not belong to the trigger run ($RUN_HEAD_REPO)"
+              exit 1
+            fi
+          fi
+          echo "pr=$PR" >> "$GITHUB_OUTPUT"
+
+  # One check per PR at a time, so that a slow run cannot post its result after
+  # a newer review event (for example a dismissed approval) has posted its own.
+  # Every run recomputes from the live reviews, so a queued run replacing an
+  # older queued run loses nothing.
+  check:
+    needs: resolve
+    runs-on: ubuntu-latest
+    concurrency:
+      group: approvals-pr-${{ needs.resolve.outputs.pr }}
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ needs.resolve.outputs.pr }}
+    steps:
+      - name: Count approvals from the list
+        run: |
+          set -euo pipefail
+          read -r HEAD AUTHOR < <(gh api "repos/$REPO/pulls/$PR" \
+            --jq '[.head.sha, .user.login] | @tsv')
+          echo "HEAD=$HEAD" >> "$GITHUB_ENV"
+          # Replace any earlier result on this commit before the lookups that
+          # can fail, so that a stale success cannot outlive a dismissal.
+          gh api "repos/$REPO/statuses/$HEAD" -f state=pending -f context=Approvals \
+            -f description="Checking approvals"
+          # The list lives in the env.APPROVERS block of the zephyr workflow.
+          gh api "$APPROVERS_SOURCE" -H "Accept: application/vnd.github.raw" > source.yml
+          awk '/^  APPROVERS: \|/ {f=1; next} f && /^    [^ ]/ {print $1; next} f {exit}' source.yml > list.txt
+          if [ ! -s list.txt ]; then
+            echo "::error::no approvers found in $APPROVERS_SOURCE"
+            exit 1
+          fi
+          # Fetch first, so that a failed request fails the job instead of
+          # looking like zero approvals.
+          gh api --paginate "repos/$REPO/pulls/$PR/reviews" > reviews.json
+          # Latest effective review per user, on the current head commit only,
+          # so a push after an approval resets the count. Comment-only reviews
+          # do not withdraw an approval; changes requested and dismissals do.
+          jq -r --arg head "$HEAD" '
+            .[] | select(.commit_id == $head)
+                | select(.state | IN("APPROVED", "CHANGES_REQUESTED", "DISMISSED"))
+                | [.user.login, .state] | @tsv' reviews.json \
+            | awk '{s[$1]=$2} END{for(u in s) if(s[u]=="APPROVED") print u}' > approved.txt
+          n=$(grep -ixFf list.txt approved.txt | grep -ixvF "$AUTHOR" | wc -l || true)
+          echo "approvals from the list: $n (need $MIN_APPROVALS)"
+          if [ "$n" -ge "$MIN_APPROVALS" ]; then state=success; else state=pending; fi
+          gh api "repos/$REPO/statuses/$HEAD" -f state="$state" -f context=Approvals \
+            -f description="$n of $MIN_APPROVALS approvals from the approver list"
+
+      # A failed lookup must block the merge, not leave an older success.
+      - name: Block the PR if the check failed
+        if: failure() && env.HEAD != ''
+        run: |
+          gh api "repos/$REPO/statuses/$HEAD" -f state=failure -f context=Approvals \
+            -f description="The approvals check failed, see the workflow run"
