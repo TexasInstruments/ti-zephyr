@@ -145235,6 +145235,13 @@
     <path>zephyr/drivers/sensor/</path>
     <filename>veml6046_8h.html</filename>
     <includes id="veml60xx-common_8h" name="veml60xx-common.h" local="no" import="no" module="no" objc="no">zephyr/drivers/sensor/veml60xx-common.h</includes>
+    <member kind="define">
+      <type>#define</type>
+      <name>ZEPHYR_INCLUDE_DRIVERS_SENSOR_VEML6046_H_</name>
+      <anchorfile>veml6046_8h.html</anchorfile>
+      <anchor>a8b1aa2eefaeeaf17b6e4b5f1dcf72429</anchor>
+      <arglist></arglist>
+    </member>
     <member kind="enumeration">
       <type></type>
       <name>veml6046_pdd</name>
@@ -622949,8 +622956,8 @@
       <type>uint8_t</type>
       <name>broadcast_code</name>
       <anchorfile>structbt__cap__commander__distribute__broadcast__code__param.html</anchorfile>
-      <anchor>ac7d426c975c1e2324f52486abf9298b9</anchor>
-      <arglist>[BT_ISO_BROADCAST_CODE_SIZE]</arglist>
+      <anchor>af03798684691d9c43bbf7881397d1922</anchor>
+      <arglist>[0x10]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -622972,7 +622979,8 @@
     </member>
     <member kind="variable">
       <type>uint8_t</type>
-           <anchorfile>structbt__cap__handover__broadcast__to__unicast__param.html</anchorfile>
+      <name>adv_sid</name>
+      <anchorfile>structbt__cap__handover__broadcast__to__unicast__param.html</anchorfile>
       <anchor>aa43bd1c2e14ecb1c652a170893f7d1ab</anchor>
       <arglist></arglist>
     </member>
@@ -645624,8 +645632,8 @@
       <type>uint8_t</type>
       <name>missing</name>
       <anchorfile>structbt__mesh__blob__target__pull.html</anchorfile>
-      <anchor>a19fc9a8a0b5202887e7fd73028805774</anchor>
-      <arglist>[DIV_ROUND_UP(CONFIG_BT_MESH_BLOB_CHUNK_COUNT_MAX, 8)]</arglist>
+      <anchor>af6343d963c94e89420f391644044bc22</anchor>
+      <arglist>[DIV_ROUND_UP(0, 8)]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -663224,8 +663232,6 @@
       <arglist></arglist>
     </member>
   </compound>
-  <compound kind="struct">er>
-  </compound>
   <compound kind="struct">
     <name>flash_stm32_ex_op_rdp</name>
     <filename>structflash__stm32__ex__op__rdp.html</filename>
@@ -670973,7 +670979,7 @@
     <member kind="variable">
       <type>uint32_t</type>
       <name>poll_period_us</name>
-      <aconfig.html</anchorfile>
+      <anchorfile>structinput__kbd__matrix__common__config.html</anchorfile>
       <anchor>a34ce838e3ed4a5cb19c8ce961a9da947</anchor>
       <arglist></arglist>
     </member>
@@ -672245,7 +672251,7 @@
       <arglist></arglist>
     </member>
     <member kind="variable">
-      <type>struct json_mixed_arr_descr::@164075124070375113020317124123044277254252063155::@375252323377206076146242127313322144320020366157</type77206076146242127313322144320020366157</type>
+      <type>struct json_mixed_arr_descr::@164075124070375113020317124123044277254252063155::@375252323377206076146242127313322144320020366157</type>
       <name>primitive</name>
       <anchorfile>structjson__mixed__arr__descr.html</anchorfile>
       <anchor>a0565129088b2a039a370db2779f327a8</anchor>
@@ -673698,7 +673704,8 @@
     <member kind="variable">
       <type>uint32_t</type>
       <name>index</name>
-      <anchorfile>structled__inf18e1dc189e6d48d5bb97c55</anchor>
+      <anchorfile>structled__info.html</anchorfile>
+      <anchor>a7f87ebb0718e1dc189e6d48d5bb97c55</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -675652,7 +675659,6 @@
       <name>dev_eui</name>
       <anchorfile>structlorawan__join__config.html</anchorfile>
       <anchor>af5c973ed774255858b2219f737a3fe0a</anchor>
-      <ard774255858b2219f737a3fe0a</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -677158,7 +677164,8 @@
     <member kind="variable">
       <type>int</type>
       <name>rsrq</name>
-      <anchorfile>structmdm__hl7800__site__survey.html</anchorfil3c78c7</anchor>
+      <anchorfile>structmdm__hl7800__site__survey.html</anchorfile>
+      <anchor>a4517603844797cc6e46d96b1773c78c7</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -679125,7 +679132,6 @@
       <name>pending_script</name>
       <anchorfile>structmodem__chat.html</anchorfile>
       <anchor>abff96c9a7bd215f20fece3d6f96899b5</anchor>
-      <arglist15f20fece3d6f96899b5</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -680639,7 +680645,8 @@
     <member kind="variable">
       <type>uint8_t</type>
       <name>maximum_qos</name>
-      <anchorfile>structmqtt__connack00f66c3a7eade5df879b328f4cb42</anchor>
+      <anchorfile>structmqtt__connack__param.html</anchorfile>
+      <anchor>a9c400f66c3a7eade5df879b328f4cb42</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -682661,7 +682668,6 @@
     <member kind="variable">
       <type>uint32_t</type>
       <name>address_offset</name>
-      <anchorfile>structmspi__memset</name>
       <anchorfile>structmspi__memmap__cfg.html</anchorfile>
       <anchor>a7736a88d44b6fa3b30373b12ebad4100</anchor>
       <arglist></arglist>
@@ -684171,7 +684177,8 @@
     <member kind="variable">
       <type>uint8_t</type>
       <name>mcast_hop_limit</name>
-      <anchorfile>structnet__if__ipv6.html</anchorfil972d4c</anchor>
+      <anchorfile>structnet__if__ipv6.html</anchorfile>
+      <anchor>ae94906c28578f2e1ea2506b0e2972d4c</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -684202,7 +684209,6 @@
     <member kind="variable">
       <type>uint8_t</type>
       <name>len</name>
-      <anchorfile>structnet__ife>len</name>
       <anchorfile>structnet__if__ipv6__prefix.html</anchorfile>
       <anchor>a4d2bc2acbe51256b76cf4d3ced3aac39</anchor>
       <arglist></arglist>
@@ -709243,8 +709249,8 @@
       <type>char</type>
       <name>ssid</name>
       <anchorfile>structwifi__credentials__header.html</anchorfile>
-      <anchor>a52cd2e481d3ebf141c671e9a67f5a224</anchor>
-      <arglist>[WIFI_SSID_MAX_LEN]</arglist>
+      <anchor>a172c0a2052146ce1748e7ab4e0aa076f</anchor>
+      <arglist>[32]</arglist>
     </member>
     <member kind="variable">
       <type>size_t</type>
@@ -709271,8 +709277,8 @@
       <type>uint8_t</type>
       <name>bssid</name>
       <anchorfile>structwifi__credentials__header.html</anchorfile>
-      <anchor>a28d311d5535c7569bda860dca7fd08f6</anchor>
-      <arglist>[WIFI_MAC_ADDR_LEN]</arglist>
+      <anchor>a18d7796039bcdec0ce611a7f2dfe5c63</anchor>
+      <arglist>[6]</arglist>
     </member>
     <member kind="variable">
       <type>uint8_t</type>
@@ -709324,8 +709330,8 @@
       <type>char</type>
       <name>password</name>
       <anchorfile>structwifi__credentials__personal.html</anchorfile>
-      <anchor>a4a8201ecec087203b69ade5d7547538c</anchor>
-      <arglist>[MAX(WIFI_PSK_MAX_LEN, CONFIG_WIFI_CREDENTIALS_SAE_PASSWORD_LENGTH)]</arglist>
+      <anchor>ae9ed5b123e0467054e6e18831c2b29c5</anchor>
+      <arglist>[MAX(64, CONFIG_WIFI_CREDENTIALS_SAE_PASSWORD_LENGTH)]</arglist>
     </member>
     <member kind="variable">
       <type>size_t</type>
@@ -879831,7 +879837,10 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-lename>
-    <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
+canchor>
   </compound>
+</tagfile>
+ </compound>
+</tagfile>
+compound>
 </tagfile>
