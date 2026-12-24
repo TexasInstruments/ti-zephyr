@@ -1,0 +1,60 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
+ * SPDX-License-Identifier: LicenseRef-TI-TFL
+ *
+ * CC3200 Audio BoosterPack (TLV320AIC3254) on LP-MSPM33C321A. I2S1 is the controller and the codec
+ * is the target; the codec PLL runs from BCLK (the BoosterPack has no MCLK pin).
+ * Pins: PB21 data, PB22 WCLK, PB23 BCLK, PA0 SDA, PA1 SCL. Remove jumper J6 (PA0 red LED).
+ *
+ * I2S1 runs from the 48 MHz HFXT crystal. The default SYSOSC (32 MHz) cannot divide down to
+ * 44.1 kHz closely: the best it reaches is 43478 Hz, 1.4% flat. HFXT reaches 44118 Hz.
+ */
+
+#include <zephyr/dt-bindings/clock/mspm0_clock.h>
+
+/ {
+	aliases {
+		i2s-tx = &i2s1;
+	};
+};
+
+&hfxt {
+	status = "okay";
+};
+
+&hfclk {
+	clocks = <&hfxt>;
+	status = "okay";
+};
+
+&i2s1 {
+	clocks = <&ckm MSPM0_CLOCK_HFCLK>;
+	pinctrl-0 = <&i2s1_wclk_pb22 &i2s1_bclk_pb23 &i2s1_ad1_pb21>;
+	pinctrl-names = "default";
+	ti,data-pin = <1>;
+	status = "okay";
+};
+
+&uc1_0_sda_pa0 {
+	bias-pull-up;
+};
+
+&uc1_0_scl_pa1 {
+	bias-pull-up;
+};
+
+&unicomm1_0 {
+	status = "okay";
+};
+
+&unicomm1_0_i2c {
+	pinctrl-0 = <&uc1_0_sda_pa0 &uc1_0_scl_pa1>;
+	pinctrl-names = "default";
+	status = "okay";
+
+	codec: codec@18 {
+		compatible = "i2c-device";
+		reg = <0x18>;
+		status = "okay";
+	};
+};
