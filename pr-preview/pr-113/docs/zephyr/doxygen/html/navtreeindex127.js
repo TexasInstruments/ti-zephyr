@@ -1,17 +1,5 @@
 var NAVTREEINDEX127 =
 {
-"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1cca93c1c519a357196a5186bf1fdaf18ae2":[2,16,1,0,3,4,5,4],
-"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccaacb2dafde9aed9953c5764597463762d":[2,16,1,0,3,4,5,7],
-"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccab337460951137340ebdd8fa85d929a8f":[2,16,1,0,3,4,5,0],
-"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccacb9f7104664f9be3d7b56bbfcbabf32f":[2,16,1,0,3,4,5,3],
-"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccad057ffe9283331020142bbeac6d8c925":[2,16,1,0,3,4,5,8],
-"group__mcumgr__shell__mgmt.html":[2,16,1,0,3,5],
-"group__mcumgr__shell__mgmt.html#ga5b360507490dd79996c59bb51b0bb791":[2,16,1,0,3,5,0],
-"group__mcumgr__shell__mgmt.html#gac37bf991450de1611ae54fd671b61581":[2,16,1,0,3,5,1],
-"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a0086ab17e2685dc66e44704c6cd19205":[2,16,1,0,3,5,1,2],
-"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a0ccd61db1c1f552a01d77128a4a75881":[2,16,1,0,3,5,1,3],
-"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a2e103a732de87c555b1e4ad5eccceb02":[2,16,1,0,3,5,1,1],
-"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a461f818c3dc3aee4423d6bb94108ed51":[2,16,1,0,3,5,1,0],
 "group__mcumgr__smp__client.html":[2,16,1,0,4],
 "group__mcumgr__smp__client.html#ga07f36d0ac230d158c2959e8010444e47":[2,16,1,0,4,5],
 "group__mcumgr__smp__client.html#ga42022a3ea929da134644996c4414cfce":[2,16,1,0,4,8],
@@ -249,5 +237,17 @@ var NAVTREEINDEX127 =
 "group__mem__slab__apis.html#ga2635ea8f9a30b8751ec966fe62adc0e1":[2,14,19,5],
 "group__mem__slab__apis.html#ga32030a5cfb44f663bd31b4e1b3d5dddb":[2,14,19,10],
 "group__mem__slab__apis.html#ga60bc92eee58fcc5f121b8e4d82eaa69e":[2,14,19,0],
-"group__mem__slab__apis.html#ga6b6751464262505c1117dea1bea56a08":[2,14,19,1]
+"group__mem__slab__apis.html#ga6b6751464262505c1117dea1bea56a08":[2,14,19,1],
+"group__mem__slab__apis.html#ga7f0750f940b9a9f94b5c52373d4161f1":[2,14,19,2],
+"group__mem__slab__apis.html#ga90bdbb15f410991f54ba16025c24bc3c":[2,14,19,3],
+"group__mem__slab__apis.html#gaa1f44e30f4aee98b38e1ab5e93af505c":[2,14,19,11],
+"group__mem__slab__apis.html#gab16a46d8394aca18de740ad044a8734a":[2,14,19,4],
+"group__mem__slab__apis.html#gac76b96d7055e4ad94765c93530dd0720":[2,14,19,9],
+"group__mem__slab__apis.html#gae0e949c1c3476dd57bc0c0ed627d2346":[2,14,19,7],
+"group__mem__slab__apis.html#gae87577e2873cf746db69216a82f94aea":[2,14,19,8],
+"group__memory__attr__heap.html":[2,15,1],
+"group__memory__attr__heap.html#ga2a7ef3301abfdd263d86f529dc1ea0f8":[2,15,1,2],
+"group__memory__attr__heap.html#ga6ef058b960a23ae8c0e57a71f5518dab":[2,15,1,0],
+"group__memory__attr__heap.html#ga85301dfc19493a84e89f965ed793d576":[2,15,1,4],
+"group__memory__attr__heap.html#gac03747a12f19735fc1a66d324b19f367":[2,15,1,1]
 };

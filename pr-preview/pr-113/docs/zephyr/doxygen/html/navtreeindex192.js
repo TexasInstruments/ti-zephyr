@@ -1,17 +1,5 @@
 var NAVTREEINDEX192 =
 {
-"mchp__sam__d5x__e5x__clock_8h.html#afa182d90b636b0ee98fd2e75ac9fbcc1":[4,0,5,18,4,55,84],
-"mchp__sam__d5x__e5x__clock_8h.html#afb5325b70166d4871208f5c8689b22f2":[4,0,5,18,4,55,2],
-"mchp__sam__d5x__e5x__clock_8h.html#afc2dfbeddcf9b75cd9bea3bd5c620c90":[4,0,5,18,4,55,82],
-"mchp__sam__d5x__e5x__clock_8h.html#afc8d931fb7f298d5a264c693d5b75c06":[4,0,5,18,4,55,95],
-"mchp__sam__d5x__e5x__clock_8h_source.html":[4,0,5,18,4,55],
-"mchp__sam__pmc_8h.html":[4,0,5,16,5,22],
-"mchp__sam__pmc_8h.html#a0f6e3f89dcfde77d27b2685220055109":[4,0,5,16,5,22,6],
-"mchp__sam__pmc_8h.html#adc7b9d880d6ebcf81b47eafc223e8512":[4,0,5,16,5,22,5],
-"mchp__sam__pmc_8h.html#ae6ab16601edc5287a1657ff7bb1c8dbd":[4,0,5,16,5,22,4],
-"mchp__sam__pmc_8h.html#af27b70e3c0fa178c3096748bb636b704":[4,0,5,16,5,22,7],
-"mchp__sam__pmc_8h_source.html":[4,0,5,16,5,22],
-"mchp__xec__clock__control_8h.html":[4,0,5,16,5,23],
 "mchp__xec__clock__control_8h_source.html":[4,0,5,16,5,23],
 "mchp__xec__pcr_8h.html":[4,0,5,18,4,56],
 "mchp__xec__pcr_8h.html#a2cd610ea67fc87ecd27269771fc4f0d9":[4,0,5,18,4,56,13],
@@ -249,5 +237,17 @@ var NAVTREEINDEX192 =
 "mcux__lpc__syscon__clock_8h.html#a4e6ec0fec25394c08bffa7c5ac03ed72":[4,0,5,18,4,57,134],
 "mcux__lpc__syscon__clock_8h.html#a4f142a3a6cf54650c0a9c1510d078e59":[4,0,5,18,4,57,5],
 "mcux__lpc__syscon__clock_8h.html#a5042a2326e8b6c7ed5d751362fb26454":[4,0,5,18,4,57,64],
-"mcux__lpc__syscon__clock_8h.html#a52d0d58c70bec6b054cd9d04110620d5":[4,0,5,18,4,57,55]
+"mcux__lpc__syscon__clock_8h.html#a52d0d58c70bec6b054cd9d04110620d5":[4,0,5,18,4,57,55],
+"mcux__lpc__syscon__clock_8h.html#a53c6b6b4fd0ca41960a831dc752e7d5f":[4,0,5,18,4,57,45],
+"mcux__lpc__syscon__clock_8h.html#a578082d4d2c1dba43eb273b138af5b04":[4,0,5,18,4,57,107],
+"mcux__lpc__syscon__clock_8h.html#a5afbfb7ac6f3da817ab539112a951e4e":[4,0,5,18,4,57,46],
+"mcux__lpc__syscon__clock_8h.html#a5cb5608e339cf546b02af5e57ce066d1":[4,0,5,18,4,57,84],
+"mcux__lpc__syscon__clock_8h.html#a5e27a3d810350ade92e2716fe3d8fa98":[4,0,5,18,4,57,14],
+"mcux__lpc__syscon__clock_8h.html#a5e5aa8dc1ab7aee30be7e3466d361d8a":[4,0,5,18,4,57,116],
+"mcux__lpc__syscon__clock_8h.html#a6221119101d1ebbbe579ecba94f9a5d7":[4,0,5,18,4,57,112],
+"mcux__lpc__syscon__clock_8h.html#a641f476f5f91248b24d35bdce912c781":[4,0,5,18,4,57,123],
+"mcux__lpc__syscon__clock_8h.html#a6935ee5a59d23138756ed39b2cc5aaae":[4,0,5,18,4,57,86],
+"mcux__lpc__syscon__clock_8h.html#a69bbe063f4e3a961d7cf5818e4538e09":[4,0,5,18,4,57,25],
+"mcux__lpc__syscon__clock_8h.html#a6b7707a2ab98ac2f9642a3c651b3b603":[4,0,5,18,4,57,106],
+"mcux__lpc__syscon__clock_8h.html#a6bad28e9c38d1ee8dceacedd6136bfc8":[4,0,5,18,4,57,124]
 };

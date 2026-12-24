@@ -1,17 +1,5 @@
 var NAVTREEINDEX108 =
 {
-"group__file__system__api.html#ga9e0dccc0d4235ff8bc4a745bc697e808":[2,16,10,52],
-"group__file__system__api.html#gaa0965d6d26ece16ee1300f815d31b4e8":[2,16,10,13],
-"group__file__system__api.html#gaa2bf80a27f8a142ea1d553631d43b77e":[2,16,10,29],
-"group__file__system__api.html#gaadff923f062ca8e916fdb1638ed5850e":[2,16,10,26],
-"group__file__system__api.html#gab10d479fc27aa73aab2f08342387fc98":[2,16,10,40],
-"group__file__system__api.html#gab17be11c60221cf65aaf5f70f373a68f":[2,16,10,39],
-"group__file__system__api.html#gab979f963a8372f98080f66e0f32c8df6":[2,16,10,49],
-"group__file__system__api.html#gaba7e07127777187eedcd6976d352ab76":[2,16,10,38],
-"group__file__system__api.html#gabc20c3ce66340c4c207aba3c88448fbf":[2,16,10,50],
-"group__file__system__api.html#gabe568c7cd0aef699b0c19385e33266d4":[2,16,10,14],
-"group__file__system__api.html#gabf1951701521cf8d47a29129ec8462dd":[2,16,10,46],
-"group__file__system__api.html#gac11f7ecef01b7758b6f8f70fdcd7089d":[2,16,10,8],
 "group__file__system__api.html#gacd31440cd0b10308e55a0484828ea2f3":[2,16,10,30],
 "group__file__system__api.html#gacf310c560f9076b5b4b6ab4192147211":[2,16,10,21],
 "group__file__system__api.html#gad44be87cbda3ddc48021ed16d515f564":[2,16,10,31],
@@ -249,5 +237,17 @@ var NAVTREEINDEX108 =
 "group__focaltech__pinctrl__macros.html#ga32beea1c0361e59470cc993f8e0935d3":[2,7,6],
 "group__focaltech__pinctrl__macros.html#ga4e6ec9d628e3226461d548c7a8c3e746":[2,7,9],
 "group__focaltech__pinctrl__macros.html#ga5584fa37e307e86c06ebfa958baae8ee":[2,7,7],
-"group__focaltech__pinctrl__macros.html#ga6d8326b6ee876988319d95306c88604d":[2,7,8]
+"group__focaltech__pinctrl__macros.html#ga6d8326b6ee876988319d95306c88604d":[2,7,8],
+"group__focaltech__pinctrl__macros.html#ga7298e4f2acb3abbdbf4e45c54fdc612e":[2,7,11],
+"group__focaltech__pinctrl__macros.html#ga73629b15019ef50e501c6e7108b71720":[2,7,1],
+"group__focaltech__pinctrl__macros.html#ga77df444c6f48dcb03dfada51e59044c8":[2,7,4],
+"group__focaltech__pinctrl__macros.html#ga8e813e8c342c92f9adbf5f664288f098":[2,7,2],
+"group__focaltech__pinctrl__macros.html#gabb7adc9443bb88a463292a1c42ce6f84":[2,7,5],
+"group__focaltech__pinctrl__macros.html#gac37936589f16744c9b1a07da1fde566f":[2,7,3],
+"group__focaltech__pinctrl__regs.html":[2,7,0],
+"group__focaltech__pinctrl__regs.html#ga24eb13707b966284e59d3808777dba78":[2,7,0,12],
+"group__focaltech__pinctrl__regs.html#ga2db3565c57c0e89edecfd8241e414b7f":[2,7,0,9],
+"group__focaltech__pinctrl__regs.html#ga3131554431ba1f6e565906bf9a8c0693":[2,7,0,8],
+"group__focaltech__pinctrl__regs.html#ga4bb2ac21789c7cb75dd2eec29e1307d6":[2,7,0,2],
+"group__focaltech__pinctrl__regs.html#ga52aeb69fb33364243221a154af98daf2":[2,7,0,6]
 };

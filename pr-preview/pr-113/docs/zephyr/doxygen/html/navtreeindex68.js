@@ -1,17 +1,5 @@
 var NAVTREEINDEX68 =
 {
-"group__arduino-nano-header.html#ga05006a5cac6c6d23f3f410e3944a3f3f":[2,5,16,0,3,20],
-"group__arduino-nano-header.html#ga05d6a731e786b1ee4d71b5040a0aeda0":[2,3,32,0,0,3,3],
-"group__arduino-nano-header.html#ga05d6a731e786b1ee4d71b5040a0aeda0":[2,5,16,0,3,3],
-"group__arduino-nano-header.html#ga0bdb76dea18413d7b2caf8e019c54c63":[2,3,32,0,0,3,5],
-"group__arduino-nano-header.html#ga0bdb76dea18413d7b2caf8e019c54c63":[2,5,16,0,3,5],
-"group__arduino-nano-header.html#ga10a83c38772c7ae983016fdbd1cafc43":[2,3,32,0,0,3,10],
-"group__arduino-nano-header.html#ga10a83c38772c7ae983016fdbd1cafc43":[2,5,16,0,3,10],
-"group__arduino-nano-header.html#ga29f1925e185fd39754ae12345ef1a1ad":[2,3,32,0,0,3,19],
-"group__arduino-nano-header.html#ga29f1925e185fd39754ae12345ef1a1ad":[2,5,16,0,3,19],
-"group__arduino-nano-header.html#ga3e01c2288e909f71f8333b952025a2c3":[2,3,32,0,0,3,8],
-"group__arduino-nano-header.html#ga3e01c2288e909f71f8333b952025a2c3":[2,5,16,0,3,8],
-"group__arduino-nano-header.html#ga42e92f22c118d61eba6c28fe8d398896":[2,3,32,0,0,3,23],
 "group__arduino-nano-header.html#ga42e92f22c118d61eba6c28fe8d398896":[2,5,16,0,3,23],
 "group__arduino-nano-header.html#ga431a5d43955f98f9cad321bd11bc3347":[2,3,32,0,0,3,2],
 "group__arduino-nano-header.html#ga431a5d43955f98f9cad321bd11bc3347":[2,5,16,0,3,2],
@@ -249,5 +237,17 @@ var NAVTREEINDEX68 =
 "group__b12__interface.html#ga035f4e4ba27f76094145571ebea97d73":[2,3,1,2,6],
 "group__b12__interface.html#ga0db43c4cc595cb76738cf24d97fa5228":[2,3,1,2,8],
 "group__b12__interface.html#ga2a879017d34392308d4c078178db8407":[2,3,1,2,9],
-"group__b12__interface.html#ga5ebbce02f5cb47de4565ef17d57ca25a":[2,3,1,2,3]
+"group__b12__interface.html#ga5ebbce02f5cb47de4565ef17d57ca25a":[2,3,1,2,3],
+"group__b12__interface.html#ga9ae800d490c2cbd3234a81c503649bdb":[2,3,1,2,7],
+"group__b12__interface.html#gaa327167a6bb6ee0c44b98faab708d1f2":[2,3,1,2,2],
+"group__b12__interface.html#gae32f7af00346f7baf968287eb874d880":[2,3,1,2,4],
+"group__b12__interface.html#gaeb039486c7826fe493e7f402212f2661":[2,3,1,2,5],
+"group__b12__interface.html#gga035f4e4ba27f76094145571ebea97d73a2d7dffa7a9a134e55d48bf3c699d96ef":[2,3,1,2,6,2],
+"group__b12__interface.html#gga035f4e4ba27f76094145571ebea97d73a376830bcd04da44b9a2215a6f10dcf22":[2,3,1,2,6,0],
+"group__b12__interface.html#gga035f4e4ba27f76094145571ebea97d73a8be0fd9ef5bc456b25964367388e3e48":[2,3,1,2,6,1],
+"group__b12__interface.html#gga9ae800d490c2cbd3234a81c503649bdba08527a826ab4639e4e6a72dc54c51bb2":[2,3,1,2,7,4],
+"group__b12__interface.html#gga9ae800d490c2cbd3234a81c503649bdba25c692e9f22c761de33f738e08bf4e30":[2,3,1,2,7,5],
+"group__b12__interface.html#gga9ae800d490c2cbd3234a81c503649bdba2b231ba4723445006b5993431064eb9c":[2,3,1,2,7,3],
+"group__b12__interface.html#gga9ae800d490c2cbd3234a81c503649bdba4109f85b375b5dbfd2eada250fc06425":[2,3,1,2,7,1],
+"group__b12__interface.html#gga9ae800d490c2cbd3234a81c503649bdba55bff2c1d47018dc7d175c178c6eefe6":[2,3,1,2,7,0]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX193 =
 {
-"mcux__lpc__syscon__clock_8h.html#a53c6b6b4fd0ca41960a831dc752e7d5f":[4,0,5,18,4,57,45],
-"mcux__lpc__syscon__clock_8h.html#a578082d4d2c1dba43eb273b138af5b04":[4,0,5,18,4,57,107],
-"mcux__lpc__syscon__clock_8h.html#a5afbfb7ac6f3da817ab539112a951e4e":[4,0,5,18,4,57,46],
-"mcux__lpc__syscon__clock_8h.html#a5cb5608e339cf546b02af5e57ce066d1":[4,0,5,18,4,57,84],
-"mcux__lpc__syscon__clock_8h.html#a5e27a3d810350ade92e2716fe3d8fa98":[4,0,5,18,4,57,14],
-"mcux__lpc__syscon__clock_8h.html#a5e5aa8dc1ab7aee30be7e3466d361d8a":[4,0,5,18,4,57,116],
-"mcux__lpc__syscon__clock_8h.html#a6221119101d1ebbbe579ecba94f9a5d7":[4,0,5,18,4,57,112],
-"mcux__lpc__syscon__clock_8h.html#a641f476f5f91248b24d35bdce912c781":[4,0,5,18,4,57,123],
-"mcux__lpc__syscon__clock_8h.html#a6935ee5a59d23138756ed39b2cc5aaae":[4,0,5,18,4,57,86],
-"mcux__lpc__syscon__clock_8h.html#a69bbe063f4e3a961d7cf5818e4538e09":[4,0,5,18,4,57,25],
-"mcux__lpc__syscon__clock_8h.html#a6b7707a2ab98ac2f9642a3c651b3b603":[4,0,5,18,4,57,106],
-"mcux__lpc__syscon__clock_8h.html#a6bad28e9c38d1ee8dceacedd6136bfc8":[4,0,5,18,4,57,124],
 "mcux__lpc__syscon__clock_8h.html#a6c0eba058e57afa427bb737597c2df97":[4,0,5,18,4,57,37],
 "mcux__lpc__syscon__clock_8h.html#a6c42df5400351c99bd761db7370951d9":[4,0,5,18,4,57,110],
 "mcux__lpc__syscon__clock_8h.html#a6edb49e04b4b5b8631e41d8996ea4f4d":[4,0,5,18,4,57,19],
@@ -249,5 +237,17 @@ var NAVTREEINDEX193 =
 "memory-attr_8h.html#a2020f22247371f4200f9968f75ac9bcb":[4,0,5,18,24,5,12],
 "memory-attr_8h.html#a292b651c06018870fb199b61eb2a20e3":[4,0,5,18,24,5,8],
 "memory-attr_8h.html#a2d0c09a13622358e4ef50da93455e5dd":[4,0,5,18,24,5,10],
-"memory-attr_8h.html#a5c56e38ef80dc9feb6f3353cac1ddbdf":[4,0,5,18,24,5,0]
+"memory-attr_8h.html#a5c56e38ef80dc9feb6f3353cac1ddbdf":[4,0,5,18,24,5,0],
+"memory-attr_8h.html#a6090422ffdac9177b6a6528b3ea4cc77":[4,0,5,18,24,5,9],
+"memory-attr_8h.html#a74b1e3dceed92cf63ed018e971c89573":[4,0,5,18,24,5,7],
+"memory-attr_8h.html#a971bc033e3971ff32aec78a917590f1a":[4,0,5,18,24,5,4],
+"memory-attr_8h.html#aa180a5da02572a4fe600573e2521abbe":[4,0,5,18,24,5,1],
+"memory-attr_8h.html#aaefc7bf33d8fa6d5151338cd23b84474":[4,0,5,18,24,5,3],
+"memory-attr_8h.html#acedd7086cb2240a69896611c58a654a1":[4,0,5,18,24,5,15],
+"memory-attr_8h.html#ada810aa72a8c0f34fcab7ffe3a3a582e":[4,0,5,18,24,5,6],
+"memory-attr_8h.html#adf502f055c516d85610d8a9b5bb7e546":[4,0,5,18,24,5,5],
+"memory-attr_8h.html#ae3f39518836c19ee2616f0ad11fda5dc":[4,0,5,18,24,5,14],
+"memory-attr_8h_source.html":[4,0,5,18,24,5],
+"memory_8h.html":[4,0,5,63,8],
+"memory_8h.html#a1890a7a1b7137b009e8488049ab36bf4":[4,0,5,63,8,0]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX128 =
 {
-"group__mem__slab__apis.html#ga7f0750f940b9a9f94b5c52373d4161f1":[2,14,19,2],
-"group__mem__slab__apis.html#ga90bdbb15f410991f54ba16025c24bc3c":[2,14,19,3],
-"group__mem__slab__apis.html#gaa1f44e30f4aee98b38e1ab5e93af505c":[2,14,19,11],
-"group__mem__slab__apis.html#gab16a46d8394aca18de740ad044a8734a":[2,14,19,4],
-"group__mem__slab__apis.html#gac76b96d7055e4ad94765c93530dd0720":[2,14,19,9],
-"group__mem__slab__apis.html#gae0e949c1c3476dd57bc0c0ed627d2346":[2,14,19,7],
-"group__mem__slab__apis.html#gae87577e2873cf746db69216a82f94aea":[2,14,19,8],
-"group__memory__attr__heap.html":[2,15,1],
-"group__memory__attr__heap.html#ga2a7ef3301abfdd263d86f529dc1ea0f8":[2,15,1,2],
-"group__memory__attr__heap.html#ga6ef058b960a23ae8c0e57a71f5518dab":[2,15,1,0],
-"group__memory__attr__heap.html#ga85301dfc19493a84e89f965ed793d576":[2,15,1,4],
-"group__memory__attr__heap.html#gac03747a12f19735fc1a66d324b19f367":[2,15,1,1],
 "group__memory__attr__heap.html#gac0d2db398f90a5bc76677c23552fba99":[2,15,1,3],
 "group__memory__attr__interface.html":[2,15,0],
 "group__memory__attr__interface.html#ga316e41444a0db6bb78ec0c1c4bdc832b":[2,15,0,1],
@@ -249,5 +237,17 @@ var NAVTREEINDEX128 =
 "group__midi__ump__mt.html":[2,1,2,1],
 "group__midi__ump__mt.html#ga235bf38958774c9ccc8864b98cff7ff9":[2,1,2,1,1],
 "group__midi__ump__mt.html#ga6b9f0ce12bbdcb92fb4003ba9d5ed3e3":[2,1,2,1,7],
-"group__midi__ump__mt.html#ga916fba3c7a01dfff98f94c700a585fd5":[2,1,2,1,2]
+"group__midi__ump__mt.html#ga916fba3c7a01dfff98f94c700a585fd5":[2,1,2,1,2],
+"group__midi__ump__mt.html#ga9f2ac215138eb6e958df9558547f805a":[2,1,2,1,4],
+"group__midi__ump__mt.html#gab8f194f60f1b5de7f050009275e44412":[2,1,2,1,5],
+"group__midi__ump__mt.html#gabe19506f8d84dbc84a46114768853d5b":[2,1,2,1,0],
+"group__midi__ump__mt.html#gae086e5899933e436715ed2321607ef36":[2,1,2,1,3],
+"group__midi__ump__mt.html#gae14fb523ae456ca3e49a86de7d197e55":[2,1,2,1,6],
+"group__midi__ump__stream.html":[2,1,2,4],
+"group__midi__ump__stream.html#ga27ee62e9a2c2f6e23de61d8f5c42c0a8":[2,1,2,4,8],
+"group__midi__ump__stream.html#ga7a6a56afd9298976899b0b2100b79223":[2,1,2,4,6],
+"group__midi__ump__stream.html#gaa964f1d5ebc6ffe3d360f9f4a303d0c7":[2,1,2,4,7],
+"group__midi__ump__stream.html#gac7134040f1026e2c4ee20286100b1312":[2,1,2,4,5],
+"group__midi__ump__stream.html#gacbefffaacf70b546d5b7055bcefe7f16":[2,1,2,4,4],
+"group__midi__ump__stream__format.html":[2,1,2,4,0]
 };

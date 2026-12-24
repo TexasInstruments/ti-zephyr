@@ -1,17 +1,5 @@
 var NAVTREEINDEX209 =
 {
-"numaker-m46x-pinctrl_8h.html#af158ce5aad92ba19f45bb9ec02552b9a":[4,0,5,18,32,60,453],
-"numaker-m46x-pinctrl_8h.html#af17916b800d5a4e769f46c11c54e00e3":[4,0,5,18,32,60,899],
-"numaker-m46x-pinctrl_8h.html#af1944a6b544ea5aa92b6f2c16734ea11":[4,0,5,18,32,60,376],
-"numaker-m46x-pinctrl_8h.html#af1e50b5e74dc2062ecdd22909d104dde":[4,0,5,18,32,60,741],
-"numaker-m46x-pinctrl_8h.html#af1edcfd9cc4ce1f36b021c913225ef4f":[4,0,5,18,32,60,172],
-"numaker-m46x-pinctrl_8h.html#af22913d69ce420cef2f75db4b5f31dbb":[4,0,5,18,32,60,946],
-"numaker-m46x-pinctrl_8h.html#af264e8fd4be6f715942b1be0a1c7f0e5":[4,0,5,18,32,60,1706],
-"numaker-m46x-pinctrl_8h.html#af2688ecbf1bc2e385e68398d3111fb1d":[4,0,5,18,32,60,1627],
-"numaker-m46x-pinctrl_8h.html#af277aca04f609992a569426075fb584b":[4,0,5,18,32,60,731],
-"numaker-m46x-pinctrl_8h.html#af27f8d9feda60674c0fc3c274d4870fe":[4,0,5,18,32,60,435],
-"numaker-m46x-pinctrl_8h.html#af30e0b32ff84e53f83453cf18bd5e64b":[4,0,5,18,32,60,1554],
-"numaker-m46x-pinctrl_8h.html#af31ebcf29423900f25386244f9ba59ee":[4,0,5,18,32,60,51],
 "numaker-m46x-pinctrl_8h.html#af37f595d39a55902c84f0b924651e6c8":[4,0,5,18,32,60,1037],
 "numaker-m46x-pinctrl_8h.html#af3846b0caf238f9a3242a4d2e83691ec":[4,0,5,18,32,60,867],
 "numaker-m46x-pinctrl_8h.html#af384c656d4f128d502d9a1e24843f6cc":[4,0,5,18,32,60,1330],
@@ -249,5 +237,17 @@ var NAVTREEINDEX209 =
 "numaker__m2l31x__clock_8h.html#a8e59ceb6473e9a050af9efeeeb79c72a":[4,0,5,18,4,64,191],
 "numaker__m2l31x__clock_8h.html#a8e63b55ca8e84958230453a54f3983b2":[4,0,5,18,4,64,190],
 "numaker__m2l31x__clock_8h.html#a8e7dec640447de9b571147cbe7fe6e26":[4,0,5,18,4,64,188],
-"numaker__m2l31x__clock_8h.html#a8f1802b4d8c733d098e6f457ea9ca0a8":[4,0,5,18,4,64,30]
+"numaker__m2l31x__clock_8h.html#a8f1802b4d8c733d098e6f457ea9ca0a8":[4,0,5,18,4,64,30],
+"numaker__m2l31x__clock_8h.html#a8fa0ed7befaebef4cf1b0c5d6d76531d":[4,0,5,18,4,64,155],
+"numaker__m2l31x__clock_8h.html#a900708a1f046331b4e4899fd8ba38b5d":[4,0,5,18,4,64,4],
+"numaker__m2l31x__clock_8h.html#a91180257d7b1436ac59a2b2c8b3878ff":[4,0,5,18,4,64,119],
+"numaker__m2l31x__clock_8h.html#a91226a1fd31413d76529f104d209823c":[4,0,5,18,4,64,182],
+"numaker__m2l31x__clock_8h.html#a913b0eed144c8d228a461dec3f0b49e6":[4,0,5,18,4,64,204],
+"numaker__m2l31x__clock_8h.html#a922653d8eb98a7a175366566506834d6":[4,0,5,18,4,64,217],
+"numaker__m2l31x__clock_8h.html#a92c903e3bf599d1484ad450cad512df4":[4,0,5,18,4,64,139],
+"numaker__m2l31x__clock_8h.html#a937c9db689672d3f6e53e6b0f5a680ae":[4,0,5,18,4,64,55],
+"numaker__m2l31x__clock_8h.html#a9444b25128c546730f2f95651d6a6d78":[4,0,5,18,4,64,15],
+"numaker__m2l31x__clock_8h.html#a94ec880c64c988ee05843c276ff2557a":[4,0,5,18,4,64,164],
+"numaker__m2l31x__clock_8h.html#a963952cad9b6b670e736875be75328e2":[4,0,5,18,4,64,273],
+"numaker__m2l31x__clock_8h.html#a96da4a8ec09af3cbf8ab34e1bccb7819":[4,0,5,18,4,64,270]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX276 =
 {
-"rts5912__clock_8h.html#a8882e68bbe234a434d1b13fee5caacca":[4,0,5,18,4,91,191],
-"rts5912__clock_8h.html#a895f3042a4e137212a8cf696a34224bf":[4,0,5,18,4,91,4],
-"rts5912__clock_8h.html#a8a295e3ddbebeddd82ade4aac4893e6e":[4,0,5,18,4,91,89],
-"rts5912__clock_8h.html#a8aefc2943d4d5927792cbc8f8bc52e75":[4,0,5,18,4,91,21],
-"rts5912__clock_8h.html#a8c5c57722186e059e84f3a26053a3424":[4,0,5,18,4,91,26],
-"rts5912__clock_8h.html#a8e2b6e860b4ba0b90e0eabbcae880154":[4,0,5,18,4,91,66],
-"rts5912__clock_8h.html#a8f7d12ed9ef9f362174398bdffed6ded":[4,0,5,18,4,91,105],
-"rts5912__clock_8h.html#a8fffb2f638d16443509ee44c135d2d48":[4,0,5,18,4,91,139],
-"rts5912__clock_8h.html#a93121e0e5846f96a1fd84714f973f3fd":[4,0,5,18,4,91,159],
-"rts5912__clock_8h.html#a937f4bd41146f73c26d3cc17b6ba5eea":[4,0,5,18,4,91,277],
-"rts5912__clock_8h.html#a9534643f7d9e365370c4f74a3608a0cd":[4,0,5,18,4,91,207],
-"rts5912__clock_8h.html#a96c9103bd180f2b111627976a8f9fc66":[4,0,5,18,4,91,158],
 "rts5912__clock_8h.html#a97e7326ae7da8cc26c6f5251d88ca136":[4,0,5,18,4,91,282],
 "rts5912__clock_8h.html#a983d30d665e0b15a1e57f3bf73d65873":[4,0,5,18,4,91,95],
 "rts5912__clock_8h.html#a9921b793bcc240b8437bf9a486fb7041":[4,0,5,18,4,91,181],
@@ -249,5 +237,17 @@ var NAVTREEINDEX276 =
 "rv32m1-pinctrl_8h.html#adc4ef31269f0084e7551566b199093df":[4,0,5,18,32,76,0],
 "rv32m1-pinctrl_8h_source.html":[4,0,5,18,32,76],
 "rx_2arch_8h.html":[4,0,5,2,8,0],
-"rx_2arch_8h.html#a1496f4f860a99f42e1aee15ce5c9b3e2":[4,0,5,2,8,0,6]
+"rx_2arch_8h.html#a1496f4f860a99f42e1aee15ce5c9b3e2":[4,0,5,2,8,0,6],
+"rx_2arch_8h.html#a1b827afafc622d412962f568b78726dc":[4,0,5,2,8,0,8],
+"rx_2arch_8h.html#a1e07bd4d6286e062b88f8e5c839b1daa":[4,0,5,2,8,0,4],
+"rx_2arch_8h.html#a3e8a7515c0c3b8de5a037ce5997c73b0":[4,0,5,2,8,0,5],
+"rx_2arch_8h.html#a6c6d57983c066fe8ab21a78f86f7adb3":[4,0,5,2,8,0,2],
+"rx_2arch_8h.html#aa2b2745d8e99b8730b44805f4d3bbf05":[4,0,5,2,8,0,7],
+"rx_2arch_8h.html#accdf8a59e00ac1c1fcedc18b78be4b8a":[4,0,5,2,8,0,0],
+"rx_2arch_8h.html#ae95db3ae6bb31cc46eb6f500341ad974":[4,0,5,2,8,0,1],
+"rx_2arch_8h.html#af0f8ad93611d93cd0626914837e761d3":[4,0,5,2,8,0,3],
+"rx_2arch_8h_source.html":[4,0,5,2,8,0],
+"rx_2arch__inlines_8h.html":[4,0,5,2,8,1],
+"rx_2arch__inlines_8h.html#a83c8ae933b0ec7d067569f17125c6a2c":[4,0,5,2,8,1,0],
+"rx_2arch__inlines_8h_source.html":[4,0,5,2,8,1]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX105 =
 {
-"group__dt__binding__arm64__mem__attr.html#ga2f7e2582fbfc8bbf777c050cc8c87b72":[2,0,4],
-"group__dt__binding__arm64__mem__attr.html#ga4216fccf33e85298201bbecfba1058d5":[2,0,6],
-"group__dt__binding__arm64__mem__attr.html#ga5d148b0487b8e5dc0a339bb2e05283d6":[2,0,1],
-"group__dt__binding__arm64__mem__attr.html#ga64f54cad642846cc315974f8e40613ab":[2,0,3],
-"group__dt__binding__arm64__mem__attr.html#ga80dbfd80717fd17cccbf23a8ff09eb09":[2,0,7],
-"group__dt__binding__arm64__mem__attr.html#ga967162f16b8b8eff8d8cd02177df4b28":[2,0,2],
-"group__dt__binding__arm64__mem__attr.html#gabc7103064d41c7ad5585889318f47457":[2,0,5],
-"group__dt__binding__arm64__mem__attr.html#gaf5166e923a16712bbfc13f50ee8fa430":[2,0,0],
-"group__dummy.html":[2,2,7,13],
-"group__dvp-20pin-connector.html":[2,3,32,0,0,4],
-"group__dvp-20pin-connector.html":[2,5,16,0,4],
-"group__dvp-20pin-connector.html#ga04cf72a20be635abecda90bf270e24f6":[2,3,32,0,0,4,3],
 "group__dvp-20pin-connector.html#ga04cf72a20be635abecda90bf270e24f6":[2,5,16,0,4,3],
 "group__dvp-20pin-connector.html#ga070ade610145532b5604dea74889f352":[2,3,32,0,0,4,6],
 "group__dvp-20pin-connector.html#ga070ade610145532b5604dea74889f352":[2,5,16,0,4,6],
@@ -249,5 +237,17 @@ var NAVTREEINDEX105 =
 "group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aa075b359a98779f42bc9447adc1b27a2":[2,3,25,24,29],
 "group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aa4c8c69475b48d88302066823d2f3592":[2,3,25,24,9],
 "group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aa87af5b5de184238e5f371851aaee692":[2,3,25,24,16],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aae0a3fd882c5765db33a4e7bd05e1ab1":[2,3,25,24,21]
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aae0a3fd882c5765db33a4e7bd05e1ab1":[2,3,25,24,21],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab4e6f770d2a8f8b0f2d2be6c392f92de":[2,3,25,24,30],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab4f0bedd5717660cc8cac2d85c6c3d18":[2,3,25,24,10],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab880a7156e489d5f7b8f78550e72b166":[2,3,25,24,0],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab9deb0dd6d4e878eff6413ddc34bb36c":[2,3,25,24,14],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aba8b891a643ca567966d091963be4615":[2,3,25,24,13],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35abe28432b566619d8c6cce5e5034e5333":[2,3,25,24,28],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ac4b4e30c097a4ef49f21549a799e1e13":[2,3,25,24,2],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ac8c015227c6d6c2441ea811faa543b5a":[2,3,25,24,32],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad14b4b7a25141346bfefc507c588a238":[2,3,25,24,6],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad3319083735295454bc59b742988cfca":[2,3,25,24,41],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad99ea62f91b40c8926cda944928e3631":[2,3,25,24,22],
+"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad9b6bb998bea0bc983ab8a6c452d52a1":[2,3,25,24,33]
 };

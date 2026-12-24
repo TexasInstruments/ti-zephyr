@@ -1,17 +1,5 @@
 var NAVTREEINDEX158 =
 {
-"group__virtual.html#gabadf14eaa02978cde7030c99ddd3e279":[2,2,7,68,5],
-"group__virtual.html#gga8f188f5c2f19960d7113da52aefe8091a097c314c36dc5f7129f1c8bb1e110071":[2,2,7,68,4,0],
-"group__virtual.html#gga8f188f5c2f19960d7113da52aefe8091a145ffaeae08793e4c93ea7be320efe2b":[2,2,7,68,4,3],
-"group__virtual.html#gga8f188f5c2f19960d7113da52aefe8091a1ce35cd2b3312437b51d7440da2efaed":[2,2,7,68,4,2],
-"group__virtual.html#gga8f188f5c2f19960d7113da52aefe8091a5d496813292edfe8156484450fc7d83b":[2,2,7,68,4,1],
-"group__virtual__mgmt.html":[2,2,7,69],
-"group__vlan__api.html":[2,2,7,18],
-"group__vlan__api.html#ga06b2977281f627ebb9529512aecc20dd":[2,2,7,18,7],
-"group__vlan__api.html#ga090648b166db1dc5ee9db71bfba1f97b":[2,2,7,18,2],
-"group__vlan__api.html#ga665458f4b8f9c83ea0c1609207d3dd70":[2,2,7,18,1],
-"group__vlan__api.html#ga6fcea099258c6be9c7cbfbd92fd4e8ab":[2,2,7,18,5],
-"group__vlan__api.html#gad12123bb6c9920f21a6faed0e9bf70a6":[2,2,7,18,4],
 "group__vlan__api.html#gad1db5bb85a9744c8a8af8d2e1ebcfe69":[2,2,7,18,0],
 "group__vlan__api.html#gadee54f9a2af345dd3981f39d73e1bc10":[2,2,7,18,6],
 "group__vlan__api.html#gafc746a075a23e4ad2c1c76328a8d773a":[2,2,7,18,3],
@@ -249,5 +237,17 @@ var NAVTREEINDEX158 =
 "group__wifi__mgmt.html#gad34b366f1c315207ce0da587ca96d8d8":[2,2,7,71,98],
 "group__wifi__mgmt.html#gad3709d07aaa3ed59b48f9dd7bd181989":[2,2,7,71,137],
 "group__wifi__mgmt.html#gad62c60666c9fdffe2e0e9c4388f87886":[2,2,7,71,93],
-"group__wifi__mgmt.html#gad78536ce1f30accfa45f258b6bf8c73d":[2,2,7,71,156]
+"group__wifi__mgmt.html#gad78536ce1f30accfa45f258b6bf8c73d":[2,2,7,71,156],
+"group__wifi__mgmt.html#gad7c3b99c974b342935180a28fdc5ddfc":[2,2,7,71,90],
+"group__wifi__mgmt.html#gad9614d2368f8399850aaec05e40bdc78":[2,2,7,71,58],
+"group__wifi__mgmt.html#gad98099584d2222ede93aba42b1fbaff0":[2,2,7,71,107],
+"group__wifi__mgmt.html#gadb125925e851bf7569424cd4295e7712":[2,2,7,71,166],
+"group__wifi__mgmt.html#gadb21d49f64e04fba59433e51d5b3481c":[2,2,7,71,159],
+"group__wifi__mgmt.html#gadd9b5b206c7ee2e40c30a37c7b4fc002":[2,2,7,71,47],
+"group__wifi__mgmt.html#gadde31a04fa25ed805115c6b31854cd9c":[2,2,7,71,130],
+"group__wifi__mgmt.html#gadee15c6a492a8ee13bea43812debb5d9":[2,2,7,71,145],
+"group__wifi__mgmt.html#gadfcff8ac6645c5b6b8645c1612ad4e3a":[2,2,7,71,40],
+"group__wifi__mgmt.html#gae013eee6d6b74126c29d6ca7b2036310":[2,2,7,71,173],
+"group__wifi__mgmt.html#gae129d0783276e662575af2314eef86cd":[2,2,7,71,121],
+"group__wifi__mgmt.html#gae2fd55924f4078187431f7a1184f217f":[2,2,7,71,86]
 };

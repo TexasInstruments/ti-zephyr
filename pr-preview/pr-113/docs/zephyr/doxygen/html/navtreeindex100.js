@@ -1,17 +1,5 @@
 var NAVTREEINDEX100 =
 {
-"group__dai__interface.html":[2,3,18],
-"group__dai__interface.html#ga040f4515aa67efb3a840b9b5e323d016":[2,3,18,26],
-"group__dai__interface.html#ga0b27e890e1612a8afaa7b59d5293dc51":[2,3,18,15],
-"group__dai__interface.html#ga0be1a87283a39f697e1eb4b4ab4bcdfe":[2,3,18,20],
-"group__dai__interface.html#ga18f708594ea85d6b893906336047c3a5":[2,3,18,12],
-"group__dai__interface.html#ga1adb2bf389fea3483361eaea078a7262":[2,3,18,25],
-"group__dai__interface.html#ga222336d75578f180ccf7f46f977fc12c":[2,3,18,23],
-"group__dai__interface.html#ga28ecaa76e8c6f4c32ffec6d6368bada0":[2,3,18,21],
-"group__dai__interface.html#ga2a51e43f9a14435a64e428df0b393703":[2,3,18,6],
-"group__dai__interface.html#ga3fa4c114ad6a3dd6a6015b6ab3d119a2":[2,3,18,11],
-"group__dai__interface.html#ga6588501e0369ddf1bc4c04a2e293bc2b":[2,3,18,24],
-"group__dai__interface.html#ga6d98d1f42bcaba0eefef41bc96a04bc5":[2,3,18,22],
 "group__dai__interface.html#ga840116b8b56fd0263a17791e7156975d":[2,3,18,9],
 "group__dai__interface.html#ga8891542769e33930342bb5039b57fda8":[2,3,18,5],
 "group__dai__interface.html#ga8e0fa728ad9353ed008ba293808ab371":[2,3,18,16],
@@ -249,5 +237,17 @@ var NAVTREEINDEX100 =
 "group__devicetree-dmas.html#ga8c148fc826dee34f5e4601f4a7aa9f55":[2,5,14,5],
 "group__devicetree-dmas.html#gab789e18935628f40d80f3b64ca5cbe80":[2,3,21,0,6],
 "group__devicetree-dmas.html#gab789e18935628f40d80f3b64ca5cbe80":[2,5,14,6],
-"group__devicetree-dmas.html#gac74e56d90f8abe4bb0b53acddb618a3a":[2,3,21,0,4]
+"group__devicetree-dmas.html#gac74e56d90f8abe4bb0b53acddb618a3a":[2,3,21,0,4],
+"group__devicetree-dmas.html#gac74e56d90f8abe4bb0b53acddb618a3a":[2,5,14,4],
+"group__devicetree-dmas.html#gad098f0b51ee1f629c1259ca346f49303":[2,3,21,0,12],
+"group__devicetree-dmas.html#gad098f0b51ee1f629c1259ca346f49303":[2,5,14,12],
+"group__devicetree-dmas.html#gad4e1a8f22b8943328df2a3f8f2a149b7":[2,3,21,0,8],
+"group__devicetree-dmas.html#gad4e1a8f22b8943328df2a3f8f2a149b7":[2,5,14,8],
+"group__devicetree-dmas.html#gad60c155da3d850a61365ca7d12dc1813":[2,3,21,0,14],
+"group__devicetree-dmas.html#gad60c155da3d850a61365ca7d12dc1813":[2,5,14,14],
+"group__devicetree-dmas.html#gaff634d5b2a342c73f001a5ee64b70829":[2,3,21,0,13],
+"group__devicetree-dmas.html#gaff634d5b2a342c73f001a5ee64b70829":[2,5,14,13],
+"group__devicetree-fixed-partition.html":[2,5,15],
+"group__devicetree-fixed-partition.html#ga14a8091e4a46de4314c5bbacc0451726":[2,5,15,4],
+"group__devicetree-fixed-partition.html#ga1bff6b50b50e9c926a7779d9ee2aaba3":[2,5,15,7]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX145 =
 {
-"group__spinlock__apis.html#gaa54fc60d17d1033276aed4605671ed8e":[2,14,29,6],
-"group__spinlock__apis.html#gaac60da4347f5b29ff8c4e5f24c99b3bf":[2,14,29,4],
-"group__spinlock__apis.html#gacacd3d3bbd31416dbbf6a0239be82ef0":[2,14,29,3],
-"group__spsc__buf.html":[2,21,0,12],
-"group__spsc__buf.html#ga01f1a8120df7afe197f5ed9d1c667370":[2,21,0,12,5],
-"group__spsc__buf.html#ga02955c21404d71ac3ceeb9aa82cb18af":[2,21,0,12,8],
-"group__spsc__buf.html#ga24d4cc2a41fd2c42c6085e106bf71c0c":[2,21,0,12,14],
-"group__spsc__buf.html#ga28ea4f10fcab4d04f9e831f2057822ca":[2,21,0,12,11],
-"group__spsc__buf.html#ga44485fd6756810f56c6bf7d41b3b447c":[2,21,0,12,7],
-"group__spsc__buf.html#ga492c895f1723567445ce23c73ed3d0ef":[2,21,0,12,15],
-"group__spsc__buf.html#ga664da6f26fd99e7f1ce76828273408a0":[2,21,0,12,10],
-"group__spsc__buf.html#ga6727d38e40a780f9116d5d7b1c0ae8c4":[2,21,0,12,9],
 "group__spsc__buf.html#ga6db38d6a0200a2468db02815cfe3bb6e":[2,21,0,12,13],
 "group__spsc__buf.html#gae3f455db53147709d40a7a86406a9311":[2,21,0,12,12],
 "group__spsc__buf.html#gaec777dd30be52c1773dcf9e9ec1f6f9d":[2,21,0,12,6],
@@ -249,5 +237,17 @@ var NAVTREEINDEX145 =
 "group__st-morpho-header.html#gaab2a3b7a8debcf2201a5eb1dd187276c":[2,3,32,0,0,6,19],
 "group__st-morpho-header.html#gaab2a3b7a8debcf2201a5eb1dd187276c":[2,5,16,0,6,19],
 "group__st-morpho-header.html#gaab51e14dc3e206f23eaa178c14e80855":[2,3,32,0,0,6,46],
-"group__st-morpho-header.html#gaab51e14dc3e206f23eaa178c14e80855":[2,5,16,0,6,46]
+"group__st-morpho-header.html#gaab51e14dc3e206f23eaa178c14e80855":[2,5,16,0,6,46],
+"group__st-morpho-header.html#gaac0ba09c411ce7c44552dca49241b70a":[2,3,32,0,0,6,131],
+"group__st-morpho-header.html#gaac0ba09c411ce7c44552dca49241b70a":[2,5,16,0,6,131],
+"group__st-morpho-header.html#gaacdb9fc891e6f8bc7cf4a8fc029b905d":[2,3,32,0,0,6,63],
+"group__st-morpho-header.html#gaacdb9fc891e6f8bc7cf4a8fc029b905d":[2,5,16,0,6,63],
+"group__st-morpho-header.html#gaaea5071983ac3c4e1e0a424711082e41":[2,3,32,0,0,6,111],
+"group__st-morpho-header.html#gaaea5071983ac3c4e1e0a424711082e41":[2,5,16,0,6,111],
+"group__st-morpho-header.html#gab13b526b90284fe6fc3584caafe40617":[2,3,32,0,0,6,85],
+"group__st-morpho-header.html#gab13b526b90284fe6fc3584caafe40617":[2,5,16,0,6,85],
+"group__st-morpho-header.html#gab14501c9564b5135fe0abead9c92f209":[2,3,32,0,0,6,39],
+"group__st-morpho-header.html#gab14501c9564b5135fe0abead9c92f209":[2,5,16,0,6,39],
+"group__st-morpho-header.html#gab15f6b8145acea22d7239ae42287551e":[2,3,32,0,0,6,132],
+"group__st-morpho-header.html#gab15f6b8145acea22d7239ae42287551e":[2,5,16,0,6,132]
 };

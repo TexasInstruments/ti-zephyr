@@ -1,17 +1,5 @@
 var NAVTREEINDEX218 =
 {
-"nxp-s32-xspi_8h.html#a4396f9fd1dda188e03647dda7ad49e9a":[4,0,5,18,49,0,2],
-"nxp-s32-xspi_8h.html#a8dc8c1de658b3fbc73cd40a63637b6c9":[4,0,5,18,49,0,0],
-"nxp-s32-xspi_8h_source.html":[4,0,5,18,49,0],
-"nxp-siul2-gpio_8h.html":[4,0,5,18,14,28],
-"nxp-siul2-gpio_8h.html#a6d3cd1e26c9e8cc5880dee8b2687b539":[4,0,5,18,14,28,0],
-"nxp-siul2-gpio_8h_source.html":[4,0,5,18,14,28],
-"nxp-siul2-pinctrl_8h.html":[4,0,5,18,32,62],
-"nxp-siul2-pinctrl_8h.html#a16e9ed31915244fbec867833ab9f2318":[4,0,5,18,32,62,18],
-"nxp-siul2-pinctrl_8h.html#a1868bbbebae4daf3d1a1df7c34eef660":[4,0,5,18,32,62,12],
-"nxp-siul2-pinctrl_8h.html#a1e5eca64c385376038ba7c1e39bcc742":[4,0,5,18,32,62,21],
-"nxp-siul2-pinctrl_8h.html#a239c909d58b0e8f688c0111f7e0913fe":[4,0,5,18,32,62,9],
-"nxp-siul2-pinctrl_8h.html#a2c2a33e5586eaf07dd3764b54f055821":[4,0,5,18,32,62,0],
 "nxp-siul2-pinctrl_8h.html#a3029b55eec45043889d081b9cabb2ee9":[4,0,5,18,32,62,19],
 "nxp-siul2-pinctrl_8h.html#a316d51cda9462e7bda0049b30f853e37":[4,0,5,18,32,62,1],
 "nxp-siul2-pinctrl_8h.html#a33cb58d26acc34048d4d929276ea1fe7":[4,0,5,18,32,62,15],
@@ -249,5 +237,17 @@ var NAVTREEINDEX218 =
 "nxp__nx20p3483_8h.html#aad5dabb5f3fc9c58caacdf46f0fb2679":[4,0,5,18,46,0,8],
 "nxp__nx20p3483_8h.html#ad23e7f07522a6a3cd3e25ceec5d4ee4b":[4,0,5,18,46,0,10],
 "nxp__nx20p3483_8h.html#ad6f168c120300621e64501b60281595c":[4,0,5,18,46,0,13],
-"nxp__nx20p3483_8h.html#adcca7412607bffd0ce9829f5be057fde":[4,0,5,18,46,0,22]
+"nxp__nx20p3483_8h.html#adcca7412607bffd0ce9829f5be057fde":[4,0,5,18,46,0,22],
+"nxp__nx20p3483_8h.html#afe418b67bd88404754160e81dd11513f":[4,0,5,18,46,0,14],
+"nxp__nx20p3483_8h_source.html":[4,0,5,18,46,0],
+"nxp__os__timer_8h.html":[4,0,5,16,52,4],
+"nxp__os__timer_8h_source.html":[4,0,5,16,52,4],
+"nxp__pint_8h.html":[4,0,5,16,25,24],
+"nxp__pint_8h.html#a086336be48bc780034f74dbd5aff0bd9":[4,0,5,16,25,24,5],
+"nxp__pint_8h.html#a45daffb706e6e51fb805d1bfbd1c4144":[4,0,5,16,25,24,2],
+"nxp__pint_8h.html#a5ceee20d9c423fe9f80e1d72540b4c73":[4,0,5,16,25,24,0],
+"nxp__pint_8h.html#aaa54294fced53ad82eefe02f8c4250e2":[4,0,5,16,25,24,4],
+"nxp__pint_8h.html#abdfe420166b4d28fd7be112b561228bc":[4,0,5,16,25,24,3],
+"nxp__pint_8h.html#ad7ec8dddcc5a404f38d8d5bb16775a9a":[4,0,5,16,25,24,6],
+"nxp__pint_8h.html#aea62e6522d0de4c0ce63ae04b2d36f7c":[4,0,5,16,25,24,1]
 };

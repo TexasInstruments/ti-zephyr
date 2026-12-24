@@ -1,17 +1,5 @@
 var NAVTREEINDEX266 =
 {
-"realtek-rts5912-pinctrl_8h.html#af5aa6f81b75e84553e31401a798266f5":[4,0,5,18,32,66,25],
-"realtek-rts5912-pinctrl_8h.html#af6ac5662dc1122df9934acdfda1a972f":[4,0,5,18,32,66,17],
-"realtek-rts5912-pinctrl_8h.html#af8faf52c5ea35defe026cb4f6cc95cdc":[4,0,5,18,32,66,21],
-"realtek-rts5912-pinctrl_8h_source.html":[4,0,5,18,32,66],
-"reboot_8h.html":[4,0,5,55,54],
-"reboot_8h.html#a18abe5d5b8089e8429c25bafa5e76d3d":[4,0,5,55,54,2],
-"reboot_8h.html#a956528997e1fa2cf52f3795b95dcc01b":[4,0,5,55,54,1],
-"reboot_8h.html#aa2589ee8e2e252dedeee80ec0f58ed15":[4,0,5,55,54,0],
-"reboot_8h_source.html":[4,0,5,55,54],
-"regmap_8h.html":[4,0,5,47,2],
-"regmap_8h.html#a3a3c3ee815644c5bb902632d4b3640ad":[4,0,5,47,2,6],
-"regmap_8h.html#aa75738a91bc261196c140a9899ef3026":[4,0,5,47,2,2],
 "regmap_8h.html#aa75738a91bc261196c140a9899ef3026a0d014a0d843d6e8bae70039ef03fcf4a":[4,0,5,47,2,2,0],
 "regmap_8h.html#aa75738a91bc261196c140a9899ef3026a79d24e2954651825c0919c340303fddb":[4,0,5,47,2,2,2],
 "regmap_8h.html#aa75738a91bc261196c140a9899ef3026a87c63acc8f06c06078d4f86ab65fffa3":[4,0,5,47,2,2,1],
@@ -249,5 +237,17 @@ var NAVTREEINDEX266 =
 "renesas__rz__cgc_8h.html#ac303412a881625281bce2f3f9a20f352":[4,0,5,16,5,31,2],
 "renesas__rz__cgc_8h.html#ae05eccc27dccf3896e0eb771ca328902":[4,0,5,16,5,31,3],
 "renesas__rz__cgc_8h.html#afaf026fec58c9ba14630f8d9257a847a":[4,0,5,16,5,31,4],
-"renesas__rz__cgc_8h_source.html":[4,0,5,16,5,31]
+"renesas__rz__cgc_8h_source.html":[4,0,5,16,5,31],
+"renesas__rz__dma_8h.html":[4,0,5,18,10,19],
+"renesas__rz__dma_8h.html#a05c3af12ddbc5abc07a635ee3dc184d8":[4,0,5,18,10,19,22],
+"renesas__rz__dma_8h.html#a06c39443f03c6bf1f4a10a46492a4fcf":[4,0,5,18,10,19,21],
+"renesas__rz__dma_8h.html#a0e47b6a3c30b6157d99d397641c672c1":[4,0,5,18,10,19,26],
+"renesas__rz__dma_8h.html#a11c53b4c6de9c71d7b443ef02c2b9384":[4,0,5,18,10,19,17],
+"renesas__rz__dma_8h.html#a16018c672b1ff17d2065617e1145ce85":[4,0,5,18,10,19,7],
+"renesas__rz__dma_8h.html#a1a95a59ace78fbfadbfdb113975ee361":[4,0,5,18,10,19,10],
+"renesas__rz__dma_8h.html#a272bea303fa2484c83a197831b17ea75":[4,0,5,18,10,19,27],
+"renesas__rz__dma_8h.html#a2b81e575b015aab7551dd910d5c8204d":[4,0,5,18,10,19,16],
+"renesas__rz__dma_8h.html#a34bf5afed49353a0ecdff99cff12bd95":[4,0,5,18,10,19,6],
+"renesas__rz__dma_8h.html#a35c2cf645fd17892b06760e79e7799e0":[4,0,5,18,10,19,0],
+"renesas__rz__dma_8h.html#a3dc76a9c51aa176eecf2fb0a7c58ce05":[4,0,5,18,10,19,15]
 };

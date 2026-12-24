@@ -1,17 +1,5 @@
 var NAVTREEINDEX281 =
 {
-"shell__rpmsg_8h.html#a486b7ee360b0cb75ab6df977464c4878":[4,0,5,51,8,3],
-"shell__rpmsg_8h.html#a9189ca38b2b0d084a9169828abcf91d7":[4,0,5,51,8,5],
-"shell__rpmsg_8h.html#a95bbdb52f1dab7231087cc94fba5a62c":[4,0,5,51,8,2],
-"shell__rpmsg_8h.html#adf66e74fc7cf312979d8b79d4dffbbf5":[4,0,5,51,8,4],
-"shell__rpmsg_8h_source.html":[4,0,5,51,8],
-"shell__rtt_8h.html":[4,0,5,51,9],
-"shell__rtt_8h.html#a58deb777f206a6afbc77c9d047204c7a":[4,0,5,51,9,1],
-"shell__rtt_8h.html#a74ccc10cf40cd54f6d4d28f5e62f3091":[4,0,5,51,9,2],
-"shell__rtt_8h.html#a981a63a78fb537843526cb19cdd667e4":[4,0,5,51,9,3],
-"shell__rtt_8h_source.html":[4,0,5,51,9],
-"shell__string__conv_8h.html":[4,0,5,51,10],
-"shell__string__conv_8h.html#a2a3fc802d8a4d13e49024ee5546d62a6":[4,0,5,51,10,1],
 "shell__string__conv_8h.html#a635c05cc9a2e84b6438402334587d537":[4,0,5,51,10,3],
 "shell__string__conv_8h.html#aabc3fbdfdc2c3cbd4cd41dc97309aea4":[4,0,5,51,10,0],
 "shell__string__conv_8h.html#ac7928525a22e053d1dea44995c8198b9":[4,0,5,51,10,2],
@@ -249,5 +237,17 @@ var NAVTREEINDEX281 =
 "silabs-adc_8h.html#a003bb5c9f7590feb9706aae237932af2":[4,0,5,18,1,17,35],
 "silabs-adc_8h.html#a0236011d3ec6581f8b6b3a1815cdab98":[4,0,5,18,1,17,67],
 "silabs-adc_8h.html#a054b25a920bb2c69a279cf8abd4ceb3d":[4,0,5,18,1,17,49],
-"silabs-adc_8h.html#a0a4818ce30f117dcfe00f2f3c36ee29e":[4,0,5,18,1,17,19]
+"silabs-adc_8h.html#a0a4818ce30f117dcfe00f2f3c36ee29e":[4,0,5,18,1,17,19],
+"silabs-adc_8h.html#a0d95e53263e6f9d81d3c8943a2528bba":[4,0,5,18,1,17,34],
+"silabs-adc_8h.html#a11338173315ccdc6d646e11db4502c35":[4,0,5,18,1,17,25],
+"silabs-adc_8h.html#a13f8688b6615f2ea98a384205e642948":[4,0,5,18,1,17,61],
+"silabs-adc_8h.html#a157a18d5e9f0646a884e58ed4a16971e":[4,0,5,18,1,17,28],
+"silabs-adc_8h.html#a15de625ff8ec01d61f75a16e64891a36":[4,0,5,18,1,17,17],
+"silabs-adc_8h.html#a181c6efb18e6f1f8e88f895c9c06a2bb":[4,0,5,18,1,17,31],
+"silabs-adc_8h.html#a1865e9caafa9bd81462a90c416f3dd31":[4,0,5,18,1,17,6],
+"silabs-adc_8h.html#a1b845cdb16de1228f1b315a8e6b1b362":[4,0,5,18,1,17,68],
+"silabs-adc_8h.html#a1d95665004651be5690df6514963c998":[4,0,5,18,1,17,75],
+"silabs-adc_8h.html#a1e1fd182523dec625a3b22a63a6842f8":[4,0,5,18,1,17,0],
+"silabs-adc_8h.html#a1e5e52ee545dc7bbecb6a9d3c2375081":[4,0,5,18,1,17,70],
+"silabs-adc_8h.html#a2e79855494312988073fef58f43c3418":[4,0,5,18,1,17,2]
 };

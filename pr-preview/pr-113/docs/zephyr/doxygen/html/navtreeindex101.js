@@ -1,17 +1,5 @@
 var NAVTREEINDEX101 =
 {
-"group__devicetree-dmas.html#gac74e56d90f8abe4bb0b53acddb618a3a":[2,5,14,4],
-"group__devicetree-dmas.html#gad098f0b51ee1f629c1259ca346f49303":[2,3,21,0,12],
-"group__devicetree-dmas.html#gad098f0b51ee1f629c1259ca346f49303":[2,5,14,12],
-"group__devicetree-dmas.html#gad4e1a8f22b8943328df2a3f8f2a149b7":[2,3,21,0,8],
-"group__devicetree-dmas.html#gad4e1a8f22b8943328df2a3f8f2a149b7":[2,5,14,8],
-"group__devicetree-dmas.html#gad60c155da3d850a61365ca7d12dc1813":[2,3,21,0,14],
-"group__devicetree-dmas.html#gad60c155da3d850a61365ca7d12dc1813":[2,5,14,14],
-"group__devicetree-dmas.html#gaff634d5b2a342c73f001a5ee64b70829":[2,3,21,0,13],
-"group__devicetree-dmas.html#gaff634d5b2a342c73f001a5ee64b70829":[2,5,14,13],
-"group__devicetree-fixed-partition.html":[2,5,15],
-"group__devicetree-fixed-partition.html#ga14a8091e4a46de4314c5bbacc0451726":[2,5,15,4],
-"group__devicetree-fixed-partition.html#ga1bff6b50b50e9c926a7779d9ee2aaba3":[2,5,15,7],
 "group__devicetree-fixed-partition.html#ga3484bb9a0cd8c2a4d971989dc58c194e":[2,5,15,8],
 "group__devicetree-fixed-partition.html#ga444fa975d314c342268a6d211627c3d1":[2,5,15,1],
 "group__devicetree-fixed-partition.html#ga9e6ffb2c5a623d9e49333302f8e1a834":[2,5,15,9],
@@ -249,5 +237,17 @@ var NAVTREEINDEX101 =
 "group__devicetree-inst.html#gaaebc5c643b60319f7e767e46ca226729":[2,5,10,66],
 "group__devicetree-inst.html#gab1152c9f069c69b0269c1a4e744b9dd9":[2,5,10,93],
 "group__devicetree-inst.html#gab176ff07912cea915c811406e8f5e386":[2,5,10,46],
-"group__devicetree-inst.html#gab29f18e52d7475245c9fbeb4cd8e7769":[2,5,10,50]
+"group__devicetree-inst.html#gab29f18e52d7475245c9fbeb4cd8e7769":[2,5,10,50],
+"group__devicetree-inst.html#gab3d2f48ad95c4e2af76eed5e34735b18":[2,5,10,4],
+"group__devicetree-inst.html#gab67721b2b1d405adb980e3dcff17ef61":[2,5,10,35],
+"group__devicetree-inst.html#gab8083dae430aeb93a967bbf98aa9eefc":[2,5,10,67],
+"group__devicetree-inst.html#gaba47dcabd8754eda87e35efd7289f976":[2,5,10,89],
+"group__devicetree-inst.html#gabb45132ef78818512c02bdf1f5a38068":[2,5,10,47],
+"group__devicetree-inst.html#gabec43df3451bd917120b283d76c57054":[2,5,10,45],
+"group__devicetree-inst.html#gabf127c8370af849d2b5560e87ee04809":[2,5,10,49],
+"group__devicetree-inst.html#gac5768077e2a3d14a69efc653cfc59d5d":[2,5,10,101],
+"group__devicetree-inst.html#gac6dd19b2b6e603c11701cd07daec73d3":[2,5,10,27],
+"group__devicetree-inst.html#gac70fcf3052d9dfa949d7e197fece1413":[2,5,10,23],
+"group__devicetree-inst.html#gacecb46743315738dcd9a0765ea78276a":[2,5,10,10],
+"group__devicetree-inst.html#gad027963bdf159942cf6fb28b04e8d48e":[2,5,10,76]
 };

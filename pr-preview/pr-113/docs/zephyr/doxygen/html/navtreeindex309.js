@@ -1,17 +1,5 @@
 var NAVTREEINDEX309 =
 {
-"structbt__hci__evt__pin__code__req.html":[3,0,605],
-"structbt__hci__evt__pin__code__req.html#a8649a30cd8c7ecf9ee006ddc2e625908":[3,0,605,0],
-"structbt__hci__evt__remote__ext__features.html":[3,0,606],
-"structbt__hci__evt__remote__ext__features.html#a0191b80b4f4d5360972faa6d5edf5055":[3,0,606,1],
-"structbt__hci__evt__remote__ext__features.html#a084199f8e30669c2a1a631af26c0d69a":[3,0,606,0],
-"structbt__hci__evt__remote__ext__features.html#a4f1d489aaa5626e485d34a9ae4cf9a34":[3,0,606,4],
-"structbt__hci__evt__remote__ext__features.html#aeece2b8d46f4a3713d63df29058f2d9c":[3,0,606,3],
-"structbt__hci__evt__remote__ext__features.html#afa577407f4ded5404394f42e7c73e10b":[3,0,606,2],
-"structbt__hci__evt__remote__features.html":[3,0,607],
-"structbt__hci__evt__remote__features.html#a2cedd8392c87914272ff250a56c80574":[3,0,607,2],
-"structbt__hci__evt__remote__features.html#a70c97b9fbf7c363eab7b27f3a4e86e96":[3,0,607,0],
-"structbt__hci__evt__remote__features.html#ada0249bdb7108c5d347fea1218c4f878":[3,0,607,1],
 "structbt__hci__evt__remote__name__req__complete.html":[3,0,608],
 "structbt__hci__evt__remote__name__req__complete.html#a380121873bf059b7c8a4abdf212f4235":[3,0,608,0],
 "structbt__hci__evt__remote__name__req__complete.html#a3e54674692f7fc1670fa389e293714c7":[3,0,608,1],
@@ -249,5 +237,17 @@ var NAVTREEINDEX309 =
 "structbt__hci__rp__connect__cancel.html#a05d0c9e4163bc62a57dba8618294eb65":[3,0,649,1],
 "structbt__hci__rp__connect__cancel.html#a0ccfcbd294aa067879ab8d7a41bc41c9":[3,0,649,0],
 "structbt__hci__rp__le__big__terminate__sync.html":[3,0,650],
-"structbt__hci__rp__le__big__terminate__sync.html#a741ab80e08e7ecfc5a0158ec0cf14654":[3,0,650,0]
+"structbt__hci__rp__le__big__terminate__sync.html#a741ab80e08e7ecfc5a0158ec0cf14654":[3,0,650,0],
+"structbt__hci__rp__le__big__terminate__sync.html#ad4d1d4238402ef829a1ff9ed3b1dc050":[3,0,650,1],
+"structbt__hci__rp__le__conn__cte__req__enable.html":[3,0,651],
+"structbt__hci__rp__le__conn__cte__req__enable.html#a1e76e7a6da194a433c1fa6ac2bc36b80":[3,0,651,1],
+"structbt__hci__rp__le__conn__cte__req__enable.html#af00adb07a144156a37fb5fc47ca61ccb":[3,0,651,0],
+"structbt__hci__rp__le__conn__cte__rsp__enable.html":[3,0,652],
+"structbt__hci__rp__le__conn__cte__rsp__enable.html#a8a21bc015408cc77c5d229cd77289dcc":[3,0,652,1],
+"structbt__hci__rp__le__conn__cte__rsp__enable.html#ab16f226d871d7d55c3f900614d59d8a1":[3,0,652,0],
+"structbt__hci__rp__le__conn__param__req__neg__reply.html":[3,0,653],
+"structbt__hci__rp__le__conn__param__req__neg__reply.html#a3804e64f9e8693e3e5899067212f6873":[3,0,653,1],
+"structbt__hci__rp__le__conn__param__req__neg__reply.html#ac88f44127c0a1b9b191a27cc003c1052":[3,0,653,0],
+"structbt__hci__rp__le__conn__param__req__reply.html":[3,0,654],
+"structbt__hci__rp__le__conn__param__req__reply.html#a2f0a9f5b087d1f12c100ef4521e015ff":[3,0,654,1]
 };

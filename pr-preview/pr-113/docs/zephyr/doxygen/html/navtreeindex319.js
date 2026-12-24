@@ -1,17 +1,5 @@
 var NAVTREEINDEX319 =
 {
-"structcellular__evt__registration__status.html":[2,3,10,3],
-"structcellular__evt__registration__status.html#a24432c0d1d942d08e4d7daa55c3fce51":[2,3,10,3,0],
-"structcellular__network.html":[2,3,10,1],
-"structcellular__network.html#a9313dcce10911b0febd56022c380f283":[2,3,10,1,0],
-"structcellular__network.html#ab54057fc7cea1387c5ad3694103b0686":[2,3,10,1,1],
-"structcellular__network.html#ad7afde61da3322e80f935c2b963eacf0":[2,3,10,1,2],
-"structcfb__font.html":[2,3,20,1,0],
-"structcfb__font.html#a204e414d8b0add418fb92914402d14e2":[2,3,20,1,0,2],
-"structcfb__font.html#a4ac3e8578e577909058fdcd8bce62f3b":[2,3,20,1,0,0],
-"structcfb__font.html#a79ca54ef1b7928c9bde7bc4d730aa417":[2,3,20,1,0,4],
-"structcfb__font.html#ab58695cca74151c86f442366bd80a039":[2,3,20,1,0,5],
-"structcfb__font.html#abe8771187455817e8085a42820079aea":[2,3,20,1,0,1],
 "structcfb__font.html#ad50168c069d5cda8e924ba336875ef85":[2,3,20,1,0,3],
 "structcfb__position.html":[2,3,20,1,1],
 "structcfb__position.html#a0d2f18bfdd4b4e1e6f2538e0f3084fd6":[2,3,20,1,1,0],
@@ -249,5 +237,17 @@ var NAVTREEINDEX319 =
 "structcoap__resource.html#a7657cb2e9bbac7f98e35b4ed33f13163":[2,2,7,1,0,4],
 "structcoap__resource.html#a77dfb6d59c25e6e58141226023bf59ea":[2,2,7,1,0,1],
 "structcoap__resource.html#aa0a5465fc5b49a566e3803a9f1638724":[2,2,7,1,0,8],
-"structcoap__resource.html#ada7a41309b6ca11612b17fabf6cd56c5":[2,2,7,1,0,9]
+"structcoap__resource.html#ada7a41309b6ca11612b17fabf6cd56c5":[2,2,7,1,0,9],
+"structcoap__resource.html#ae8e1b2b1920689913e0910a82a30e009":[2,2,7,1,0,0],
+"structcoap__resource.html#aebe880e3ccbd2441854dfa899dc72c13":[2,2,7,1,0,3],
+"structcoap__transmission__parameters.html":[2,2,7,1,4],
+"structcoap__transmission__parameters.html#a0b43d9e3adfbf7cac09e1ffbbe1f8ce8":[2,2,7,1,4,0],
+"structcoap__transmission__parameters.html#a3a9b8bf0f2e00fc0981acdd86d404190":[2,2,7,1,4,3],
+"structcoap__transmission__parameters.html#a74c91235bf64fab5e7abc0c9f581e44c":[2,2,7,1,4,2],
+"structcoap__transmission__parameters.html#aca76954d785d04312fb834dc524f102c":[2,2,7,1,4,1],
+"structcobs__decoder.html":[2,21,1,1],
+"structcobs__encoder.html":[2,21,1,0],
+"structcomp__mcux__acmp__dac__config.html":[3,0,1099],
+"structcomp__mcux__acmp__dac__config.html#a31d46163b5bd50e7da085ede0b15401b":[3,0,1099,3],
+"structcomp__mcux__acmp__dac__config.html#a68003c7de53d9caedf6f2eafebab8092":[3,0,1099,0]
 };

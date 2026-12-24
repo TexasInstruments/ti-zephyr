@@ -1,17 +1,5 @@
 var NAVTREEINDEX123 =
 {
-"group__lwm2m__api.html#ga0b3b9db806e5fe47cc08de34b5fb35fe":[2,2,7,32,6],
-"group__lwm2m__api.html#ga0bc84cb39a7a537925ec7d62e54b8b48":[2,2,7,32,132],
-"group__lwm2m__api.html#ga0f2b115d231bea6622135d72b51f55ca":[2,2,7,32,160],
-"group__lwm2m__api.html#ga1046ec68deab3d812d7e5921fb718028":[2,2,7,32,55],
-"group__lwm2m__api.html#ga1065c729d5caa8ca13de7766fce77953":[2,2,7,32,134],
-"group__lwm2m__api.html#ga10c4633c97881ca7d87c748aaeec68c9":[2,2,7,32,40],
-"group__lwm2m__api.html#ga11de8078091631cb88b26a9a460097ab":[2,2,7,32,92],
-"group__lwm2m__api.html#ga12817bfbf0a0cbb742568ee974a1c337":[2,2,7,32,128],
-"group__lwm2m__api.html#ga12c2e0af3d3fc6dd5785e08c0d831a67":[2,2,7,32,64],
-"group__lwm2m__api.html#ga15d664ddbfbf4d5b25dde34a5c650e6b":[2,2,7,32,7],
-"group__lwm2m__api.html#ga174e118b07982b87c6c083236b79c3b7":[2,2,7,32,26],
-"group__lwm2m__api.html#ga178fea0407a5e98c4f5d5ad69688853a":[2,2,7,32,104],
 "group__lwm2m__api.html#ga18fcee379640c0dda32d6e3d14827260":[2,2,7,32,163],
 "group__lwm2m__api.html#ga1a4dadb822a8241c5bdf339c21cc57a4":[2,2,7,32,103],
 "group__lwm2m__api.html#ga1aa3ff424b7190d0fbd9366626b2685c":[2,2,7,32,169],
@@ -249,5 +237,17 @@ var NAVTREEINDEX123 =
 "group__math__dsp__basic__clip.html#gaa81f891d1946313161d1a2989aafe0e1":[2,21,4,0,13,1],
 "group__math__dsp__basic__conv__to__fixed.html":[2,21,4,2,1],
 "group__math__dsp__basic__conv__to__float.html":[2,21,4,2,0],
-"group__math__dsp__basic__dot.html":[2,21,4,0,5]
+"group__math__dsp__basic__dot.html":[2,21,4,0,5],
+"group__math__dsp__basic__dot.html#ga11af65d379fa201a04408544ddca8354":[2,21,4,0,5,0],
+"group__math__dsp__basic__dot.html#ga5a76ac790b7d981b97143f7473587ccf":[2,21,4,0,5,2],
+"group__math__dsp__basic__dot.html#ga66932c50dc7e2b7207ad5c8218c110a6":[2,21,4,0,5,1],
+"group__math__dsp__basic__dot.html#gaa6bdeed693734e5d1c7b93b58eaf9eeb":[2,21,4,0,5,4],
+"group__math__dsp__basic__dot.html#gaae752f1d9645d8c80fcdabc0f0b249f8":[2,21,4,0,5,3],
+"group__math__dsp__basic__mult.html":[2,21,4,0,0],
+"group__math__dsp__basic__mult.html#ga0e4e4ff5e33e792feecf811cb8e96d18":[2,21,4,0,0,3],
+"group__math__dsp__basic__mult.html#ga795bc69852005a0e547c3f2794c5397a":[2,21,4,0,0,0],
+"group__math__dsp__basic__mult.html#gac9513150fc602b6bab481faf36f81ca4":[2,21,4,0,0,1],
+"group__math__dsp__basic__mult.html#gae0792b036a40a19af1c25b3a6a23e988":[2,21,4,0,0,4],
+"group__math__dsp__basic__mult.html#gaf8aa8d6e976c9ee5f4ac836506da3bc7":[2,21,4,0,0,2],
+"group__math__dsp__basic__negate.html":[2,21,4,0,8]
 };

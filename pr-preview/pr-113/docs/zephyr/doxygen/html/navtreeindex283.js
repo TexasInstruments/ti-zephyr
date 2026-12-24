@@ -1,17 +1,5 @@
 var NAVTREEINDEX283 =
 {
-"simcom-sim7080_8h.html#aeda25db4347c7fcfbee69e8d6edace64a600e1474544a7a78bdcd76204fe435b5":[4,0,5,16,34,3,14,0],
-"simcom-sim7080_8h.html#aeda25db4347c7fcfbee69e8d6edace64aa4cff001bbfd8549d26a427fd4159d14":[4,0,5,16,34,3,14,4],
-"simcom-sim7080_8h_source.html":[4,0,5,16,34,3],
-"simulator_8h.html":[2,16,1,1,1,0],
-"sip__svc_8h.html":[4,0,5,52,0],
-"sip__svc_8h.html#a217c518c046cd1d716d803175b4cd99e":[4,0,5,52,0,6],
-"sip__svc_8h.html#a2d2ad62c149785afe1d60bd4c36e0008":[4,0,5,52,0,3],
-"sip__svc_8h.html#a65723ac5b896f336035fc28e42ba973b":[4,0,5,52,0,1],
-"sip__svc_8h.html#a73d836f58dd466241f5ba50955468b4c":[4,0,5,52,0,4],
-"sip__svc_8h.html#a754649a7ad55281bc0059036b0e5c7e9":[4,0,5,52,0,7],
-"sip__svc_8h.html#a7f5a7116667f4904d128935e3a0fcc58":[4,0,5,52,0,9],
-"sip__svc_8h.html#aaafe385fe1dd0b13fe6dbffd2f01bd16":[4,0,5,52,0,11],
 "sip__svc_8h.html#ab3774b372ddba3d3c4dd6e0a80082b9e":[4,0,5,52,0,5],
 "sip__svc_8h.html#ab90395e8383b1665ef5d6d88114432d8":[4,0,5,52,0,2],
 "sip__svc_8h.html#ac1991768d256e5260542c544859c5bca":[4,0,5,52,0,8],
@@ -249,5 +237,17 @@ var NAVTREEINDEX283 =
 "siwx91x-pinctrl_8h.html#a3593158afb8848932439923fddb5c0ac":[4,0,5,18,32,1,0,390],
 "siwx91x-pinctrl_8h.html#a36408b9361281baa4b6df09e94da3d04":[4,0,5,18,32,1,0,108],
 "siwx91x-pinctrl_8h.html#a3737184b07cd6dfdef580a82b31ad13c":[4,0,5,18,32,1,0,535],
-"siwx91x-pinctrl_8h.html#a38bcacc0080286a4373315a53d38e3b8":[4,0,5,18,32,1,0,466]
+"siwx91x-pinctrl_8h.html#a38bcacc0080286a4373315a53d38e3b8":[4,0,5,18,32,1,0,466],
+"siwx91x-pinctrl_8h.html#a38fdb4b305f7ae6afb490118d52ef9bc":[4,0,5,18,32,1,0,164],
+"siwx91x-pinctrl_8h.html#a3933d5b6f5464e2a22f466797725f5be":[4,0,5,18,32,1,0,519],
+"siwx91x-pinctrl_8h.html#a3936c932181d9601015bfcd9ddbd9230":[4,0,5,18,32,1,0,542],
+"siwx91x-pinctrl_8h.html#a3938be42c21041a362aaec421751d9aa":[4,0,5,18,32,1,0,400],
+"siwx91x-pinctrl_8h.html#a398e1bdbebdfae8177daa590b7a026ca":[4,0,5,18,32,1,0,409],
+"siwx91x-pinctrl_8h.html#a39e87f6b1067af1fd6eda77e0877c7dc":[4,0,5,18,32,1,0,64],
+"siwx91x-pinctrl_8h.html#a3a53a6594da3d36f4c186864275cdb47":[4,0,5,18,32,1,0,82],
+"siwx91x-pinctrl_8h.html#a3aa724f39856848fe3616dc2c7e0f9d5":[4,0,5,18,32,1,0,553],
+"siwx91x-pinctrl_8h.html#a3ab3d2e1f5a11a5386b700f03cf98b59":[4,0,5,18,32,1,0,259],
+"siwx91x-pinctrl_8h.html#a3b868b8418ed39e8251a6d5e06da25ec":[4,0,5,18,32,1,0,564],
+"siwx91x-pinctrl_8h.html#a3ca3fd4c997fc966808b637bd5ce9cf5":[4,0,5,18,32,1,0,324],
+"siwx91x-pinctrl_8h.html#a3d240479009ee2c1660006406a51e14b":[4,0,5,18,32,1,0,276]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX285 =
 {
-"siwx91x-pinctrl_8h.html#aa543bccd5eaa129a2e71626bfb5a9e0e":[4,0,5,18,32,1,0,262],
-"siwx91x-pinctrl_8h.html#aa5571fa3facfca9e58accb575a8aa14b":[4,0,5,18,32,1,0,213],
-"siwx91x-pinctrl_8h.html#aa5a0741a5fcb9e89f16dd286e4e4d1d1":[4,0,5,18,32,1,0,407],
-"siwx91x-pinctrl_8h.html#aa5ba13c0b275c1d1fb28aed3fcd26f6a":[4,0,5,18,32,1,0,87],
-"siwx91x-pinctrl_8h.html#aa6a42c96535dd6934fa0bc4886ea00b7":[4,0,5,18,32,1,0,308],
-"siwx91x-pinctrl_8h.html#aa717c6eebeb0b80e410f405464a0e23a":[4,0,5,18,32,1,0,147],
-"siwx91x-pinctrl_8h.html#aa778464dc8449625d49328f30c76e92e":[4,0,5,18,32,1,0,358],
-"siwx91x-pinctrl_8h.html#aa79263584dd8d9ccd4ae7564cbb50fd7":[4,0,5,18,32,1,0,88],
-"siwx91x-pinctrl_8h.html#aa8245d65007636996d67ca46d5c5a9fd":[4,0,5,18,32,1,0,430],
-"siwx91x-pinctrl_8h.html#aa8a483b521b450670203463f7d8be032":[4,0,5,18,32,1,0,350],
-"siwx91x-pinctrl_8h.html#aa8a8db9123876f6228cf83ff617d7fbb":[4,0,5,18,32,1,0,525],
-"siwx91x-pinctrl_8h.html#aa8fb24f7b22ddd58b12e72c3151061ce":[4,0,5,18,32,1,0,489],
 "siwx91x-pinctrl_8h.html#aa927ee96be06692b7fecb88eec152357":[4,0,5,18,32,1,0,573],
 "siwx91x-pinctrl_8h.html#aa94e0a3dce4a99d76a019a0bf168e004":[4,0,5,18,32,1,0,165],
 "siwx91x-pinctrl_8h.html#aa9a3840c4d145ad867c1e59cf988d74a":[4,0,5,18,32,1,0,543],
@@ -249,5 +237,17 @@ var NAVTREEINDEX285 =
 "smartbond-pinctrl_8h.html#a5b5f41a1016d0430196ee473cbc7a2c5":[4,0,5,18,32,83,8],
 "smartbond-pinctrl_8h.html#a5dfe9979613105acf742ea4c64afb8f2":[4,0,5,18,32,83,52],
 "smartbond-pinctrl_8h.html#a633ffca67ab63d296c82588a16717ecd":[4,0,5,18,32,83,25],
-"smartbond-pinctrl_8h.html#a64d7cd483d90e3b1102243c191d189eb":[4,0,5,18,32,83,35]
+"smartbond-pinctrl_8h.html#a64d7cd483d90e3b1102243c191d189eb":[4,0,5,18,32,83,35],
+"smartbond-pinctrl_8h.html#a66c942c39b093b0dbd3d174d6265600c":[4,0,5,18,32,83,55],
+"smartbond-pinctrl_8h.html#a6ed07d7b66f1b82356a972237319ac9b":[4,0,5,18,32,83,51],
+"smartbond-pinctrl_8h.html#a7089e1e95fff22ba99344704b7f731b7":[4,0,5,18,32,83,5],
+"smartbond-pinctrl_8h.html#a7131a57cb82a1fc7dff9e626dfaed3fa":[4,0,5,18,32,83,12],
+"smartbond-pinctrl_8h.html#a7b9f3eec74e21b5b2aaef12c234bea64":[4,0,5,18,32,83,33],
+"smartbond-pinctrl_8h.html#a7e470cb7f8deb22199ac0fb2ec7e6867":[4,0,5,18,32,83,3],
+"smartbond-pinctrl_8h.html#a8d2af85827bae92e3323ae7af6795d39":[4,0,5,18,32,83,19],
+"smartbond-pinctrl_8h.html#a8e82ad973c84c8b36240821fda17c07b":[4,0,5,18,32,83,60],
+"smartbond-pinctrl_8h.html#a93ae4c46ba7233a074cae8a9750e3246":[4,0,5,18,32,83,0],
+"smartbond-pinctrl_8h.html#a9c6dc0a72667b6659761fb900e6cb74e":[4,0,5,18,32,83,21],
+"smartbond-pinctrl_8h.html#aa0d293e2a1c45c9f4a8b33b81d0efe09":[4,0,5,18,32,83,50],
+"smartbond-pinctrl_8h.html#aa569b7d607bb41d6cc856e177aa2aff9":[4,0,5,18,32,83,41]
 };

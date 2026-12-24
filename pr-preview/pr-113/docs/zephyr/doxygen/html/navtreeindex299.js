@@ -1,17 +1,5 @@
 var NAVTREEINDEX299 =
 {
-"structbt__avrcp__subunit__info__rsp.html":[2,2,2,29,2],
-"structbt__avrcp__subunit__info__rsp.html#a0be33096e6edf251c23a5322b3c30421":[2,2,2,29,2,0],
-"structbt__avrcp__subunit__info__rsp.html#a144ad1d366436c8b2502a17833a36dc3":[2,2,2,29,2,3],
-"structbt__avrcp__subunit__info__rsp.html#a47b69412c61682ed336737f34ac614dc":[2,2,2,29,2,1],
-"structbt__avrcp__subunit__info__rsp.html#a85cf595920ba2dbf9f0e4deca1d27483":[2,2,2,29,2,2],
-"structbt__avrcp__tg.html":[2,2,2,29,0,5],
-"structbt__avrcp__tg.html":[2,2,2,29,55],
-"structbt__avrcp__tg__cb.html":[2,2,2,29,53],
-"structbt__avrcp__tg__cb.html#a0f117772eb0f55e20214b0be8d93a6fa":[2,2,2,29,53,9],
-"structbt__avrcp__tg__cb.html#a19308d4734cdd9bf397f7ba721920e97":[2,2,2,29,53,26],
-"structbt__avrcp__tg__cb.html#a1ab779d9b5142590f9dcb42990d9d3cb":[2,2,2,29,53,24],
-"structbt__avrcp__tg__cb.html#a20215fb3b4bb2d7c73f2d08ac3e801ec":[2,2,2,29,53,12],
 "structbt__avrcp__tg__cb.html#a2f022902183a0db38c65a41fdc0a8478":[2,2,2,29,53,23],
 "structbt__avrcp__tg__cb.html#a37d8a221b66cf3bad74790532b559cff":[2,2,2,29,53,3],
 "structbt__avrcp__tg__cb.html#a4179686bbe4030c44f0a277532dcb96b":[2,2,2,29,53,25],
@@ -249,5 +237,17 @@ var NAVTREEINDEX299 =
 "structbt__bap__unicast__group__param.html#a72e2c6dbeb7b7778f92af5cab2474a7e":[2,2,2,5,1,2,2],
 "structbt__bap__unicast__group__param.html#a7980c8e5c66a11507701ce2679b461ed":[2,2,2,5,1,2,0],
 "structbt__bap__unicast__group__param.html#a9cd09b720fa9a31364878ba205b3b58c":[2,2,2,5,1,2,5],
-"structbt__bap__unicast__group__param.html#aefae7dfccdaed2bc3f59ca63689d4f2e":[2,2,2,5,1,2,4]
+"structbt__bap__unicast__group__param.html#aefae7dfccdaed2bc3f59ca63689d4f2e":[2,2,2,5,1,2,4],
+"structbt__bap__unicast__group__stream__pair__param.html":[2,2,2,5,1,1],
+"structbt__bap__unicast__group__stream__pair__param.html#ad2f1f8fb4ab3fd2cb4dca8ed08de5b8d":[2,2,2,5,1,1,0],
+"structbt__bap__unicast__group__stream__pair__param.html#ae73a11aab16a60806d1a941306c1822a":[2,2,2,5,1,1,1],
+"structbt__bap__unicast__group__stream__param.html":[2,2,2,5,1,0],
+"structbt__bap__unicast__group__stream__param.html#a35ba371c7e1050589ab8abe75cbb605d":[2,2,2,5,1,0,0],
+"structbt__bap__unicast__group__stream__param.html#acfa192fed73b27fb194881f0021fcb35":[2,2,2,5,1,0,1],
+"structbt__bap__unicast__server__cb.html":[2,2,2,5,0,0],
+"structbt__bap__unicast__server__cb.html#a22f1af95f055bce79e3810b9682024cf":[2,2,2,5,0,0,1],
+"structbt__bap__unicast__server__cb.html#a2d50b6c328607fc46d85eaf12633f13d":[2,2,2,5,0,0,4],
+"structbt__bap__unicast__server__cb.html#a48fb3021507a708a0847a1ebec6075ba":[2,2,2,5,0,0,7],
+"structbt__bap__unicast__server__cb.html#a5fe98295e41c426a12ab4a7875b665c8":[2,2,2,5,0,0,3],
+"structbt__bap__unicast__server__cb.html#a7424079675204fba02339ddc661b77c5":[2,2,2,5,0,0,2]
 };

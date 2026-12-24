@@ -1,17 +1,5 @@
 var NAVTREEINDEX200 =
 {
-"npcx7__reset_8h.html#a864e660a6904a5767340f759421832a6":[4,0,5,18,39,14,52],
-"npcx7__reset_8h.html#a8d0240b100a548ffdf6ba1a8b08ecfd2":[4,0,5,18,39,14,6],
-"npcx7__reset_8h.html#aa35a977186857d86835b66b28cb18398":[4,0,5,18,39,14,77],
-"npcx7__reset_8h.html#aa3f774deebd1e94aca602f0586541e02":[4,0,5,18,39,14,21],
-"npcx7__reset_8h.html#aa41c81fd03e6c85ad468b060e70f8922":[4,0,5,18,39,14,63],
-"npcx7__reset_8h.html#aad039116d3e8eeb7643f53eddfebd01a":[4,0,5,18,39,14,5],
-"npcx7__reset_8h.html#aad83be48d2110fc396db707b6f6a0567":[4,0,5,18,39,14,29],
-"npcx7__reset_8h.html#aae315e45c7f74c5dd7ce0fef9d7d5bf0":[4,0,5,18,39,14,13],
-"npcx7__reset_8h.html#aae912fd01a20d16fbbbb2a7afb3ccbcb":[4,0,5,18,39,14,50],
-"npcx7__reset_8h.html#ab8ae519f7150a1604776b1c6db900216":[4,0,5,18,39,14,31],
-"npcx7__reset_8h.html#ab929e4dd3c03e65c86daf96210fa3838":[4,0,5,18,39,14,41],
-"npcx7__reset_8h.html#aba5bb6ccc52bd1560822abb80a8fae49":[4,0,5,18,39,14,44],
 "npcx7__reset_8h.html#abcb39166e1d3e1325eb613f6def6f2fb":[4,0,5,18,39,14,4],
 "npcx7__reset_8h.html#ac3cb4953a347a2c6806d00b54145fd81":[4,0,5,18,39,14,30],
 "npcx7__reset_8h.html#ac6da7a24b6672ce712c92cc5c9f5bbf8":[4,0,5,18,39,14,33],
@@ -249,5 +237,17 @@ var NAVTREEINDEX200 =
 "npm6001_8h.html":[4,0,5,18,37,8],
 "npm6001_8h_source.html":[4,0,5,18,37,8],
 "nrf-adc_8h.html":[4,0,5,18,1,14],
-"nrf-adc_8h.html#a001940ca81461ff05f2bfafde3832de0":[4,0,5,18,1,14,3]
+"nrf-adc_8h.html#a001940ca81461ff05f2bfafde3832de0":[4,0,5,18,1,14,3],
+"nrf-adc_8h.html#a0ae60709083f41400112f54a6c18e1a6":[4,0,5,18,1,14,7],
+"nrf-adc_8h.html#a46252c9f16c57ed02e23df85806bbc12":[4,0,5,18,1,14,5],
+"nrf-adc_8h.html#a4d43fb180a06461b75042082c4be0088":[4,0,5,18,1,14,4],
+"nrf-adc_8h.html#a529968f556b9c705fc165f7f32524807":[4,0,5,18,1,14,6],
+"nrf-adc_8h.html#a5ba8ce19a57640d26a833c9b24c92d32":[4,0,5,18,1,14,0],
+"nrf-adc_8h.html#a804e92ef0749ed9ca950599578938b28":[4,0,5,18,1,14,2],
+"nrf-adc_8h.html#ad72024b6d15215ee02d62d9f3102e975":[4,0,5,18,1,14,1],
+"nrf-adc_8h_source.html":[4,0,5,18,1,14],
+"nrf-auxpll_8h.html":[4,0,5,18,4,62],
+"nrf-auxpll_8h.html#a1c36534a8b50b167653811cc758975d9":[4,0,5,18,4,62,0],
+"nrf-auxpll_8h.html#a41a53f7e1d6e7f6207dd38834a189313":[4,0,5,18,4,62,4],
+"nrf-auxpll_8h.html#a6af94ccbe57edcb1a81a96e096441c2a":[4,0,5,18,4,62,1]
 };

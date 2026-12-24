@@ -1,17 +1,5 @@
 var NAVTREEINDEX166 =
 {
-"hci__types_8h.html#ad777455cbcdfe02dd297dee5510e63b4":[4,0,5,4,20,763],
-"hci__types_8h.html#ad77bbcd4fb8b0e37700492e8a3cccd38":[4,0,5,4,20,417],
-"hci__types_8h.html#ad78d5a027581dee52c54bb3f5a19b68d":[4,0,5,4,20,475],
-"hci__types_8h.html#ad7a89a9365e20e4cd1e44bdb74ae7ecb":[4,0,5,4,20,1260],
-"hci__types_8h.html#ad7fc62afd0e1e3dc040567d91320e18e":[4,0,5,4,20,474],
-"hci__types_8h.html#ad835bc44abee2e174f86cd55ac0338e3":[4,0,5,4,20,1633],
-"hci__types_8h.html#ad8742ec8b365df1850b6e5f56c39e655":[4,0,5,4,20,898],
-"hci__types_8h.html#ad8f77a43360e8ab2e6c71a103e14c951":[4,0,5,4,20,654],
-"hci__types_8h.html#ad92a29871be9aff39802fdea4446ef4b":[4,0,5,4,20,1246],
-"hci__types_8h.html#ad93af498e2265c180a01055eca2a4de0":[4,0,5,4,20,585],
-"hci__types_8h.html#ad980d8f134d940b80dc9b0e3a570ac06":[4,0,5,4,20,1150],
-"hci__types_8h.html#ad9bcda2a43eed7e73112f2ef84cc6183":[4,0,5,4,20,805],
 "hci__types_8h.html#ad9e1fa26a799b8730c17772482da7982":[4,0,5,4,20,1449],
 "hci__types_8h.html#ad9ff685b2854b877e0cdd1ae93272ddf":[4,0,5,4,20,993],
 "hci__types_8h.html#ada09c787fca0a1d54bb754635489b51e":[4,0,5,4,20,1202],
@@ -249,5 +237,17 @@ var NAVTREEINDEX166 =
 "hci__vs_8h.html#a6c499204a11f76fe28cc88df665f4af0":[4,0,5,4,21,86],
 "hci__vs_8h.html#a6f43e26c34622d9b9b2cf0a6ba53a393":[4,0,5,4,21,151],
 "hci__vs_8h.html#a71d87ba67638aca600ebbe615a0d4122":[4,0,5,4,21,112],
-"hci__vs_8h.html#a72f7e148fe28d21381870f57b30b87e1":[4,0,5,4,21,129]
+"hci__vs_8h.html#a72f7e148fe28d21381870f57b30b87e1":[4,0,5,4,21,129],
+"hci__vs_8h.html#a7404be7bf8919f4301826952b99f6fb8":[4,0,5,4,21,104],
+"hci__vs_8h.html#a74d2cf07f64f35318ec4ba24fd570dff":[4,0,5,4,21,51],
+"hci__vs_8h.html#a758ccb4c0f666df106f550af15025e02":[4,0,5,4,21,131],
+"hci__vs_8h.html#a77537f2ac77e6f4b25b840726899bb8d":[4,0,5,4,21,80],
+"hci__vs_8h.html#a77e3ea0a8f95449a11e4119c30313fe9":[4,0,5,4,21,55],
+"hci__vs_8h.html#a7877a1d36a2370abd622eef05cf25795":[4,0,5,4,21,83],
+"hci__vs_8h.html#a7be2294229731b3a004788a739d6f616":[4,0,5,4,21,120],
+"hci__vs_8h.html#a7ed9dbedd215a7ed4b040b6486d49b98":[4,0,5,4,21,59],
+"hci__vs_8h.html#a81e2e5d7a5c4def4b86ab7074551c5bf":[4,0,5,4,21,90],
+"hci__vs_8h.html#a86badb7e68535ef6d741e03c63811578":[4,0,5,4,21,130],
+"hci__vs_8h.html#a8b0ced9392cbf33794100794f964d53f":[4,0,5,4,21,61],
+"hci__vs_8h.html#a8f9f21d0b193bfdd1e4d1a98b4a96f04":[4,0,5,4,21,132]
 };

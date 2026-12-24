@@ -1,17 +1,5 @@
 var NAVTREEINDEX214 =
 {
-"numaker__m46x__clock_8h.html#aadde00be68631599399d380b29c7857f":[4,0,5,18,4,67,438],
-"numaker__m46x__clock_8h.html#aae05c896f4800dc75fcb0f400d304f62":[4,0,5,18,4,67,289],
-"numaker__m46x__clock_8h.html#aaed2bedbc7da8190be001522a8b0fda3":[4,0,5,18,4,67,197],
-"numaker__m46x__clock_8h.html#aaf0220a2af6dd7368761bf753ae7b73e":[4,0,5,18,4,67,565],
-"numaker__m46x__clock_8h.html#aaf5b579f16bb170913264beb84939aa2":[4,0,5,18,4,67,207],
-"numaker__m46x__clock_8h.html#aafa8852333e620f24f98d98d27420788":[4,0,5,18,4,67,523],
-"numaker__m46x__clock_8h.html#ab03c15f49e0ac48901c8e862b67ad91f":[4,0,5,18,4,67,135],
-"numaker__m46x__clock_8h.html#ab06c990333e66d787fe5e08e749f2f0d":[4,0,5,18,4,67,35],
-"numaker__m46x__clock_8h.html#ab087f54ea6ea67e1f41aeaf948782c1f":[4,0,5,18,4,67,374],
-"numaker__m46x__clock_8h.html#ab0a16daad92a2ffed7d37d8813053e5e":[4,0,5,18,4,67,470],
-"numaker__m46x__clock_8h.html#ab150c51327c505db2217f90e5f8fd028":[4,0,5,18,4,67,19],
-"numaker__m46x__clock_8h.html#ab1bcb755f780777114d690945f00cce6":[4,0,5,18,4,67,464],
 "numaker__m46x__clock_8h.html#ab2035f3ef4f5dfa4dbd629b928729114":[4,0,5,18,4,67,312],
 "numaker__m46x__clock_8h.html#ab2938006eaeb574908b87e912aadddc3":[4,0,5,18,4,67,426],
 "numaker__m46x__clock_8h.html#ab2e9eda6c9cf544ee895d2c238241dd4":[4,0,5,18,4,67,87],
@@ -249,5 +237,17 @@ var NAVTREEINDEX214 =
 "numaker__m46x__reset_8h.html#a84125fa75be52211802fb9ebca59f4f7":[4,0,5,18,39,19,104],
 "numaker__m46x__reset_8h.html#a855263435d644be9a655aafaa6997e57":[4,0,5,18,39,19,152],
 "numaker__m46x__reset_8h.html#a871ce18fa9048621659df0295f294a7c":[4,0,5,18,39,19,13],
-"numaker__m46x__reset_8h.html#a89def60dbbb6b4d8ecd699a96d8d754f":[4,0,5,18,39,19,125]
+"numaker__m46x__reset_8h.html#a89def60dbbb6b4d8ecd699a96d8d754f":[4,0,5,18,39,19,125],
+"numaker__m46x__reset_8h.html#a8a83be67140cb8ad215ce7356db2720b":[4,0,5,18,39,19,67],
+"numaker__m46x__reset_8h.html#a8d447a640e42fede5cc51033c2c61c2d":[4,0,5,18,39,19,40],
+"numaker__m46x__reset_8h.html#a8e77d7bfed00350408e6d1cfe010a366":[4,0,5,18,39,19,149],
+"numaker__m46x__reset_8h.html#a8fb8d5dd324e35f28c6a26bb0d0b170e":[4,0,5,18,39,19,3],
+"numaker__m46x__reset_8h.html#a8fec9bbce9ff84347467b4b33507425a":[4,0,5,18,39,19,141],
+"numaker__m46x__reset_8h.html#a90aa0e7587a1b4ad7aa7c58065723e24":[4,0,5,18,39,19,63],
+"numaker__m46x__reset_8h.html#a927b7a5fcd4f3701e14c95ebe175c91a":[4,0,5,18,39,19,134],
+"numaker__m46x__reset_8h.html#a93ccfac0f0de8cc332c26727d71b5051":[4,0,5,18,39,19,101],
+"numaker__m46x__reset_8h.html#a93cde8c56f474777ba4fe7ff47fe8f14":[4,0,5,18,39,19,41],
+"numaker__m46x__reset_8h.html#a93ea373b16e2292f1e0d24482974d7c3":[4,0,5,18,39,19,110],
+"numaker__m46x__reset_8h.html#a95e3fc29e0e6e14522cbe297f45d8b4c":[4,0,5,18,39,19,65],
+"numaker__m46x__reset_8h.html#a975862229a1426ae8b2c7bcc045ed8c8":[4,0,5,18,39,19,144]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX102 =
 {
-"group__devicetree-inst.html#gab3d2f48ad95c4e2af76eed5e34735b18":[2,5,10,4],
-"group__devicetree-inst.html#gab67721b2b1d405adb980e3dcff17ef61":[2,5,10,35],
-"group__devicetree-inst.html#gab8083dae430aeb93a967bbf98aa9eefc":[2,5,10,67],
-"group__devicetree-inst.html#gaba47dcabd8754eda87e35efd7289f976":[2,5,10,89],
-"group__devicetree-inst.html#gabb45132ef78818512c02bdf1f5a38068":[2,5,10,47],
-"group__devicetree-inst.html#gabec43df3451bd917120b283d76c57054":[2,5,10,45],
-"group__devicetree-inst.html#gabf127c8370af849d2b5560e87ee04809":[2,5,10,49],
-"group__devicetree-inst.html#gac5768077e2a3d14a69efc653cfc59d5d":[2,5,10,101],
-"group__devicetree-inst.html#gac6dd19b2b6e603c11701cd07daec73d3":[2,5,10,27],
-"group__devicetree-inst.html#gac70fcf3052d9dfa949d7e197fece1413":[2,5,10,23],
-"group__devicetree-inst.html#gacecb46743315738dcd9a0765ea78276a":[2,5,10,10],
-"group__devicetree-inst.html#gad027963bdf159942cf6fb28b04e8d48e":[2,5,10,76],
 "group__devicetree-inst.html#gad0d69a61ad842aa1dc3a5d4a304c3f2f":[2,5,10,43],
 "group__devicetree-inst.html#gad416dd269b1af1e392ef81397b9bc814":[2,5,10,24],
 "group__devicetree-inst.html#gad730fa2290d78e9cb7b0406a9876dc20":[2,5,10,37],
@@ -249,5 +237,17 @@ var NAVTREEINDEX102 =
 "group__devicetree-pwms.html#ga2f79a0a48e08c89bac58d16d9731e683":[2,3,56,0,6],
 "group__devicetree-pwms.html#ga2f79a0a48e08c89bac58d16d9731e683":[2,5,29,6],
 "group__devicetree-pwms.html#ga4f751ba5f3c1aad5d62178b166f36c24":[2,3,56,0,7],
-"group__devicetree-pwms.html#ga4f751ba5f3c1aad5d62178b166f36c24":[2,5,29,7]
+"group__devicetree-pwms.html#ga4f751ba5f3c1aad5d62178b166f36c24":[2,5,29,7],
+"group__devicetree-pwms.html#ga5731d949be09461f5da040e451cc509c":[2,3,56,0,2],
+"group__devicetree-pwms.html#ga5731d949be09461f5da040e451cc509c":[2,5,29,2],
+"group__devicetree-pwms.html#ga59a4b9884e9620eac04c3808a3a6d164":[2,3,56,0,20],
+"group__devicetree-pwms.html#ga59a4b9884e9620eac04c3808a3a6d164":[2,5,29,20],
+"group__devicetree-pwms.html#ga5ca45d33eae6b50012e8c052e3bd5df0":[2,3,56,0,9],
+"group__devicetree-pwms.html#ga5ca45d33eae6b50012e8c052e3bd5df0":[2,5,29,9],
+"group__devicetree-pwms.html#ga60901952d81e29dbfbbe88ee3ffe3e17":[2,3,56,0,5],
+"group__devicetree-pwms.html#ga60901952d81e29dbfbbe88ee3ffe3e17":[2,5,29,5],
+"group__devicetree-pwms.html#ga6922e69c707219cd766fe317484dac8a":[2,3,56,0,23],
+"group__devicetree-pwms.html#ga6922e69c707219cd766fe317484dac8a":[2,5,29,23],
+"group__devicetree-pwms.html#ga69233198a489283068bc1ded5072ca26":[2,3,56,0,17],
+"group__devicetree-pwms.html#ga69233198a489283068bc1ded5072ca26":[2,5,29,17]
 };

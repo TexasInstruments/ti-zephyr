@@ -1,17 +1,5 @@
 var NAVTREEINDEX286 =
 {
-"smartbond-pinctrl_8h.html#a66c942c39b093b0dbd3d174d6265600c":[4,0,5,18,32,83,55],
-"smartbond-pinctrl_8h.html#a6ed07d7b66f1b82356a972237319ac9b":[4,0,5,18,32,83,51],
-"smartbond-pinctrl_8h.html#a7089e1e95fff22ba99344704b7f731b7":[4,0,5,18,32,83,5],
-"smartbond-pinctrl_8h.html#a7131a57cb82a1fc7dff9e626dfaed3fa":[4,0,5,18,32,83,12],
-"smartbond-pinctrl_8h.html#a7b9f3eec74e21b5b2aaef12c234bea64":[4,0,5,18,32,83,33],
-"smartbond-pinctrl_8h.html#a7e470cb7f8deb22199ac0fb2ec7e6867":[4,0,5,18,32,83,3],
-"smartbond-pinctrl_8h.html#a8d2af85827bae92e3323ae7af6795d39":[4,0,5,18,32,83,19],
-"smartbond-pinctrl_8h.html#a8e82ad973c84c8b36240821fda17c07b":[4,0,5,18,32,83,60],
-"smartbond-pinctrl_8h.html#a93ae4c46ba7233a074cae8a9750e3246":[4,0,5,18,32,83,0],
-"smartbond-pinctrl_8h.html#a9c6dc0a72667b6659761fb900e6cb74e":[4,0,5,18,32,83,21],
-"smartbond-pinctrl_8h.html#aa0d293e2a1c45c9f4a8b33b81d0efe09":[4,0,5,18,32,83,50],
-"smartbond-pinctrl_8h.html#aa569b7d607bb41d6cc856e177aa2aff9":[4,0,5,18,32,83,41],
 "smartbond-pinctrl_8h.html#aa8f8d6b30ff693e02863aebce0fda1f7":[4,0,5,18,32,83,18],
 "smartbond-pinctrl_8h.html#aac93ef7075ed12f86b829bd705c7400a":[4,0,5,18,32,83,11],
 "smartbond-pinctrl_8h.html#ab4cec4ecf671814e804cb3ad18236ac4":[4,0,5,18,32,83,61],
@@ -249,5 +237,17 @@ var NAVTREEINDEX286 =
 "stats_2stats_8h_source.html":[4,0,5,53,0],
 "status_8h.html":[4,0,5,38,2,9],
 "status_8h_source.html":[4,0,5,38,2,9],
-"stcc4_8h.html":[4,0,5,18,40,49]
+"stcc4_8h.html":[4,0,5,18,40,49],
+"stcc4_8h.html#a7ea66c748fdf9063352690a70fd88d6f":[4,0,5,18,40,49,0],
+"stcc4_8h.html#a95c5d1bae8d0cbfa3f4d4c5c37de03d7":[4,0,5,18,40,49,1],
+"stcc4_8h_source.html":[4,0,5,18,40,49],
+"stdbool_8h.html":[4,0,2,0,0,0,8],
+"stdbool_8h.html#a41f9c5fb8b08eb5dc3edce4dcb37fee7":[4,0,2,0,0,0,8,2],
+"stdbool_8h.html#a65e9886d74aaee76545e83dd09011727":[4,0,2,0,0,0,8,1],
+"stdbool_8h.html#abb452686968e48b67397da5f97445f5b":[4,0,2,0,0,0,8,0],
+"stdbool_8h_source.html":[4,0,2,0,0,0,8],
+"stdint_8h.html":[4,0,2,0,0,0,9],
+"stdint_8h.html#a022b9b0a3564d786244a4631847c37a3":[4,0,2,0,0,0,9,24],
+"stdint_8h.html#a0a8582351ac627ee8bde2973c825e47f":[4,0,2,0,0,0,9,59],
+"stdint_8h.html#a0bd5dec00e345e69027427f8621d6a6c":[4,0,2,0,0,0,9,57]
 };

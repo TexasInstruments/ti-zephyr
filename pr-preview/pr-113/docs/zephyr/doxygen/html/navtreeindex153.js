@@ -1,17 +1,5 @@
 var NAVTREEINDEX153 =
 {
-"group__uart__interrupt.html#gaa759d7935fdd9ab6ca0761f161389a29":[2,3,70,0,10],
-"group__uart__interrupt.html#gaa89f58818d8428ad6a11abf692c54c0d":[2,3,70,0,2],
-"group__uart__interrupt.html#gaaf8a88361807e204f7227fbd1d0e75b2":[2,3,70,0,7],
-"group__uart__interrupt.html#gab10942076ac47ecff29e924098049398":[2,3,70,0,3],
-"group__uart__interrupt.html#gacd8c2978e0f1316dd79bb42baad1c5a7":[2,3,70,0,9],
-"group__uart__interrupt.html#gad04073b1b8e3de13b43ae1194561377b":[2,3,70,0,12],
-"group__uart__interrupt.html#gad7a26b1a1d6212d7d39c05c8ad4ec926":[2,3,70,0,0],
-"group__uart__interrupt.html#gaf469966a56d1fc9f50108201597ee0a0":[2,3,70,0,6],
-"group__uart__interrupt.html#gaf8a5bc26cd7c32e7bc6516c6f873c45a":[2,3,70,0,14],
-"group__uart__interrupt.html#gafe42e4719eada7e25904bc9ebfe87791":[2,3,70,0,1],
-"group__uart__polling.html":[2,3,70,2],
-"group__uart__polling.html#ga06ba27ba772a7a18462b8cdbc7f9353c":[2,3,70,2,2],
 "group__uart__polling.html#ga8faa3f58b9098c97e288e9c5f3367fd9":[2,3,70,2,3],
 "group__uart__polling.html#gaad39c1358019bfdcb919da7982743553":[2,3,70,2,1],
 "group__uart__polling.html#gae81ac8cc976a20d774cfbda09e9c983d":[2,3,70,2,0],
@@ -249,5 +237,17 @@ var NAVTREEINDEX153 =
 "group__usb__hid__items.html#ga9b804d676812dcfb0ec12f3aa887e37f":[2,2,0,2,0,5],
 "group__usb__hid__items.html#gabf53f1e2eae6d686aeb7d62cc46b22ad":[2,2,0,2,0,21],
 "group__usb__hid__items.html#gac8429a70866a898887ead55664e04bd7":[2,2,0,2,0,16],
-"group__usb__hid__items.html#gacd141f6ede5122f260cd50338649d458":[2,2,0,2,0,10]
+"group__usb__hid__items.html#gacd141f6ede5122f260cd50338649d458":[2,2,0,2,0,10],
+"group__usb__hid__items.html#gad010ed98662b0e653754caff1dfd352f":[2,2,0,2,0,0],
+"group__usb__hid__items.html#gad4b2ff8642676d692fd0d56ab0cbeaa7":[2,2,0,2,0,9],
+"group__usb__hid__items.html#gadd11a09546bc275c82e7a992cb9441cc":[2,2,0,2,0,18],
+"group__usb__hid__items.html#gae7fc9684ef10f50d69df6f495cc09e91":[2,2,0,2,0,19],
+"group__usb__hid__items.html#gae9d17e753685b0df6c53f942ce9c95d2":[2,2,0,2,0,6],
+"group__usb__hid__items.html#gaf2e338747f22f75256e57de1cf055200":[2,2,0,2,0,17],
+"group__usb__hid__mk__report__desc.html":[2,2,0,2,1],
+"group__usb__hid__mk__report__desc.html#ga12f11556b697518b00fa86eb040f9eb8":[2,2,0,2,1,4],
+"group__usb__hid__mk__report__desc.html#ga3696f0782268d504b0c8bb540236779f":[2,2,0,2,1,1],
+"group__usb__hid__mk__report__desc.html#ga4f2bb15109c64695f852afd6bd99e3bf":[2,2,0,2,1,2],
+"group__usb__hid__mk__report__desc.html#ga8cef56ba216d0a01c6cc89f723d1740b":[2,2,0,2,1,3],
+"group__usb__hid__mk__report__desc.html#gaea973ffbe1612187c90614133956cfd6":[2,2,0,2,1,0]
 };

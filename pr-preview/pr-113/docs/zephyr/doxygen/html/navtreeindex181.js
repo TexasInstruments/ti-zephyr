@@ -1,17 +1,5 @@
 var NAVTREEINDEX181 =
 {
-"kernel_2smp_8h.html#a33eb24503679583d853db1c4dc7e3812":[4,0,5,25,4,2],
-"kernel_2smp_8h.html#a39b4f48857baef688ee646bac36c882d":[4,0,5,25,4,1],
-"kernel_2smp_8h.html#abc49de5bf9e70f48e39f41c413f7cc74":[4,0,5,25,4,0],
-"kernel_2smp_8h_source.html":[4,0,5,25,4],
-"kernel_2stats_8h.html":[4,0,5,25,5],
-"kernel_2stats_8h_source.html":[4,0,5,25,5],
-"kernel_2thread_8h.html":[4,0,5,25,6],
-"kernel_2thread_8h.html#a6379f5a1f19ffbc262a6877c4f6e3647":[4,0,5,25,6,2],
-"kernel_2thread_8h.html#a887f70695cd229ea8f30ea3e1faf45cf":[4,0,5,25,6,1],
-"kernel_2thread_8h_source.html":[4,0,5,25,6],
-"kernel_2thread__stack_8h.html":[4,0,5,25,7],
-"kernel_2thread__stack_8h.html#a025b257739ad52fe7106585b51468e49":[4,0,5,25,7,22],
 "kernel_2thread__stack_8h.html#a12f78cb2d5b9bf83068e810bf1e31937":[4,0,5,25,7,9],
 "kernel_2thread__stack_8h.html#a14296483e6ba0ef950a4b0e719b388e6":[4,0,5,25,7,25],
 "kernel_2thread__stack_8h.html#a2a62720663b4529ac89af173e79707d7":[4,0,5,25,7,24],
@@ -249,5 +237,17 @@ var NAVTREEINDEX181 =
 "lis2de12_8h.html#a4d98a2437d4189112bf8de962a6427c5":[4,0,5,18,40,24,1],
 "lis2de12_8h.html#a5a79ea2d22261f2cbff1a920165c3614":[4,0,5,18,40,24,0],
 "lis2de12_8h.html#a6fbd76dfbed77dbb642f6174e41b4933":[4,0,5,18,40,24,13],
-"lis2de12_8h.html#a817a85c45d4dfb94933715f2b1492ca2":[4,0,5,18,40,24,12]
+"lis2de12_8h.html#a817a85c45d4dfb94933715f2b1492ca2":[4,0,5,18,40,24,12],
+"lis2de12_8h.html#a9e527343fd8f40e87698ab4f2095a09c":[4,0,5,18,40,24,3],
+"lis2de12_8h.html#aa14ef617b90cb5f8453eab1837eeb5d7":[4,0,5,18,40,24,7],
+"lis2de12_8h.html#aa751bddcce56dba2fe8209bd919692ef":[4,0,5,18,40,24,11],
+"lis2de12_8h.html#ab0d6486440d1a759bf86311237803814":[4,0,5,18,40,24,4],
+"lis2de12_8h.html#ab5e906715ed2c45f4794a9d069d56921":[4,0,5,18,40,24,9],
+"lis2de12_8h.html#abb6ab746392ec390affcff0b63208fcd":[4,0,5,18,40,24,8],
+"lis2de12_8h.html#ad0a75e097c965995ed8e46cf93585cf6":[4,0,5,18,40,24,5],
+"lis2de12_8h.html#aeb564c25b94d793c58cb0c54ce04acf5":[4,0,5,18,40,24,6],
+"lis2de12_8h_source.html":[4,0,5,18,40,24],
+"lis2ds12_8h.html":[4,0,5,18,40,26],
+"lis2ds12_8h.html#a07c6d9c6b044b749eed4db77d899d5ce":[4,0,5,18,40,26,3],
+"lis2ds12_8h.html#a11f5aede52debdbc639791b28777504a":[4,0,5,18,40,26,5]
 };

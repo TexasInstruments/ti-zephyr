@@ -1,17 +1,5 @@
 var NAVTREEINDEX130 =
 {
-"group__mlx90394__interface.html#ggad3f71775143081e44d323e3886617e3fa8d57f0f77e31edd3d9d1c3610f31ee93":[2,3,62,1,22,1,0],
-"group__mlx90394__interface.html#ggad3f71775143081e44d323e3886617e3fa9b0e8eab5d12fa2bd32114d6453f1908":[2,3,62,1,22,1,1],
-"group__mlx90394__interface.html#ggad3f71775143081e44d323e3886617e3faa3f86f83470b4936876aa0b42a881228":[2,3,62,1,22,1,2],
-"group__mlx90394__interface.html#ggad3f71775143081e44d323e3886617e3fafcf90d5b6495cc754307a0b021b5cd0b":[2,3,62,1,22,1,5],
-"group__mm__drv__apis.html":[2,16,29,1],
-"group__mm__drv__apis.html#ga1186a31d55b24791d800e8f0aef311da":[2,16,29,1,12],
-"group__mm__drv__apis.html#ga15e6a5870378aeb6c7f285e23dd35f06":[2,16,29,1,13],
-"group__mm__drv__apis.html#ga188aebe0dcb10e8a4d620cf0bf9a0444":[2,16,29,1,22],
-"group__mm__drv__apis.html#ga3b2e4b2b359d4fcba104e43866d30d14":[2,16,29,1,15],
-"group__mm__drv__apis.html#ga40ae51932bc78bc30b72d16342ad6848":[2,16,29,1,11],
-"group__mm__drv__apis.html#ga43050af5740a0449da7998b48f540817":[2,16,29,1,2],
-"group__mm__drv__apis.html#ga60a9aa179216ed7ac5179c3a7eeb97d3":[2,16,29,1,23],
 "group__mm__drv__apis.html#ga7097d4d8880cb0c3d5db7623ffc11b26":[2,16,29,1,10],
 "group__mm__drv__apis.html#ga8547ea32c40b038daa34ee76cbaee275":[2,16,29,1,7],
 "group__mm__drv__apis.html#gaabbc2184a44f8c5c8cd98bf09a2cdc0f":[2,16,29,1,16],
@@ -249,5 +237,17 @@ var NAVTREEINDEX130 =
 "group__mpsc__packet.html#gadb02a97032e41897ae6644a23d163849":[2,21,0,5,0,4],
 "group__mqtt__sn__socket.html":[2,2,7,36],
 "group__mqtt__sn__socket.html#ga0850d89af7dd6b5d3ec2b1e1abe01d19":[2,2,7,36,27],
-"group__mqtt__sn__socket.html#ga1a6b39984ef047f0089cea43f5378d0f":[2,2,7,36,17]
+"group__mqtt__sn__socket.html#ga1a6b39984ef047f0089cea43f5378d0f":[2,2,7,36,17],
+"group__mqtt__sn__socket.html#ga1bcd2a0f52610708bebb4b3b6d6cbf35":[2,2,7,36,26],
+"group__mqtt__sn__socket.html#ga434c3626ceaf3a9b60c5ffb75e9b5b56":[2,2,7,36,22],
+"group__mqtt__sn__socket.html#ga67d69e4e3f00b31b5ea3b37fb6d653b1":[2,2,7,36,14],
+"group__mqtt__sn__socket.html#ga8072226d2d96e184137ef40775389786":[2,2,7,36,10],
+"group__mqtt__sn__socket.html#ga8c2a525f1c30e5d5ff37180d33a76d4d":[2,2,7,36,16],
+"group__mqtt__sn__socket.html#ga90ced79565deb9a92be8cd3a99d808b7":[2,2,7,36,28],
+"group__mqtt__sn__socket.html#ga9b481db6d39dee05e2c58d4c721fe0a5":[2,2,7,36,25],
+"group__mqtt__sn__socket.html#gaa52518be4aa308dda9552e14d0045c42":[2,2,7,36,9],
+"group__mqtt__sn__socket.html#gaab8c9d8ddbaa2af542fdcd3e4178ea9e":[2,2,7,36,11],
+"group__mqtt__sn__socket.html#gab9cba16f8ce06f606ee81e0d34deb862":[2,2,7,36,18],
+"group__mqtt__sn__socket.html#gabb58a0e4aa418a864f1208ff188f40bc":[2,2,7,36,6],
+"group__mqtt__sn__socket.html#gabca9262da31b09086b0f802d15eea3fd":[2,2,7,36,12]
 };

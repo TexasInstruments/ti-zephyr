@@ -1,17 +1,5 @@
 var NAVTREEINDEX280 =
 {
-"service_8h_source.html":[4,0,5,38,2,8],
-"set_8h.html":[2,21,0,8,0],
-"settings_8h.html":[4,0,5,50,0],
-"settings_8h.html#a282c5c2c25ae5a375c51150a87869f14":[4,0,5,50,0,34],
-"settings_8h_source.html":[4,0,5,50,0],
-"settings__get_8h.html":[4,0,4,0,0,0,0,0,0,0,0],
-"settings__get_8h.html#a3d3cf7e3354e379167f9d2a448d3e3dd":[4,0,4,0,0,0,0,0,0,0,0,0],
-"settings__get_8h_source.html":[4,0,4,0,0,0,0,0,0,0,0],
-"settings__mgmt_8h.html":[4,0,5,33,2,0,4,0],
-"settings__mgmt_8h_source.html":[4,0,5,33,2,0,4,0],
-"settings__mgmt__callbacks_8h.html":[4,0,5,33,2,0,4,1],
-"settings__mgmt__callbacks_8h_source.html":[4,0,5,33,2,0,4,1],
 "sf32lb-clocks-common_8h.html":[4,0,5,18,4,94],
 "sf32lb-clocks-common_8h.html#ac43af3a4a22fac987df9725e4844a4b3":[4,0,5,18,4,94,0],
 "sf32lb-clocks-common_8h_source.html":[4,0,5,18,4,94],
@@ -249,5 +237,17 @@ var NAVTREEINDEX280 =
 "shell__mqtt_8h.html#af99d398ab2f0c2107110acf3a96b176e":[4,0,5,51,7,6],
 "shell__mqtt_8h.html#afbd28106d584c7ab0f5feca5a51c70be":[4,0,5,51,7,7],
 "shell__mqtt_8h_source.html":[4,0,5,51,7],
-"shell__rpmsg_8h.html":[4,0,5,51,8]
+"shell__rpmsg_8h.html":[4,0,5,51,8],
+"shell__rpmsg_8h.html#a486b7ee360b0cb75ab6df977464c4878":[4,0,5,51,8,3],
+"shell__rpmsg_8h.html#a9189ca38b2b0d084a9169828abcf91d7":[4,0,5,51,8,5],
+"shell__rpmsg_8h.html#a95bbdb52f1dab7231087cc94fba5a62c":[4,0,5,51,8,2],
+"shell__rpmsg_8h.html#adf66e74fc7cf312979d8b79d4dffbbf5":[4,0,5,51,8,4],
+"shell__rpmsg_8h_source.html":[4,0,5,51,8],
+"shell__rtt_8h.html":[4,0,5,51,9],
+"shell__rtt_8h.html#a58deb777f206a6afbc77c9d047204c7a":[4,0,5,51,9,1],
+"shell__rtt_8h.html#a74ccc10cf40cd54f6d4d28f5e62f3091":[4,0,5,51,9,2],
+"shell__rtt_8h.html#a981a63a78fb537843526cb19cdd667e4":[4,0,5,51,9,3],
+"shell__rtt_8h_source.html":[4,0,5,51,9],
+"shell__string__conv_8h.html":[4,0,5,51,10],
+"shell__string__conv_8h.html#a2a3fc802d8a4d13e49024ee5546d62a6":[4,0,5,51,10,1]
 };

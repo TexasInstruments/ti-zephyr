@@ -1,17 +1,5 @@
 var NAVTREEINDEX154 =
 {
-"group__usb__hid__items.html#gad010ed98662b0e653754caff1dfd352f":[2,2,0,2,0,0],
-"group__usb__hid__items.html#gad4b2ff8642676d692fd0d56ab0cbeaa7":[2,2,0,2,0,9],
-"group__usb__hid__items.html#gadd11a09546bc275c82e7a992cb9441cc":[2,2,0,2,0,18],
-"group__usb__hid__items.html#gae7fc9684ef10f50d69df6f495cc09e91":[2,2,0,2,0,19],
-"group__usb__hid__items.html#gae9d17e753685b0df6c53f942ce9c95d2":[2,2,0,2,0,6],
-"group__usb__hid__items.html#gaf2e338747f22f75256e57de1cf055200":[2,2,0,2,0,17],
-"group__usb__hid__mk__report__desc.html":[2,2,0,2,1],
-"group__usb__hid__mk__report__desc.html#ga12f11556b697518b00fa86eb040f9eb8":[2,2,0,2,1,4],
-"group__usb__hid__mk__report__desc.html#ga3696f0782268d504b0c8bb540236779f":[2,2,0,2,1,1],
-"group__usb__hid__mk__report__desc.html#ga4f2bb15109c64695f852afd6bd99e3bf":[2,2,0,2,1,2],
-"group__usb__hid__mk__report__desc.html#ga8cef56ba216d0a01c6cc89f723d1740b":[2,2,0,2,1,3],
-"group__usb__hid__mk__report__desc.html#gaea973ffbe1612187c90614133956cfd6":[2,2,0,2,1,0],
 "group__usb__hid__mk__report__desc.html#gga12f11556b697518b00fa86eb040f9eb8a1b4b75cd0364824cbfc80dfc68e294dd":[2,2,0,2,1,4,8],
 "group__usb__hid__mk__report__desc.html#gga12f11556b697518b00fa86eb040f9eb8a4df663509a05599fd66657cfc90a37c7":[2,2,0,2,1,4,1],
 "group__usb__hid__mk__report__desc.html#gga12f11556b697518b00fa86eb040f9eb8a718c92a2d0ca9dd6603825b97a99fc77":[2,2,0,2,1,4,4],
@@ -249,5 +237,17 @@ var NAVTREEINDEX154 =
 "group__usb__power__delivery.html#gga8239651864b4cb0e1fc89ba2d7e59462ad493f01ffc4c3c164f874eb202f8adb0":[2,3,1,3,0,71,4],
 "group__usb__power__delivery.html#gga8239651864b4cb0e1fc89ba2d7e59462ad9a0cf16cfa852111ea0ed3434b35dfc":[2,3,1,3,0,71,0],
 "group__usb__power__delivery.html#gga8239651864b4cb0e1fc89ba2d7e59462ad9c920f987e2578b030cc08f2e69998a":[2,3,1,3,0,71,1],
-"group__usb__power__delivery.html#ggab68c6b6e33449c5ceadfc9217dd7a700a1d9b4c553f44dccdc67e4edb554557b9":[2,3,1,3,0,75,0]
+"group__usb__power__delivery.html#ggab68c6b6e33449c5ceadfc9217dd7a700a1d9b4c553f44dccdc67e4edb554557b9":[2,3,1,3,0,75,0],
+"group__usb__power__delivery.html#ggab68c6b6e33449c5ceadfc9217dd7a700a22c122b1d30a3ab96fffd5dfa6bfb9ae":[2,3,1,3,0,75,1],
+"group__usb__power__delivery.html#ggab68c6b6e33449c5ceadfc9217dd7a700af3770bcbcf6feaaab272c022d7a57c7a":[2,3,1,3,0,75,2],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376ba0bede6a56c24b06fdf56cf1dc386bb14":[2,3,1,3,0,74,0],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376ba4ffb0f82eaca719f7db5fa9180ce46d1":[2,3,1,3,0,74,4],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376ba531ebc6013984b81e6fb550618d6b4a8":[2,3,1,3,0,74,6],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376ba55bb88e5955992170bee96ddbe8a7437":[2,3,1,3,0,74,8],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376ba5ecd663a9eecefcf965f605125d5188c":[2,3,1,3,0,74,2],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376ba63b2200ebaf016d06437f3586d15171d":[2,3,1,3,0,74,3],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376baa5cd066e86fd55727c3625cd16633f73":[2,3,1,3,0,74,5],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376bae3a5f99242ab24a34706170101b38ef8":[2,3,1,3,0,74,1],
+"group__usb__power__delivery.html#ggad2df13a24f0365198d37b10af608376bafcd21cc6b1ae6c58b86c0619d687e8fc":[2,3,1,3,0,74,7],
+"group__usb__power__delivery.html#ggaee2fe2128557939404c62e8104269bbfa53a0a6ba0212b9cbb407522e7f35648e":[2,3,1,3,0,77,1]
 };

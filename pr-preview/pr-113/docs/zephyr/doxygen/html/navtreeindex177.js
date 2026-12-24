@@ -1,17 +1,5 @@
 var NAVTREEINDEX177 =
 {
-"intc__mchp__xec__ecia_8h.html#a756f04d2ad6680d4324326244f0b84b0":[4,0,5,16,25,10,2],
-"intc__mchp__xec__ecia_8h.html#a9026ff2f7a60f8e244537cbab4a0e891":[4,0,5,16,25,10,14],
-"intc__mchp__xec__ecia_8h.html#a91e7ab27d1b62f72a392ebbb5c38a4d8":[4,0,5,16,25,10,4],
-"intc__mchp__xec__ecia_8h.html#a946f876915453dd27eccc24d3e39210a":[4,0,5,16,25,10,0],
-"intc__mchp__xec__ecia_8h.html#a94b5aa34aaacb1e59ba2dffd625b200c":[4,0,5,16,25,10,20],
-"intc__mchp__xec__ecia_8h.html#a96a9db2c2a7e650c87457a1f5b1b395a":[4,0,5,16,25,10,6],
-"intc__mchp__xec__ecia_8h.html#a980dfa5d5751cdefd5c911e6cac6075d":[4,0,5,16,25,10,23],
-"intc__mchp__xec__ecia_8h.html#aa0acc2a2f6fe2c21e385aeb650d4e195":[4,0,5,16,25,10,5],
-"intc__mchp__xec__ecia_8h.html#ab6d12794d0c1762efc2fdeb1a337580b":[4,0,5,16,25,10,12],
-"intc__mchp__xec__ecia_8h.html#ac563ac5fcc47e2b3b375ce4d3ade897b":[4,0,5,16,25,10,22],
-"intc__mchp__xec__ecia_8h.html#af90b2ce499b8109bae272d5bac444f51":[4,0,5,16,25,10,18],
-"intc__mchp__xec__ecia_8h.html#afce3bbeeb977efc4349d58e676c17fbe":[4,0,5,16,25,10,11],
 "intc__mchp__xec__ecia_8h_source.html":[4,0,5,16,25,10],
 "intc__nxp__gint_8h.html":[4,0,5,16,25,11],
 "intc__nxp__gint_8h.html#a04d305e582dc9babc28a5d01edd9963d":[4,0,5,16,25,11,9],
@@ -249,5 +237,17 @@ var NAVTREEINDEX177 =
 "intel__socfpga__reset_8h.html#a56d5e8d6a269c3cc5385c9f1c4a7222a":[4,0,5,18,39,11,12],
 "intel__socfpga__reset_8h.html#a577f1885fe5bc1d6fc32c3f861494d46":[4,0,5,18,39,11,97],
 "intel__socfpga__reset_8h.html#a57a5b6d287582da91705ec9dca7cb748":[4,0,5,18,39,11,105],
-"intel__socfpga__reset_8h.html#a585154051b7dbf46359c3b343cb88ee7":[4,0,5,18,39,11,73]
+"intel__socfpga__reset_8h.html#a585154051b7dbf46359c3b343cb88ee7":[4,0,5,18,39,11,73],
+"intel__socfpga__reset_8h.html#a58d59e581e7cbf360e59c3955051136b":[4,0,5,18,39,11,10],
+"intel__socfpga__reset_8h.html#a5986c0861bbd91a277c86e35ad7c2697":[4,0,5,18,39,11,26],
+"intel__socfpga__reset_8h.html#a5c0bd4df44114d9a568944da9c2fe572":[4,0,5,18,39,11,0],
+"intel__socfpga__reset_8h.html#a5d3606f401130658eb815ab59190b455":[4,0,5,18,39,11,47],
+"intel__socfpga__reset_8h.html#a622d9a32d696e344579d0d9c700eb408":[4,0,5,18,39,11,15],
+"intel__socfpga__reset_8h.html#a623bbf4826b0e39a7901dae99182b3c8":[4,0,5,18,39,11,92],
+"intel__socfpga__reset_8h.html#a651a172ba0de8436a11e88a362cf4371":[4,0,5,18,39,11,38],
+"intel__socfpga__reset_8h.html#a65ce5421ecd5257a9bbd9859a5327c41":[4,0,5,18,39,11,4],
+"intel__socfpga__reset_8h.html#a67704f9262daf85de0ceda0f5c65036b":[4,0,5,18,39,11,17],
+"intel__socfpga__reset_8h.html#a6fc00e0e6d64b312f5db809e2501aa8c":[4,0,5,18,39,11,40],
+"intel__socfpga__reset_8h.html#a72b79a6cb15ef7f14d87ec52306bd801":[4,0,5,18,39,11,49],
+"intel__socfpga__reset_8h.html#a74a9a1a964ff55c2dda03bab20504d32":[4,0,5,18,39,11,30]
 };

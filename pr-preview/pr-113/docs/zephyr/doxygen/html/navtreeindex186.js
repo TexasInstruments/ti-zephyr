@@ -1,17 +1,5 @@
 var NAVTREEINDEX186 =
 {
-"math__extras__impl_8h.html#a790b24a5d239afcc08d9e4f66c25ea56":[4,0,5,55,37,2],
-"math__extras__impl_8h.html#a7aaec179564038b540aaf4ab3c9a666d":[4,0,5,55,37,1],
-"math__extras__impl_8h.html#a97e8d8a40a45899ab7e5ce718342536b":[4,0,5,55,37,6],
-"math__extras__impl_8h.html#af5f31e98f2f675a0b4cc54b7fba6f56c":[4,0,5,55,37,10],
-"math__extras__impl_8h.html#af98ec1d8b1c00e30382eed01853e3307":[4,0,5,55,37,9],
-"math__extras__impl_8h_source.html":[4,0,5,55,37],
-"max17055_8h.html":[2,3,62,1,16,0],
-"max20335_8h.html":[4,0,5,18,37,2],
-"max20335_8h_source.html":[4,0,5,18,37,2],
-"max22017_8h.html":[4,0,5,16,29,6],
-"max22017_8h.html#a018306445ab0bd9305f7e9ca311936bc":[4,0,5,16,29,6,4],
-"max22017_8h.html#a0189fe593af9379781b6f63998b2d268":[4,0,5,16,29,6,83],
 "max22017_8h.html#a0ae1361d7e475c8a4eb2850d132a4498":[4,0,5,16,29,6,65],
 "max22017_8h.html#a0c2800b8921081669472db86ce0c92d3":[4,0,5,16,29,6,47],
 "max22017_8h.html#a1693f93cd62731fe95c7ce1e1007d800":[4,0,5,16,29,6,73],
@@ -249,5 +237,17 @@ var NAVTREEINDEX186 =
 "max32662__dma_8h.html#ac823471b99eda7df54c2fce6eb923e96":[4,0,5,18,10,10,14],
 "max32662__dma_8h.html#ad589918d7435fc9c74021d5ae1e5d5ca":[4,0,5,18,10,10,5],
 "max32662__dma_8h.html#adf6d862b295bc34de7b3c8334b6ad306":[4,0,5,18,10,10,0],
-"max32662__dma_8h.html#aee43cae318d6b70f9f2a7e6bd77e02dd":[4,0,5,18,10,10,4]
+"max32662__dma_8h.html#aee43cae318d6b70f9f2a7e6bd77e02dd":[4,0,5,18,10,10,4],
+"max32662__dma_8h_source.html":[4,0,5,18,10,10],
+"max32664c_8h.html":[2,3,62,1,19,0],
+"max32666__dma_8h.html":[4,0,5,18,10,11],
+"max32666__dma_8h.html#a009a7e71c5fed2afa3d8907411c454e3":[4,0,5,18,10,11,15],
+"max32666__dma_8h.html#a0df8d71978ba7b5c5b6766c1cf28d00c":[4,0,5,18,10,11,10],
+"max32666__dma_8h.html#a207563fbc9fb4110d78f92b1d2d4c423":[4,0,5,18,10,11,1],
+"max32666__dma_8h.html#a26f06363fd4639eaee5668450adaa1c3":[4,0,5,18,10,11,9],
+"max32666__dma_8h.html#a5f8ba237de646a46c5584fe28fd05afa":[4,0,5,18,10,11,17],
+"max32666__dma_8h.html#a640bd0651d35157bdd822b11e8b23274":[4,0,5,18,10,11,5],
+"max32666__dma_8h.html#a6e1ea6d5650545947928c83c71776c04":[4,0,5,18,10,11,7],
+"max32666__dma_8h.html#a7a8535c65c0e3d286c0d26824ed37b0c":[4,0,5,18,10,11,4],
+"max32666__dma_8h.html#a88067802f3a790268fcca78597551d80":[4,0,5,18,10,11,13]
 };

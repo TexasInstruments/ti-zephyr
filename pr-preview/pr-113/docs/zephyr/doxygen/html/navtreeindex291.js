@@ -1,17 +1,5 @@
 var NAVTREEINDEX291 =
 {
-"stm32h7__clock_8h.html#ae66e7abfb9009e737cff676fb4e5155f":[4,0,5,18,4,113,50],
-"stm32h7__clock_8h.html#aeca21a1122b2ccea3ef41b6a05e6f855":[4,0,5,18,4,113,30],
-"stm32h7__clock_8h.html#aecc309343fad5680088593eff549748c":[4,0,5,18,4,113,35],
-"stm32h7__clock_8h.html#aeda9dd86b920e734a85ce06acbd75eda":[4,0,5,18,4,113,8],
-"stm32h7__clock_8h.html#af15978643f6f5a5f9fa427cb59fa17c7":[4,0,5,18,4,113,75],
-"stm32h7__clock_8h.html#af321430d682d7447d63282a0f380bc8a":[4,0,5,18,4,113,17],
-"stm32h7__clock_8h.html#af573b66b787ce18736116b4c503bc616":[4,0,5,18,4,113,24],
-"stm32h7__clock_8h.html#af7165e22b71d1beaf0dd4f59d5b4db6d":[4,0,5,18,4,113,69],
-"stm32h7__clock_8h.html#afb2336a33a23f9671b26010594232ba3":[4,0,5,18,4,113,3],
-"stm32h7__clock_8h.html#aff3b9f97c2b1b70f090a7c27ca57ca58":[4,0,5,18,4,113,39],
-"stm32h7__clock_8h.html#affa380b0a33facd4d5fdd9dc405c6ddc":[4,0,5,18,4,113,40],
-"stm32h7__clock_8h.html#affd653e901474991857a29deba53cf82":[4,0,5,18,4,113,2],
 "stm32h7__clock_8h_source.html":[4,0,5,18,4,113],
 "stm32h7__reset_8h.html":[4,0,5,18,39,35],
 "stm32h7__reset_8h.html#a0abdd5105ad8f47103e5905294bc503e":[4,0,5,18,39,35,1],
@@ -249,5 +237,17 @@ var NAVTREEINDEX291 =
 "stm32l4__clock_8h.html#ae12e6bda1c30174c98303f692a42960f":[4,0,5,18,4,117,47],
 "stm32l4__clock_8h.html#af50f81a20c6e91a7a8611d1e59ca6260":[4,0,5,18,4,117,4],
 "stm32l4__clock_8h.html#afa439634de794423151d0ada73abd6d0":[4,0,5,18,4,117,57],
-"stm32l4__clock_8h.html#afb2336a33a23f9671b26010594232ba3":[4,0,5,18,4,117,5]
+"stm32l4__clock_8h.html#afb2336a33a23f9671b26010594232ba3":[4,0,5,18,4,117,5],
+"stm32l4__clock_8h_source.html":[4,0,5,18,4,117],
+"stm32l4plus__clock_8h.html":[4,0,5,18,4,118],
+"stm32l4plus__clock_8h.html#a4fb9a6b79339e822f0ae426e8bba7486":[4,0,5,18,4,118,1],
+"stm32l4plus__clock_8h.html#ab8e49f6309adb53edd9ad3d051d451db":[4,0,5,18,4,118,0],
+"stm32l4plus__clock_8h_source.html":[4,0,5,18,4,118],
+"stm32l5__clock_8h.html":[4,0,5,18,4,119],
+"stm32l5__clock_8h.html#a019f1bb2ec34a9904c149030682e37cd":[4,0,5,18,4,119,41],
+"stm32l5__clock_8h.html#a042804bf8a52b3dd28033f8814442bfb":[4,0,5,18,4,119,13],
+"stm32l5__clock_8h.html#a091d597b4979c49951f880bc6ccb4d71":[4,0,5,18,4,119,45],
+"stm32l5__clock_8h.html#a098cb5d65a4a2b4cd7da394289eb38ff":[4,0,5,18,4,119,19],
+"stm32l5__clock_8h.html#a136c2c36c89ebdf2c5b97686bbce0209":[4,0,5,18,4,119,46],
+"stm32l5__clock_8h.html#a17f3ec5f86995a2c4087f2988a9486c5":[4,0,5,18,4,119,47]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX316 =
 {
-"structbt__mesh__hb__pub.html#aaeb4c9000088418d8688b4f2f964335a":[2,2,2,47,16,0,1],
-"structbt__mesh__hb__pub.html#af8ed3029b088c7b45be4912eb0d9024d":[2,2,2,47,16,0,3],
-"structbt__mesh__hb__sub.html":[2,2,2,47,16,1],
-"structbt__mesh__hb__sub.html#a38252818d3a2e136e5dfc9bda847d0b0":[2,2,2,47,16,1,2],
-"structbt__mesh__hb__sub.html#a41dd595eb6a0c980c49f84aca11b3ac2":[2,2,2,47,16,1,0],
-"structbt__mesh__hb__sub.html#aae4eb4e77166dfb49a7341ae8fcb9e6e":[2,2,2,47,16,1,3],
-"structbt__mesh__hb__sub.html#ab10708af9ddfd7a80c370d40d2146a8b":[2,2,2,47,16,1,1],
-"structbt__mesh__hb__sub.html#ad66fd08eb09d475bef9c290fa7ae0a90":[2,2,2,47,16,1,5],
-"structbt__mesh__hb__sub.html#af7b20a7337c31110b1ae38c7eacc071a":[2,2,2,47,16,1,4],
-"structbt__mesh__hb__sub.html#afb9fba6c32257690539dd621e215708b":[2,2,2,47,16,1,6],
-"structbt__mesh__health__cli.html":[2,2,2,47,13,0],
-"structbt__mesh__health__cli.html#a103d110c6cccd69a9e48619668fc60bc":[2,2,2,47,13,0,8],
 "structbt__mesh__health__cli.html#a395f525d846ef029bf5ff9fdde6e7c61":[2,2,2,47,13,0,5],
 "structbt__mesh__health__cli.html#a4cbf24a2407df9bb80e19c1da1558294":[2,2,2,47,13,0,3],
 "structbt__mesh__health__cli.html#a6246d36f8110f401f55003661ab15c86":[2,2,2,47,13,0,2],
@@ -249,5 +237,17 @@ var NAVTREEINDEX316 =
 "structbt__micp__mic__ctlr__cb.html":[2,2,2,18,3],
 "structbt__micp__mic__ctlr__cb.html#a03afd3a79838c15be9262f441a3d338b":[2,2,2,18,3,3],
 "structbt__micp__mic__ctlr__cb.html#a21786359322dbd6f814929293a69482f":[2,2,2,18,3,1],
-"structbt__micp__mic__ctlr__cb.html#a2359b88344bf36c3a491b0126dac006b":[2,2,2,18,3,0]
+"structbt__micp__mic__ctlr__cb.html#a2359b88344bf36c3a491b0126dac006b":[2,2,2,18,3,0],
+"structbt__micp__mic__ctlr__cb.html#ae15fb539599feab59041e30a121021f0":[2,2,2,18,3,2],
+"structbt__micp__mic__dev__cb.html":[2,2,2,18,2],
+"structbt__micp__mic__dev__cb.html#ad674b130546ceabbb90e6004121ccd98":[2,2,2,18,2,0],
+"structbt__micp__mic__dev__register__param.html":[2,2,2,18,0],
+"structbt__micp__mic__dev__register__param.html#a7c46803c91e55e5c44e8835817e975e3":[2,2,2,18,0,0],
+"structbt__micp__mic__dev__register__param.html#adbb6cf96e7f1d3e48b88cd3fbc5fd71a":[2,2,2,18,0,1],
+"structbt__nus__cb.html":[3,0,949],
+"structbt__nus__cb.html#a3fc8fcca9d16f18c506ad13d2356e32c":[3,0,949,1],
+"structbt__nus__cb.html#ab28ef9120ed04be0c7dbdd5c76556864":[3,0,949,0],
+"structbt__nus__cb.html#ad95d3bb5f927c25058c4ec6a89c665a4":[3,0,949,2],
+"structbt__nus__inst.html":[3,0,950],
+"structbt__nus__inst.html#a3a3dd0e1f20e47a39124f10982a6be59":[3,0,950,1]
 };

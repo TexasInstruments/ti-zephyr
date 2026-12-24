@@ -1,17 +1,5 @@
 var NAVTREEINDEX198 =
 {
-"net__mgmt_8h.html":[4,0,5,38,62],
-"net__mgmt_8h_source.html":[4,0,5,38,62],
-"net__offload_8h.html":[4,0,5,38,63],
-"net__offload_8h_source.html":[4,0,5,38,63],
-"net__pkt_8h.html":[4,0,5,38,64],
-"net__pkt_8h_source.html":[4,0,5,38,64],
-"net__pkt__filter_8h.html":[4,0,5,38,65],
-"net__pkt__filter_8h_source.html":[4,0,5,38,65],
-"net__stats_8h.html":[4,0,5,38,66],
-"net__stats_8h_source.html":[4,0,5,38,66],
-"net__time_8h.html":[4,0,5,38,67],
-"net__time_8h_source.html":[4,0,5,38,67],
 "net__timeout_8h.html":[4,0,5,38,68],
 "net__timeout_8h_source.html":[4,0,5,38,68],
 "netdb_8h.html":[4,0,5,43,10],
@@ -249,5 +237,17 @@ var NAVTREEINDEX198 =
 "nordic-nrf-ficr-nrf9230-engb_8h_source.html":[4,0,5,18,29,5],
 "nordic-nrf-gpio_8h.html":[4,0,5,18,14,23],
 "nordic-nrf-gpio_8h_source.html":[4,0,5,18,14,23],
-"nordic-owned-memory_8h.html":[4,0,5,18,38,0]
+"nordic-owned-memory_8h.html":[4,0,5,18,38,0],
+"nordic-owned-memory_8h.html#a0967ce2b4641901b0f002eb3d0134eed":[4,0,5,18,38,0,4],
+"nordic-owned-memory_8h.html#a0c02f911d592b79403024ff6ae924dad":[4,0,5,18,38,0,10],
+"nordic-owned-memory_8h.html#a4b8d7cae0009bbaa43b181389ae37d01":[4,0,5,18,38,0,13],
+"nordic-owned-memory_8h.html#a5e83619291670695a30b72232ba51d2d":[4,0,5,18,38,0,5],
+"nordic-owned-memory_8h.html#a5e9cae0aa74888ed91dd7c3ffef23ec2":[4,0,5,18,38,0,14],
+"nordic-owned-memory_8h.html#a5ef62494ad09d23f0f2d35ffc7d7c91e":[4,0,5,18,38,0,6],
+"nordic-owned-memory_8h.html#a758490f83493121bfc04445af185efed":[4,0,5,18,38,0,0],
+"nordic-owned-memory_8h.html#a7de269dc15b92b49d3b865cd00dcb66e":[4,0,5,18,38,0,7],
+"nordic-owned-memory_8h.html#a8e96aeef751fbb1c3bf2bdee474ea097":[4,0,5,18,38,0,9],
+"nordic-owned-memory_8h.html#a98ec396cd8e0918c730607ee100bf76c":[4,0,5,18,38,0,15],
+"nordic-owned-memory_8h.html#adbc1087aa45ce5a82562b76e703422f6":[4,0,5,18,38,0,2],
+"nordic-owned-memory_8h.html#ae977886b6f509bcda34b3864cf5b06e2":[4,0,5,18,38,0,3]
 };

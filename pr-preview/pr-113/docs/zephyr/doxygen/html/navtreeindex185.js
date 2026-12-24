@@ -1,17 +1,5 @@
 var NAVTREEINDEX185 =
 {
-"lsm6dso16is_8h.html#ac902aeef5746301643bbfd8cdaa4de58":[4,0,5,18,40,33,3],
-"lsm6dso16is_8h.html#aceffc85cca61d470130c161db5c96e07":[4,0,5,18,40,33,7],
-"lsm6dso16is_8h.html#ad25ff38e64749fc911d1981283546cd0":[4,0,5,18,40,33,13],
-"lsm6dso16is_8h.html#ada2187a79f7a1760cd51b9013db3116b":[4,0,5,18,40,33,1],
-"lsm6dso16is_8h.html#aef962f51d056b682499253d924efbebd":[4,0,5,18,40,33,5],
-"lsm6dso16is_8h.html#af34646135c7fa8351ae55395e4d30b1c":[4,0,5,18,40,33,21],
-"lsm6dso16is_8h.html#af65d338ed7037873e8eeed06f13de32e":[4,0,5,18,40,33,24],
-"lsm6dso16is_8h.html#af7c0b12cf6995c790a91d513a2046bd8":[4,0,5,18,40,33,26],
-"lsm6dso16is_8h_source.html":[4,0,5,18,40,33],
-"lsm6dso_8h.html":[4,0,5,18,40,32],
-"lsm6dso_8h.html#a031783c6119db7de6138f368c65c0e49":[4,0,5,18,40,32,34],
-"lsm6dso_8h.html#a0edc66177f1cb810257fe8e3460586a4":[4,0,5,18,40,32,7],
 "lsm6dso_8h.html#a14963a4bd7e78ba44eb33da3eaa950af":[4,0,5,18,40,32,22],
 "lsm6dso_8h.html#a2cb2a2d726eee22c6e5457700a966c9a":[4,0,5,18,40,32,29],
 "lsm6dso_8h.html#a33f69cb9156a657b46a88d5b34dfbd52":[4,0,5,18,40,32,16],
@@ -249,5 +237,17 @@ var NAVTREEINDEX185 =
 "math__extras__impl_8h.html#a427e8cd4fcafab244576994acc9b960f":[4,0,5,55,37,8],
 "math__extras__impl_8h.html#a4cb313f98c3fd3b00d6f4db74a9a0076":[4,0,5,55,37,7],
 "math__extras__impl_8h.html#a62d018abdf97551665cab7486b5a519a":[4,0,5,55,37,3],
-"math__extras__impl_8h.html#a64a27aae3fe9b5182e18f3bf424eb7f5":[4,0,5,55,37,0]
+"math__extras__impl_8h.html#a64a27aae3fe9b5182e18f3bf424eb7f5":[4,0,5,55,37,0],
+"math__extras__impl_8h.html#a790b24a5d239afcc08d9e4f66c25ea56":[4,0,5,55,37,2],
+"math__extras__impl_8h.html#a7aaec179564038b540aaf4ab3c9a666d":[4,0,5,55,37,1],
+"math__extras__impl_8h.html#a97e8d8a40a45899ab7e5ce718342536b":[4,0,5,55,37,6],
+"math__extras__impl_8h.html#af5f31e98f2f675a0b4cc54b7fba6f56c":[4,0,5,55,37,10],
+"math__extras__impl_8h.html#af98ec1d8b1c00e30382eed01853e3307":[4,0,5,55,37,9],
+"math__extras__impl_8h_source.html":[4,0,5,55,37],
+"max17055_8h.html":[2,3,62,1,16,0],
+"max20335_8h.html":[4,0,5,18,37,2],
+"max20335_8h_source.html":[4,0,5,18,37,2],
+"max22017_8h.html":[4,0,5,16,29,6],
+"max22017_8h.html#a018306445ab0bd9305f7e9ca311936bc":[4,0,5,16,29,6,4],
+"max22017_8h.html#a0189fe593af9379781b6f63998b2d268":[4,0,5,16,29,6,83]
 };

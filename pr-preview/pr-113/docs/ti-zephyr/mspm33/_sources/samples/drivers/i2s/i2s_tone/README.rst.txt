@@ -26,11 +26,12 @@ volume. The sample does this with the standard Zephyr I2C API, so no codec
 driver is needed.
 
 * Remove jumper J6 (PA0 drives the red LED).
-* Wire PB21 data, PB22 WCLK, PB23 BCLK, PA0 SDA and PA1 SCL. The codec clock
-  comes from BCLK through its PLL, so MCLK is not used.
-* ``boards/lp_mspm33c321a.overlay`` selects I2S1 and adds the codec node on
-  ``unicomm1_0_i2c`` (address 0x18). It needs an I2C driver for the UNICOMM
-  controller. ``boards/lp_mspm33c321a.conf`` enables ``CONFIG_I2C``.
+* Wire PB21 data, PB22 WCLK, PB23 BCLK, PA0 SDA and PA1 SCL. The BoosterPack
+  has no MCLK pin: it ties the codec clock input to BCLK, and the codec PLL
+  multiplies it to the audio clock.
+* ``boards/lp_mspm33c321a.overlay`` selects I2S1, clocks it from the HFXT
+  crystal and adds the codec node on ``unicomm1_0_i2c`` (address 0x18).
+  ``boards/lp_mspm33c321a.conf`` enables ``CONFIG_I2C``.
 
 Building
 ********
@@ -45,7 +46,8 @@ Limits
 ******
 
 The tone is only checked by ear. The sample does not verify the codec output.
-Other sample rates need other PLL values from the codec data sheet. The driver
-cannot hit 44.1 kHz exactly from SYSOSC (it logs 43478 Hz achieved), so the tune
-plays about 1.4% flat. Tested on LP-MSPM33C321A with the CC3200 Audio
+Other sample rates need other PLL values from the codec data sheet. The I2S
+clock is the 48 MHz HFXT crystal, which gives a 44118 Hz frame rate (0.04%
+sharp). The default SYSOSC clock can only reach 43478 Hz, which would make the
+tune about 1.4% flat. Tested on LP-MSPM33C321A with the CC3200 Audio
 BoosterPack.

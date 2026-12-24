@@ -1,17 +1,5 @@
 var NAVTREEINDEX151 =
 {
-"group__thread__stack__api.html#gab42c634630b892599bdf797e65563a83":[2,14,27,17],
-"group__thread__stack__api.html#gac5368ce24fdeab3863b5c8dee2ebd955":[2,14,27,18],
-"group__thread__stack__api.html#gae7562ba4ce258964c7f28eb0611d1b75":[2,14,27,5],
-"group__thread__stack__api.html#gaec292361c5f7e59771fff901e1600c9c":[2,14,27,11],
-"group__thread__stack__api.html#gaf05127bd2ab7e8a0aeb394f18cbd923a":[2,14,27,6],
-"group__ti__am3352__eqep__interface.html":[2,3,15,1],
-"group__ti__am3352__eqep__interface.html#ga2a574fab51f9f21bbeae4289c1905ec1":[2,3,15,1,4],
-"group__ti__am3352__eqep__interface.html#ga38ea6c835588848caa0aec842a899b97":[2,3,15,1,13],
-"group__ti__am3352__eqep__interface.html#ga3c50c4cc2c8a739079c72d6fdd7e11de":[2,3,15,1,16],
-"group__ti__am3352__eqep__interface.html#ga44cac904b53472b094f99e46efb83a73":[2,3,15,1,6],
-"group__ti__am3352__eqep__interface.html#ga76dae070ab1b2ca38c6008cab6ece8ec":[2,3,15,1,5],
-"group__ti__am3352__eqep__interface.html#ga7d353548c412f92c6adcae9bcf64c3c0":[2,3,15,1,9],
 "group__ti__am3352__eqep__interface.html#ga9420d9de8bdc74c6b59086c4e5c5695d":[2,3,15,1,8],
 "group__ti__am3352__eqep__interface.html#gab0d831f95347198c6c2c9f830cba7b9f":[2,3,15,1,7],
 "group__ti__am3352__eqep__interface.html#gab2d8cc57798a0adc3793c0456335f751":[2,3,15,1,12],
@@ -249,5 +237,17 @@ var NAVTREEINDEX151 =
 "group__timeutil__unit__apis.html#gafc4ff458df5f4d1f221bcf0799d25335":[2,21,11,0,45],
 "group__timeutil__unit__apis.html#gafe3ef19636d5002350794fa01b480d16":[2,21,11,0,108],
 "group__timeutil__unit__apis.html#gafee9fc110890fba84640acac74af6717":[2,21,11,0,63],
-"group__timing__api.html":[2,16,34]
+"group__timing__api.html":[2,16,34],
+"group__timing__api.html#ga14a85981068350f33c63c93c4b71afe2":[2,16,34,5],
+"group__timing__api.html#ga28b0252f3395b6e6b549cb03ea4dbef4":[2,16,34,6],
+"group__timing__api.html#ga3c28bb4ced0467c284d33c800e070bde":[2,16,34,10],
+"group__timing__api.html#ga50ff9040b99d95c56f494014831e4b47":[2,16,34,9],
+"group__timing__api.html#ga65370ad32eadf61c84b90dc04ecd1d56":[2,16,34,8],
+"group__timing__api.html#gaa12074c7645b19578e7ca573c6aa2955":[2,16,34,4],
+"group__timing__api.html#gaa5736c87362de09749af1d8ff30b8208":[2,16,34,3],
+"group__timing__api.html#gab72ed08d19630cb4cbea4977f2e6723b":[2,16,34,7],
+"group__timing__api.html#gade1584bf683c9c61905513efa4d99cf2":[2,16,34,11],
+"group__timing__api__arch.html":[2,16,34,0],
+"group__timing__api__arch.html#ga026409e1dc323ceddb82b2a6f1cc7ca2":[2,16,34,0,4],
+"group__timing__api__arch.html#ga1f7bfb9ce0588f3b423c2a63933d40eb":[2,16,34,0,5]
 };

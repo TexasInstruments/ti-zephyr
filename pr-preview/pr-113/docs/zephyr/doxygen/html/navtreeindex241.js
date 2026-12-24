@@ -1,17 +1,5 @@
 var NAVTREEINDEX241 =
 {
-"printk_8h.html#a23609ef1acea586b44f71d32283fea23":[4,0,5,55,52,2],
-"printk_8h.html#a768a7dff8592b69f327a08f96b00fa54":[4,0,5,55,52,0],
-"printk_8h.html#ae824cc3368607ee5d45f860a1389794a":[4,0,5,55,52,3],
-"printk_8h_source.html":[4,0,5,55,52],
-"priv__beacon__cli_8h.html":[4,0,5,4,2,31],
-"priv__beacon__cli_8h_source.html":[4,0,5,4,2,31],
-"priv__beacon__srv_8h.html":[4,0,5,4,2,32],
-"priv__beacon__srv_8h_source.html":[4,0,5,4,2,32],
-"promiscuous_8h.html":[4,0,5,38,74],
-"promiscuous_8h_source.html":[4,0,5,38,74],
-"protected__storage_8h.html":[2,16,37,2],
-"proxy_8h.html":[4,0,5,4,2,33],
 "proxy_8h_source.html":[4,0,5,4,2,33],
 "ps2_8h.html":[2,3,53,0],
 "ps_8h.html":[4,0,4,0,0,0,0,0,3],
@@ -249,5 +237,17 @@ var NAVTREEINDEX241 =
 "public_2domctl_8h.html#aa38abb4809db00cbe963bcb41d61950a":[4,0,5,63,1,3,61],
 "public_2domctl_8h.html#aa5227f853fed668e20d3c15a76278c1c":[4,0,5,63,1,3,94],
 "public_2domctl_8h.html#aa70feb5d0e5ee56f872fd0e497557b0d":[4,0,5,63,1,3,34],
-"public_2domctl_8h.html#aa837725af35d2c855080e4c413904457":[4,0,5,63,1,3,30]
+"public_2domctl_8h.html#aa837725af35d2c855080e4c413904457":[4,0,5,63,1,3,30],
+"public_2domctl_8h.html#aab5cf53258ae8b11262e5f1b288537f7":[4,0,5,63,1,3,97],
+"public_2domctl_8h.html#aad00fc3c420bef96edac0233ee94cd47":[4,0,5,63,1,3,76],
+"public_2domctl_8h.html#ab00adfd7a0a99504c0d74fb9a730535e":[4,0,5,63,1,3,68],
+"public_2domctl_8h.html#ab137fda9547e636f2a3685a3b88e9f01":[4,0,5,63,1,3,20],
+"public_2domctl_8h.html#ab2313d4fcb94c8e6473d67ce9607da48":[4,0,5,63,1,3,65],
+"public_2domctl_8h.html#ab297d1aaab40b76132199166663b305b":[4,0,5,63,1,3,41],
+"public_2domctl_8h.html#ab310ee5729b47d317fb381ba4a7765b9":[4,0,5,63,1,3,106],
+"public_2domctl_8h.html#ab350564800ede51e81bd1efbe9d31433":[4,0,5,63,1,3,69],
+"public_2domctl_8h.html#ab86f756fc6cfcb537497de0745b75e53":[4,0,5,63,1,3,37],
+"public_2domctl_8h.html#abacb0e860ee863ddfeabbdd14b024fc0":[4,0,5,63,1,3,35],
+"public_2domctl_8h.html#abc323304cdd608bf785af6421b05f3ee":[4,0,5,63,1,3,36],
+"public_2domctl_8h.html#abc8af7f11bc93e5e335bda2ba00e770a":[4,0,5,63,1,3,70]
 };

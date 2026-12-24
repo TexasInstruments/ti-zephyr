@@ -1,17 +1,5 @@
 var NAVTREEINDEX152 =
 {
-"group__timing__api.html#ga14a85981068350f33c63c93c4b71afe2":[2,16,34,5],
-"group__timing__api.html#ga28b0252f3395b6e6b549cb03ea4dbef4":[2,16,34,6],
-"group__timing__api.html#ga3c28bb4ced0467c284d33c800e070bde":[2,16,34,10],
-"group__timing__api.html#ga50ff9040b99d95c56f494014831e4b47":[2,16,34,9],
-"group__timing__api.html#ga65370ad32eadf61c84b90dc04ecd1d56":[2,16,34,8],
-"group__timing__api.html#gaa12074c7645b19578e7ca573c6aa2955":[2,16,34,4],
-"group__timing__api.html#gaa5736c87362de09749af1d8ff30b8208":[2,16,34,3],
-"group__timing__api.html#gab72ed08d19630cb4cbea4977f2e6723b":[2,16,34,7],
-"group__timing__api.html#gade1584bf683c9c61905513efa4d99cf2":[2,16,34,11],
-"group__timing__api__arch.html":[2,16,34,0],
-"group__timing__api__arch.html#ga026409e1dc323ceddb82b2a6f1cc7ca2":[2,16,34,0,4],
-"group__timing__api__arch.html#ga1f7bfb9ce0588f3b423c2a63933d40eb":[2,16,34,0,5],
 "group__timing__api__arch.html#ga44d3a7bd8b7008c9cd6c0524e97f128c":[2,16,34,0,1],
 "group__timing__api__arch.html#ga566483c64f5c5d2f0465e3f969303fd3":[2,16,34,0,8],
 "group__timing__api__arch.html#ga5d9923569b40437c28879ff4b3ff77c2":[2,16,34,0,6],
@@ -249,5 +237,17 @@ var NAVTREEINDEX152 =
 "group__uart__interrupt.html#ga5f7af3f7f0d9155349ea3b4fad78956c":[2,3,70,0,5],
 "group__uart__interrupt.html#ga7c24daae3326bc2959ea13a2be79969f":[2,3,70,0,8],
 "group__uart__interrupt.html#ga917935a13bf6a5d1e32ef34339e96455":[2,3,70,0,13],
-"group__uart__interrupt.html#ga9cbd6e33dce6a5b06233cf10077e19cc":[2,3,70,0,15]
+"group__uart__interrupt.html#ga9cbd6e33dce6a5b06233cf10077e19cc":[2,3,70,0,15],
+"group__uart__interrupt.html#gaa759d7935fdd9ab6ca0761f161389a29":[2,3,70,0,10],
+"group__uart__interrupt.html#gaa89f58818d8428ad6a11abf692c54c0d":[2,3,70,0,2],
+"group__uart__interrupt.html#gaaf8a88361807e204f7227fbd1d0e75b2":[2,3,70,0,7],
+"group__uart__interrupt.html#gab10942076ac47ecff29e924098049398":[2,3,70,0,3],
+"group__uart__interrupt.html#gacd8c2978e0f1316dd79bb42baad1c5a7":[2,3,70,0,9],
+"group__uart__interrupt.html#gad04073b1b8e3de13b43ae1194561377b":[2,3,70,0,12],
+"group__uart__interrupt.html#gad7a26b1a1d6212d7d39c05c8ad4ec926":[2,3,70,0,0],
+"group__uart__interrupt.html#gaf469966a56d1fc9f50108201597ee0a0":[2,3,70,0,6],
+"group__uart__interrupt.html#gaf8a5bc26cd7c32e7bc6516c6f873c45a":[2,3,70,0,14],
+"group__uart__interrupt.html#gafe42e4719eada7e25904bc9ebfe87791":[2,3,70,0,1],
+"group__uart__polling.html":[2,3,70,2],
+"group__uart__polling.html#ga06ba27ba772a7a18462b8cdbc7f9353c":[2,3,70,2,2]
 };

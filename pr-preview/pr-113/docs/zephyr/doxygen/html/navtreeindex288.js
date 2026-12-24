@@ -1,17 +1,5 @@
 var NAVTREEINDEX288 =
 {
-"stm32-pinctrl_8h.html#a608cb76ac837e5b0b8ebbbc982ac1dc6":[4,0,5,18,32,85,19],
-"stm32-pinctrl_8h.html#a6b8fe886fca3bab7d631a90cdfca6a0f":[4,0,5,18,32,85,17],
-"stm32-pinctrl_8h.html#a84a34bd261316ab1353d45bbd03437a5":[4,0,5,18,32,85,5],
-"stm32-pinctrl_8h.html#a856e7793927d195e31a0ab801d9320b1":[4,0,5,18,32,85,0],
-"stm32-pinctrl_8h.html#a9a48f460272ef966b8dd2ead78c8e8e9":[4,0,5,18,32,85,11],
-"stm32-pinctrl_8h.html#aaf99ab7b7abc0f5b211afba7dbc75dff":[4,0,5,18,32,85,4],
-"stm32-pinctrl_8h.html#ab7bb316e4f29094d7d7a8b08522eec69":[4,0,5,18,32,85,3],
-"stm32-pinctrl_8h.html#ac341ff4da52832f09596ddb8f66d0704":[4,0,5,18,32,85,1],
-"stm32-pinctrl_8h.html#ad7a035f83320bdf867b030bb0dac5221":[4,0,5,18,32,85,23],
-"stm32-pinctrl_8h.html#ad8732007cc06358d29379d025203df15":[4,0,5,18,32,85,2],
-"stm32-pinctrl_8h.html#ade35007347e4f04e0e7f2e4f87a4dec3":[4,0,5,18,32,85,13],
-"stm32-pinctrl_8h.html#adeb65582e22de51dd619bfd7c49a0653":[4,0,5,18,32,85,15],
 "stm32-pinctrl_8h.html#aef1775a7a3af9daed7d72c123db23f08":[4,0,5,18,32,85,14],
 "stm32-pinctrl_8h.html#af6aa5ae98ba243f120737e8b0ad6644c":[4,0,5,18,32,85,8],
 "stm32-pinctrl_8h_source.html":[4,0,5,18,32,85],
@@ -249,5 +237,17 @@ var NAVTREEINDEX288 =
 "stm32f1-afio_8h.html#a6e9613bf8369a7d1efa96cb90345a97a":[4,0,5,18,32,86,23],
 "stm32f1-afio_8h.html#a6fad8ce0389fa7b6d5a80c501ed99ce9":[4,0,5,18,32,86,52],
 "stm32f1-afio_8h.html#a71aeec8660001f84d3c55f426fdb7137":[4,0,5,18,32,86,22],
-"stm32f1-afio_8h.html#a7a61290a7587f5680a8ff183d1c2907d":[4,0,5,18,32,86,28]
+"stm32f1-afio_8h.html#a7a61290a7587f5680a8ff183d1c2907d":[4,0,5,18,32,86,28],
+"stm32f1-afio_8h.html#a7dcb5bfc48d08c9d4dbe793b8d232a45":[4,0,5,18,32,86,17],
+"stm32f1-afio_8h.html#a7dcef4a23add63b6eb1254e6146dbe71":[4,0,5,18,32,86,37],
+"stm32f1-afio_8h.html#a811f621a99ec1b18a4b5fd4e52456a9f":[4,0,5,18,32,86,58],
+"stm32f1-afio_8h.html#a87f392ac52f61d12709744f1ae8470af":[4,0,5,18,32,86,43],
+"stm32f1-afio_8h.html#a8de28395b1ecc659fbe3e4b33a8aaf76":[4,0,5,18,32,86,50],
+"stm32f1-afio_8h.html#a9459d0003315751cc5969c7ce1146947":[4,0,5,18,32,86,45],
+"stm32f1-afio_8h.html#a9642c16b4169ed0552056f8ee638ceb2":[4,0,5,18,32,86,69],
+"stm32f1-afio_8h.html#a9ac0bc54a91246b78d863ba3a215ea96":[4,0,5,18,32,86,51],
+"stm32f1-afio_8h.html#a9cb1b934dd4621ebfae5115459efbd6e":[4,0,5,18,32,86,32],
+"stm32f1-afio_8h.html#a9d21e2ff45da0e873e6c8d1012c001f5":[4,0,5,18,32,86,25],
+"stm32f1-afio_8h.html#aa048c7e4fb84a22c8ad40e9c0fc5e51a":[4,0,5,18,32,86,4],
+"stm32f1-afio_8h.html#aa1aaf1eeddccdbfd3621145c709dc48d":[4,0,5,18,32,86,7]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX60 =
 {
-"gd32__dma_8h.html#ad6e846a9a5b52f0838c1b214ba39b6b3":[4,0,5,18,10,4,23],
-"gd32__dma_8h.html#ae2a0d7ee983ce7229d00424fc9bd561a":[4,0,5,18,10,4,0],
-"gd32__dma_8h.html#ae55d797279e2483a9de15ddb250d9c01":[4,0,5,18,10,4,1],
-"gd32__dma_8h.html#ae68917539c8744ddcfbad918e69db56e":[4,0,5,18,10,4,21],
-"gd32__dma_8h_source.html":[4,0,5,18,10,4],
-"gd32__exti_8h.html":[4,0,5,16,25,1],
-"gd32__exti_8h.html#a014fba07d150faa8270493bb8257b31b":[4,0,5,16,25,1,5],
-"gd32__exti_8h.html#a3f0333dce2621c7fed721e37a2413d80":[4,0,5,16,25,1,6],
-"gd32__exti_8h.html#a6e09a28174e0c4b9ec7a79e89199f7e4":[4,0,5,16,25,1,0],
-"gd32__exti_8h.html#a8d9e9cd3451d66f8d6df889ea8d50a3c":[4,0,5,16,25,1,3],
-"gd32__exti_8h.html#aa2b7ef2f0b43317c7c58fe4d53e07a19":[4,0,5,16,25,1,2],
-"gd32__exti_8h.html#aab892d582f9f266f7d942d238786e306":[4,0,5,16,25,1,1],
 "gd32__exti_8h.html#aac1a418b49c19fcf6e0dff2c0a3b7f75":[4,0,5,16,25,1,4],
 "gd32__exti_8h.html#ac543badc8874861f866b3bf3eba37e9a":[4,0,5,16,25,1,8],
 "gd32__exti_8h.html#ad63c2b15a0f2e0f703255b00b9368232":[4,0,5,16,25,1,7],
@@ -249,5 +237,17 @@ var NAVTREEINDEX60 =
 "gd32e50x-clocks_8h.html#a9e36e327a61c6867c787d6648b8ec2ac":[4,0,5,18,4,29,32],
 "gd32e50x-clocks_8h.html#a9f0d13badbb24cd8941c1ec0eec2d1b9":[4,0,5,18,4,29,34],
 "gd32e50x-clocks_8h.html#aa1284de659aca3a7b279c4f691147fb7":[4,0,5,18,4,29,35],
-"gd32e50x-clocks_8h.html#aae8d2c65bc590e7147407099e8a938b7":[4,0,5,18,4,29,49]
+"gd32e50x-clocks_8h.html#aae8d2c65bc590e7147407099e8a938b7":[4,0,5,18,4,29,49],
+"gd32e50x-clocks_8h.html#aaef5ffeb0d314adf6faf2a9d8158763b":[4,0,5,18,4,29,15],
+"gd32e50x-clocks_8h.html#abb3f432fa2ef4e6c69a4c252493c0606":[4,0,5,18,4,29,51],
+"gd32e50x-clocks_8h.html#ac1599e50ad14746470268bc14aa04318":[4,0,5,18,4,29,58],
+"gd32e50x-clocks_8h.html#acd4e6949e5fb08e13129174ddd6f2e70":[4,0,5,18,4,29,63],
+"gd32e50x-clocks_8h.html#acdbf40a9d897a38daca0d8bd5f81fc1a":[4,0,5,18,4,29,22],
+"gd32e50x-clocks_8h.html#adbac39fc1c001fbb14036f08c81810ef":[4,0,5,18,4,29,52],
+"gd32e50x-clocks_8h.html#af084c2bf11ddfe04c80c3fac272c30e7":[4,0,5,18,4,29,41],
+"gd32e50x-clocks_8h.html#af4ca0b77d98d8825493b868d19d7759a":[4,0,5,18,4,29,21],
+"gd32e50x-clocks_8h.html#af6c6eb89797f088a78722ce007ae47e5":[4,0,5,18,4,29,17],
+"gd32e50x-clocks_8h.html#afa309eb7291fd4416d3a5d0184991212":[4,0,5,18,4,29,40],
+"gd32e50x-clocks_8h.html#afb5aa7f1705febd51a92f9370bd03d14":[4,0,5,18,4,29,47],
+"gd32e50x-clocks_8h.html#afc77331b3e1cf36be2e04366ea15ff52":[4,0,5,18,4,29,8]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX142 =
 {
-"group__sdhc__interface.html#ga6264f62c6427973749c8d49fb908f569":[2,3,61,19],
-"group__sdhc__interface.html#ga6f006ca8fd9ff8a68ac46a0bb7d4bc90":[2,3,61,16],
-"group__sdhc__interface.html#ga85184688da845759dbfb706aac5eac7d":[2,3,61,18],
-"group__sdhc__interface.html#ga8e4beb1135aa5c0d32f999ca953224d2":[2,3,61,20],
-"group__sdhc__interface.html#ga91acdc4a6bc2aecc988fdde6ee61ed46":[2,3,61,17],
-"group__sdhc__interface.html#gaacc4249f628bcd8967f16713a7def8ae":[2,3,61,9],
-"group__sdhc__interface.html#gab449b2f6b41e791d327f7d92b2b58c2d":[2,3,61,14],
-"group__sdhc__interface.html#gab55cf88ae79e5aa9e2110b298048df8e":[2,3,61,22],
-"group__sdhc__interface.html#gab5c2711c99573e031938faaa41862971":[2,3,61,21],
-"group__sdhc__interface.html#gac708d55e92a7705f92b90ee6baa65f74":[2,3,61,24],
-"group__sdhc__interface.html#gad63742820bb18ca18cd2f96547e12eb9":[2,3,61,15],
-"group__sdhc__interface.html#gad6b082a75f1272620b79a7d3a08862f7":[2,3,61,23],
 "group__sdhc__interface.html#gad8bab66ec505c8356fac7785a8955448":[2,3,61,13],
 "group__sdhc__interface.html#gaf26909ae9fffdc6ac02abd8094d16dc8":[2,3,61,12],
 "group__sdhc__interface.html#gaff462431ff5c38c74c24772cfbccc1fd":[2,3,61,7],
@@ -249,5 +237,17 @@ var NAVTREEINDEX142 =
 "group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda4943ffb4afaf4cbae39e85693bd4374c":[2,3,62,48,7],
 "group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda5e1a94f21fee67ee98296153ea640921":[2,3,62,48,15],
 "group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda66f913f8751a77a6c16745e329c7315c":[2,3,62,48,11],
-"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda7095387831b763b34171287945dae276":[2,3,62,48,8]
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda7095387831b763b34171287945dae276":[2,3,62,48,8],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda79e286ffced716e1076f56464ea47f5d":[2,3,62,48,9],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda8d1f2621fad4fd685d56cca3f9b042f5":[2,3,62,48,14],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda8f875f881b6540eebc28e3d6a7d46606":[2,3,62,48,4],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffda9de566f44de519f94c59c58df1efc4c4":[2,3,62,48,16],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffdab95e52584a6bc3343181f495cd4cb2ef":[2,3,62,48,6],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffdabbdff0ba5072a376190c4a1272b2c4cf":[2,3,62,48,12],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffdabf92b196394726ec90f1d61586a7f023":[2,3,62,48,0],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffdac5d67fb4fb6206465b1b01dc78245fe4":[2,3,62,48,10],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffdae49a25e6400f0753f6bac8a7d136200d":[2,3,62,48,5],
+"group__sensor__interface.html#gga08215279400e8c9eb05ce4e4f0898ffdaf7c161e309c267a7dd6daf2ad176f44f":[2,3,62,48,1],
+"group__sensor__interface.html#gga0dcb6842bc969492bd1c9eb49708940ba044e67bfc04e8ddc2de7d2058fffbc94":[2,3,62,45,5],
+"group__sensor__interface.html#gga0dcb6842bc969492bd1c9eb49708940ba1f8d2242fa9d63a13c6a48fe3a1cbe52":[2,3,62,45,12]
 };

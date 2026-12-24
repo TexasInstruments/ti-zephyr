@@ -1,17 +1,5 @@
 var NAVTREEINDEX183 =
 {
-"log__core_8h.html#ac618493585bc226f18f36b6a2ad7e8d5":[4,0,5,29,9,0],
-"log__core_8h.html#ad1f7d41b1af28ba81ea63d24c9b690cc":[4,0,5,29,9,18],
-"log__core_8h.html#ad3865db594c20dff3d20e02b954d7a51":[4,0,5,29,9,13],
-"log__core_8h.html#ad7a2f00a0b9d7961f6f246b828ec8c63":[4,0,5,29,9,12],
-"log__core_8h.html#ad9fb171d1afec420ff46f6e0e4b0481d":[4,0,5,29,9,25],
-"log__core_8h.html#add313a51d2d73b99ad0d00fc5184312f":[4,0,5,29,9,14],
-"log__core_8h.html#add353f5f883b7edee6428adb7fb7e4d5":[4,0,5,29,9,26],
-"log__core_8h_source.html":[4,0,5,29,9],
-"log__ctrl_8h.html":[4,0,5,29,10],
-"log__ctrl_8h_source.html":[4,0,5,29,10],
-"log__frontend_8h.html":[4,0,5,29,11],
-"log__frontend_8h.html#a10b0e6f2dd38be09465b6356586f6745":[4,0,5,29,11,0],
 "log__frontend_8h.html#a13ea68c36a760c2da64d164d8b79c1db":[4,0,5,29,11,5],
 "log__frontend_8h.html#a19e07719a21e8d2138d8e5932b1e7c68":[4,0,5,29,11,3],
 "log__frontend_8h.html#a3ef25b9e13a89b566c507fcf14d7fb91":[4,0,5,29,11,2],
@@ -249,5 +237,17 @@ var NAVTREEINDEX183 =
 "lpc11u6x-pinctrl_8h.html#a706b80599c77ce5212b2359187d3fab1":[4,0,5,18,32,54,9],
 "lpc11u6x-pinctrl_8h.html#a7148355cde16d13476362ff1c1bc1668":[4,0,5,18,32,54,93],
 "lpc11u6x-pinctrl_8h.html#a73d3caf803f8a4df930c63cf4fe3f37c":[4,0,5,18,32,54,218],
-"lpc11u6x-pinctrl_8h.html#a747ec67e7cb403d747b9f57429b71983":[4,0,5,18,32,54,61]
+"lpc11u6x-pinctrl_8h.html#a747ec67e7cb403d747b9f57429b71983":[4,0,5,18,32,54,61],
+"lpc11u6x-pinctrl_8h.html#a75ab800970f73ac0177aaf8139ba8739":[4,0,5,18,32,54,158],
+"lpc11u6x-pinctrl_8h.html#a75b2a3bdcdc904bce2ed4641fd77d36f":[4,0,5,18,32,54,198],
+"lpc11u6x-pinctrl_8h.html#a783a183d806cac03c7db41096bae4272":[4,0,5,18,32,54,243],
+"lpc11u6x-pinctrl_8h.html#a784ceb0c6b7772018f082fcd508cba4f":[4,0,5,18,32,54,294],
+"lpc11u6x-pinctrl_8h.html#a7a17c6326f865f7eee09ec236ce12216":[4,0,5,18,32,54,263],
+"lpc11u6x-pinctrl_8h.html#a7a30f5f10c3c59925e18d0526fa94431":[4,0,5,18,32,54,60],
+"lpc11u6x-pinctrl_8h.html#a7a373b17b448fdd55c2b0b4e88750d38":[4,0,5,18,32,54,202],
+"lpc11u6x-pinctrl_8h.html#a7b28030377332811f795cd1462bf631f":[4,0,5,18,32,54,45],
+"lpc11u6x-pinctrl_8h.html#a7e1cd4171f323202a5b67bb1e9363732":[4,0,5,18,32,54,180],
+"lpc11u6x-pinctrl_8h.html#a7e9fefa7d3b24bcf91c2af8143934e1b":[4,0,5,18,32,54,54],
+"lpc11u6x-pinctrl_8h.html#a7edf5d0d95f5fa253b03ccc77447ed9a":[4,0,5,18,32,54,58],
+"lpc11u6x-pinctrl_8h.html#a827fea9b1eb5d3d16dbb1f95bd06b40e":[4,0,5,18,32,54,307]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX126 =
 {
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a3cd3ee81f3c691c81a11de2dc6ccf98b":[2,16,1,0,1,3,2,4],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a3cd3ee81f3c691c81a11de2dc6ccf98b":[2,16,1,0,3,3,0,2,4],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a60756021758616ee8d90b5508cb34ba5":[2,16,1,0,1,3,2,1],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a60756021758616ee8d90b5508cb34ba5":[2,16,1,0,3,3,0,2,1],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a683d22d5d17a493a2f0732371dc116bf":[2,16,1,0,1,3,2,5],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a683d22d5d17a493a2f0732371dc116bf":[2,16,1,0,3,3,0,2,5],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a9feea9f8cfcca803a18be03e08583c52":[2,16,1,0,1,3,2,0],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5a9feea9f8cfcca803a18be03e08583c52":[2,16,1,0,3,3,0,2,0],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5ac931d11c7cc4160a9f93c3f011a26f0f":[2,16,1,0,1,3,2,2],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5ac931d11c7cc4160a9f93c3f011a26f0f":[2,16,1,0,3,3,0,2,2],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5ae5e0c2779b106a03a675ee2f9b1c389a":[2,16,1,0,1,3,2,6],
-"group__mcumgr__callback__api__os__mgmt.html#gga261346c700a2522542d8282ca76f88a5ae5e0c2779b106a03a675ee2f9b1c389a":[2,16,1,0,3,3,0,2,6],
 "group__mcumgr__callback__api__settings__mgmt.html":[2,16,1,0,1,4],
 "group__mcumgr__callback__api__settings__mgmt.html":[2,16,1,0,3,4,0],
 "group__mcumgr__callback__api__settings__mgmt.html#ga1711bc9f45a8114a6b0c89db4a40e3de":[2,16,1,0,1,4,2],
@@ -249,5 +237,17 @@ var NAVTREEINDEX126 =
 "group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1cca36e5122bfe84f95b67bcf416120c288b":[2,16,1,0,3,4,5,9],
 "group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1cca47500e585ffceef9e05006f8298e825d":[2,16,1,0,3,4,5,1],
 "group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1cca4ebaa41c929542cc39f32c418b406a55":[2,16,1,0,3,4,5,5],
-"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1cca89805202eb970bdb3689067884c71a28":[2,16,1,0,3,4,5,2]
+"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1cca89805202eb970bdb3689067884c71a28":[2,16,1,0,3,4,5,2],
+"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1cca93c1c519a357196a5186bf1fdaf18ae2":[2,16,1,0,3,4,5,4],
+"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccaacb2dafde9aed9953c5764597463762d":[2,16,1,0,3,4,5,7],
+"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccab337460951137340ebdd8fa85d929a8f":[2,16,1,0,3,4,5,0],
+"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccacb9f7104664f9be3d7b56bbfcbabf32f":[2,16,1,0,3,4,5,3],
+"group__mcumgr__settings__mgmt.html#ggafb39b95aec3183531602aa6964ceb1ccad057ffe9283331020142bbeac6d8c925":[2,16,1,0,3,4,5,8],
+"group__mcumgr__shell__mgmt.html":[2,16,1,0,3,5],
+"group__mcumgr__shell__mgmt.html#ga5b360507490dd79996c59bb51b0bb791":[2,16,1,0,3,5,0],
+"group__mcumgr__shell__mgmt.html#gac37bf991450de1611ae54fd671b61581":[2,16,1,0,3,5,1],
+"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a0086ab17e2685dc66e44704c6cd19205":[2,16,1,0,3,5,1,2],
+"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a0ccd61db1c1f552a01d77128a4a75881":[2,16,1,0,3,5,1,3],
+"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a2e103a732de87c555b1e4ad5eccceb02":[2,16,1,0,3,5,1,1],
+"group__mcumgr__shell__mgmt.html#ggac37bf991450de1611ae54fd671b61581a461f818c3dc3aee4423d6bb94108ed51":[2,16,1,0,3,5,1,0]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX66 =
 {
-"group__adc__interface.html#ga443772e29554fb289032c3b0b7d2fe8d":[2,3,4,46],
-"group__adc__interface.html#ga4705a1e2cc22fe73b7e967e8ba220584":[2,3,4,23],
-"group__adc__interface.html#ga47faafc73cea1828a5bc2af9d857f1b2":[2,3,4,47],
-"group__adc__interface.html#ga48139728bd2cec25208ef37d9bbcc34f":[2,3,4,25],
-"group__adc__interface.html#ga4d4484e52ff7727fd316f50b2f404adf":[2,3,4,30],
-"group__adc__interface.html#ga5629d37dde5eb43faa93f4d167333f94":[2,3,4,56],
-"group__adc__interface.html#ga5af65795f58e8e92672bf31dc2418e23":[2,3,4,42],
-"group__adc__interface.html#ga68510e2ee40bd0e49cf8794129ee64a2":[2,3,4,32],
-"group__adc__interface.html#ga7567ce3b03ebb294620b4e32b7561ab3":[2,3,4,51],
-"group__adc__interface.html#ga795f234592e67078c9aad07e1ea099bb":[2,3,4,39],
-"group__adc__interface.html#ga7bc0488b2d08ae2ee4996c0eed11f0bf":[2,3,4,40],
-"group__adc__interface.html#ga871680cf9f390bfe19a10a61eb1ca092":[2,3,4,28],
 "group__adc__interface.html#ga8a1965cb4d0eb32b746b26f0f2cef1c0":[2,3,4,27],
 "group__adc__interface.html#ga8bc36476f0362513f9257c658e0ef8c1":[2,3,4,18],
 "group__adc__interface.html#ga8d1f7d55c94fed3247c830a4569ab05e":[2,3,4,15],
@@ -249,5 +237,17 @@ var NAVTREEINDEX66 =
 "group__arch-cache.html#gaf8e5056056c5609a8fd878f1b3aeaf5a":[2,13,0,7,1],
 "group__arch-cache.html#gafdf1e8c95982a1fe5f39139d0fc6ab25":[2,13,0,7,9],
 "group__arch-coredump.html":[2,13,0,5],
-"group__arch-coredump.html#ga1d9b0c011a03434272ff9bec120f273d":[2,13,0,5,3]
+"group__arch-coredump.html#ga1d9b0c011a03434272ff9bec120f273d":[2,13,0,5,3],
+"group__arch-coredump.html#ga31bcb446604666c8f4d05ccfcbc00441":[2,13,0,5,1],
+"group__arch-coredump.html#gad53d55d1e9bf8c15137e204bc05d2732":[2,13,0,5,2],
+"group__arch-coredump.html#gae997cb3dc249bec6d5166145f37d9292":[2,13,0,5,0],
+"group__arch-gdbstub.html":[2,13,0,11],
+"group__arch-gdbstub.html#ga0ef78d7e193e98549d9665632e53d5ca":[2,13,0,11,6],
+"group__arch-gdbstub.html#ga21c8a32d35c4d267b8306d595ff1d726":[2,13,0,11,2],
+"group__arch-gdbstub.html#ga2aa577d5e55c8b739e2be6187336aaf0":[2,13,0,11,9],
+"group__arch-gdbstub.html#ga5317106a8022bea2a0d42af0789cc016":[2,13,0,11,4],
+"group__arch-gdbstub.html#ga734041433f69030ad98439d10ef56ad6":[2,13,0,11,8],
+"group__arch-gdbstub.html#ga9c130421feeee919651828511743b346":[2,13,0,11,1],
+"group__arch-gdbstub.html#gaa3216e9f381f974c374a6399af5cdba5":[2,13,0,11,5],
+"group__arch-gdbstub.html#gab1111c30383cbf30d5eb66711c326642":[2,13,0,11,3]
 };

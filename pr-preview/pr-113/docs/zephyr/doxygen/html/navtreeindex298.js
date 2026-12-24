@@ -1,17 +1,5 @@
 var NAVTREEINDEX298 =
 {
-"structbt__avrcp__add__to__now__playing__cmd.html":[2,2,2,29,50],
-"structbt__avrcp__add__to__now__playing__cmd.html#a0dd07ff85b7cedcc8b20dfddf3ed5d91":[2,2,2,29,50,2],
-"structbt__avrcp__add__to__now__playing__cmd.html#ad73c5b034f7017f05ee3c491bf8bdc10":[2,2,2,29,50,1],
-"structbt__avrcp__add__to__now__playing__cmd.html#af0676fbaab14bfd3e3330c3c1ea701c5":[2,2,2,29,50,0],
-"structbt__avrcp__app__setting__attr__text.html":[2,2,2,29,37],
-"structbt__avrcp__app__setting__attr__text.html#a2e3311b3067919aa8feacf24c6a4e37d":[2,2,2,29,37,2],
-"structbt__avrcp__app__setting__attr__text.html#a38306c0921d308a9127befe8b14b2780":[2,2,2,29,37,0],
-"structbt__avrcp__app__setting__attr__text.html#aa2fc3a684134034a6e34b72d8aed2d94":[2,2,2,29,37,3],
-"structbt__avrcp__app__setting__attr__text.html#ac135cdad9f6db11162f11078a5a88f08":[2,2,2,29,37,1],
-"structbt__avrcp__app__setting__attr__val.html":[2,2,2,29,33],
-"structbt__avrcp__app__setting__attr__val.html#a0ca2b498edfaa0199973ece7fcf304bc":[2,2,2,29,33,1],
-"structbt__avrcp__app__setting__attr__val.html#ab6c7e9c0cf3097fff571cc93e3b2283b":[2,2,2,29,33,0],
 "structbt__avrcp__app__setting__val__text.html":[2,2,2,29,40],
 "structbt__avrcp__app__setting__val__text.html#a1445e315c485a9486339d183db1c76ad":[2,2,2,29,40,0],
 "structbt__avrcp__app__setting__val__text.html#a64c7b1c1fdedea5d8979e2f7b2311446":[2,2,2,29,40,3],
@@ -249,5 +237,17 @@ var NAVTREEINDEX298 =
 "structbt__avrcp__set__browsed__player__rsp.html#a9c7989c84c89790673a0f25922a72f59":[2,2,2,29,26,1],
 "structbt__avrcp__set__player__app__setting__val__cmd.html":[2,2,2,29,35],
 "structbt__avrcp__set__player__app__setting__val__cmd.html#a6eda2876b27b4e137ff80bf0283f96ae":[2,2,2,29,35,0],
-"structbt__avrcp__set__player__app__setting__val__cmd.html#a8de91e220969f26121ea08d4e93b11ce":[2,2,2,29,35,1]
+"structbt__avrcp__set__player__app__setting__val__cmd.html#a8de91e220969f26121ea08d4e93b11ce":[2,2,2,29,35,1],
+"structbt__avrcp__subunit__info__rsp.html":[2,2,2,29,2],
+"structbt__avrcp__subunit__info__rsp.html#a0be33096e6edf251c23a5322b3c30421":[2,2,2,29,2,0],
+"structbt__avrcp__subunit__info__rsp.html#a144ad1d366436c8b2502a17833a36dc3":[2,2,2,29,2,3],
+"structbt__avrcp__subunit__info__rsp.html#a47b69412c61682ed336737f34ac614dc":[2,2,2,29,2,1],
+"structbt__avrcp__subunit__info__rsp.html#a85cf595920ba2dbf9f0e4deca1d27483":[2,2,2,29,2,2],
+"structbt__avrcp__tg.html":[2,2,2,29,0,5],
+"structbt__avrcp__tg.html":[2,2,2,29,55],
+"structbt__avrcp__tg__cb.html":[2,2,2,29,53],
+"structbt__avrcp__tg__cb.html#a0f117772eb0f55e20214b0be8d93a6fa":[2,2,2,29,53,9],
+"structbt__avrcp__tg__cb.html#a19308d4734cdd9bf397f7ba721920e97":[2,2,2,29,53,26],
+"structbt__avrcp__tg__cb.html#a1ab779d9b5142590f9dcb42990d9d3cb":[2,2,2,29,53,24],
+"structbt__avrcp__tg__cb.html#a20215fb3b4bb2d7c73f2d08ac3e801ec":[2,2,2,29,53,12]
 };

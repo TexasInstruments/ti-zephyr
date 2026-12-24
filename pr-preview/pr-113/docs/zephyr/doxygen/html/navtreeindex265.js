@@ -1,17 +1,5 @@
 var NAVTREEINDEX265 =
 {
-"ra8t1-elc_8h.html#af329a1e7556fc745376fb9912af82e85":[4,0,5,18,29,0,0,20,82],
-"ra8t1-elc_8h.html#af3ecccfe646b6cac991310abe3e4b955":[4,0,5,18,29,0,0,20,209],
-"ra8t1-elc_8h.html#af45005c2897b2d3e17652426e7ba0ffb":[4,0,5,18,29,0,0,20,81],
-"ra8t1-elc_8h.html#af58a21982c9fb458bd12cf1d3922ffd2":[4,0,5,18,29,0,0,20,165],
-"ra8t1-elc_8h.html#af5b8ca097747bd987e81d8d81263aa81":[4,0,5,18,29,0,0,20,65],
-"ra8t1-elc_8h.html#af6c1cb172b343baa8d8bbe01d1674922":[4,0,5,18,29,0,0,20,133],
-"ra8t1-elc_8h.html#af703c7f5148f647cf99f15f5017b9b8e":[4,0,5,18,29,0,0,20,88],
-"ra8t1-elc_8h.html#af77608914a79bea7797b63674c71db31":[4,0,5,18,29,0,0,20,285],
-"ra8t1-elc_8h.html#afa734348cb5498039e88bc35dbf15d3e":[4,0,5,18,29,0,0,20,100],
-"ra8t1-elc_8h.html#afab294cf0d58a5bb4dd578774b0ad9aa":[4,0,5,18,29,0,0,20,205],
-"ra8t1-elc_8h.html#afaf4059726139d62e2c09010cfa1148a":[4,0,5,18,29,0,0,20,305],
-"ra8t1-elc_8h.html#afcb271a94d9b07b7b1a204f325b80d52":[4,0,5,18,29,0,0,20,135],
 "ra8t1-elc_8h.html#afe1b39e5d37a5ed631dd18869cfbac8a":[4,0,5,18,29,0,0,20,155],
 "ra8t1-elc_8h.html#afe86466482eb03b85da9feb17bdccfc0":[4,0,5,18,29,0,0,20,267],
 "ra8t1-elc_8h.html#affb7ae86a41c8cc8582e6c6ef284a5d8":[4,0,5,18,29,0,0,20,202],
@@ -249,5 +237,17 @@ var NAVTREEINDEX265 =
 "realtek-rts5912-pinctrl_8h.html#ad919b2c55c39409ce55e61c9a6c4b517":[4,0,5,18,32,66,20],
 "realtek-rts5912-pinctrl_8h.html#adeea02cdf0e8b64c27b6fad4d2b3b2b5":[4,0,5,18,32,66,3],
 "realtek-rts5912-pinctrl_8h.html#ae3fc4f59fc38de4f3380b13eab30842d":[4,0,5,18,32,66,23],
-"realtek-rts5912-pinctrl_8h.html#af2020d8bbae4e24b4e5f48ce1f4fc7f1":[4,0,5,18,32,66,5]
+"realtek-rts5912-pinctrl_8h.html#af2020d8bbae4e24b4e5f48ce1f4fc7f1":[4,0,5,18,32,66,5],
+"realtek-rts5912-pinctrl_8h.html#af5aa6f81b75e84553e31401a798266f5":[4,0,5,18,32,66,25],
+"realtek-rts5912-pinctrl_8h.html#af6ac5662dc1122df9934acdfda1a972f":[4,0,5,18,32,66,17],
+"realtek-rts5912-pinctrl_8h.html#af8faf52c5ea35defe026cb4f6cc95cdc":[4,0,5,18,32,66,21],
+"realtek-rts5912-pinctrl_8h_source.html":[4,0,5,18,32,66],
+"reboot_8h.html":[4,0,5,55,54],
+"reboot_8h.html#a18abe5d5b8089e8429c25bafa5e76d3d":[4,0,5,55,54,2],
+"reboot_8h.html#a956528997e1fa2cf52f3795b95dcc01b":[4,0,5,55,54,1],
+"reboot_8h.html#aa2589ee8e2e252dedeee80ec0f58ed15":[4,0,5,55,54,0],
+"reboot_8h_source.html":[4,0,5,55,54],
+"regmap_8h.html":[4,0,5,47,2],
+"regmap_8h.html#a3a3c3ee815644c5bb902632d4b3640ad":[4,0,5,47,2,6],
+"regmap_8h.html#aa75738a91bc261196c140a9899ef3026":[4,0,5,47,2,2]
 };

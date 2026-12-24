@@ -1,17 +1,5 @@
 var NAVTREEINDEX84 =
 {
-"group__bt__mcc.html#gafeebcbb0c77d5d4acbe151fd9888d084":[2,2,2,15,73],
-"group__bt__mcc.html#gaff887eda3b84cad1052549f23c8dcfbe":[2,2,2,15,6],
-"group__bt__mcs.html":[2,2,2,16],
-"group__bt__mcs.html#ga05ec8bf9ae813c8a3755b1383030bdf0":[2,2,2,16,54],
-"group__bt__mcs.html#ga06df0d77c7a678ca8f4f01ec64c88de7":[2,2,2,16,21],
-"group__bt__mcs.html#ga08421e4d26d54fe3d40edeb08fd44aac":[2,2,2,16,16],
-"group__bt__mcs.html#ga0a7769ba43b5b5b20cdbce71a129fcef":[2,2,2,16,80],
-"group__bt__mcs.html#ga0b6075379c9abf0911c8a1f2b8d11923":[2,2,2,16,9],
-"group__bt__mcs.html#ga158df3fd1ae39fc3405e25ba7d056d80":[2,2,2,16,37],
-"group__bt__mcs.html#ga16bdf755d07c99895fa8698f9bd637a0":[2,2,2,16,93],
-"group__bt__mcs.html#ga1911ae5e1285041a77bbd1db773c33b5":[2,2,2,16,12],
-"group__bt__mcs.html#ga1c25a91795472a553286def379fe943b":[2,2,2,16,68],
 "group__bt__mcs.html#ga22c0b457d8c6e9ec119fff38205786d3":[2,2,2,16,91],
 "group__bt__mcs.html#ga260b73c14b35ee596cacca082b5dc865":[2,2,2,16,64],
 "group__bt__mcs.html#ga28a19c78f96b51f0e048395eb4378d61":[2,2,2,16,63],
@@ -249,5 +237,17 @@ var NAVTREEINDEX84 =
 "group__bt__mesh.html":[2,2,2,47],
 "group__bt__mesh.html#ga0d6985da3c7be76732ee103458b77121":[2,2,2,47,46],
 "group__bt__mesh.html#ga20fe74e33e6a35c452cd076c78aa4f05":[2,2,2,47,57],
-"group__bt__mesh.html#ga28b9b1d7d732e300be8d4bbffdbad391":[2,2,2,47,47]
+"group__bt__mesh.html#ga28b9b1d7d732e300be8d4bbffdbad391":[2,2,2,47,47],
+"group__bt__mesh.html#ga3fd66605950a55e299ca3a7cc697d453":[2,2,2,47,51],
+"group__bt__mesh.html#ga3fdc601bd036477f6bdf212667c6b0c9":[2,2,2,47,50],
+"group__bt__mesh.html#ga4f00fa03af86b39e24140eb09c51ca4c":[2,2,2,47,44],
+"group__bt__mesh.html#ga521def6f74467a9bd3f2757c6aabd405":[2,2,2,47,48],
+"group__bt__mesh.html#ga62f9a72c4e9dc5e4f3f42bd4df4fe452":[2,2,2,47,55],
+"group__bt__mesh.html#ga69fc65f4e07e6007388473f139e5d8d8":[2,2,2,47,53],
+"group__bt__mesh.html#ga6c209dbad6881f1e9634d9b7d42f2c34":[2,2,2,47,56],
+"group__bt__mesh.html#ga7964f5b1abb7b12728e4ec224c95c849":[2,2,2,47,52],
+"group__bt__mesh.html#ga8f27086b3bc3c4a6e14621836f9f8e80":[2,2,2,47,39],
+"group__bt__mesh.html#gaa9114ce8941e641dbb23828d7c0451fd":[2,2,2,47,54],
+"group__bt__mesh.html#gaad71a36c82b4e4d3fa334ecff5cc0171":[2,2,2,47,40],
+"group__bt__mesh.html#gac18d4ce09495a8ade098a6320bb26ec2":[2,2,2,47,45]
 };

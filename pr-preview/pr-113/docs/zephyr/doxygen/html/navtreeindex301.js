@@ -1,17 +1,5 @@
 var NAVTREEINDEX301 =
 {
-"structbt__cap__unicast__group__stream__param.html":[2,2,2,7,3],
-"structbt__cap__unicast__group__stream__param.html#a16aacd43bb7b449648ab6a5a89999fba":[2,2,2,7,3,1],
-"structbt__cap__unicast__group__stream__param.html#af55f6b576509853d39b1fe68bcec348a":[2,2,2,7,3,0],
-"structbt__ccp__call__control__client.html":[2,2,2,9,1,2],
-"structbt__ccp__call__control__client__bearer.html":[2,2,2,9,1,3],
-"structbt__ccp__call__control__client__bearers.html":[2,2,2,9,1,0],
-"structbt__ccp__call__control__client__cb.html":[2,2,2,9,1,1],
-"structbt__ccp__call__control__client__cb.html#a1d4af4ea50002e2f3d24ed0d4bf21d83":[2,2,2,9,1,1,2],
-"structbt__ccp__call__control__client__cb.html#a3830ba768a1300df7aee272a2d3ec00e":[2,2,2,9,1,1,0],
-"structbt__ccp__call__control__client__cb.html#a4ad442e0f84327a7d02b5bfd5bbf09c7":[2,2,2,9,1,1,1],
-"structbt__ccp__call__control__server__bearer.html":[2,2,2,9,0,0],
-"structbt__conn.html":[2,2,2,38,40],
 "structbt__conn__auth__cb.html":[2,2,2,38,37],
 "structbt__conn__auth__cb.html#a10f9d22c89c95a6f3ffe0016f92445c0":[2,2,2,38,37,6],
 "structbt__conn__auth__cb.html#a14074ca97fad6af4c58c43a00c503104":[2,2,2,38,37,5],
@@ -249,5 +237,17 @@ var NAVTREEINDEX301 =
 "structbt__conn__oob__info.html#a2117d76f495304753bc028afc66fc6b0":[2,2,2,38,35,2],
 "structbt__conn__oob__info.html#a49c2473beac84e2ea21b1299352beee6":[2,2,2,38,35,0],
 "structbt__conn__oob__info.html#a9c71633c3fc8c0a16edde7e6f1a832db":[2,2,2,38,35,1],
-"structbt__conn__pairing__feat.html":[2,2,2,38,36]
+"structbt__conn__pairing__feat.html":[2,2,2,38,36],
+"structbt__conn__pairing__feat.html#a49f9f02e232e91f7f7a530aa7f226cba":[2,2,2,38,36,5],
+"structbt__conn__pairing__feat.html#a68005cea273c8e76c086502001b258b0":[2,2,2,38,36,2],
+"structbt__conn__pairing__feat.html#a70adc125b875348ec8d273dea3b470d8":[2,2,2,38,36,1],
+"structbt__conn__pairing__feat.html#abe1d7d4bd9f4b551a2d0c69adc75bd40":[2,2,2,38,36,3],
+"structbt__conn__pairing__feat.html#af9a977b1e0f9d4eada26a82d92eaec54":[2,2,2,38,36,0],
+"structbt__conn__pairing__feat.html#afb03164960db62b4b4cf70d3f0134099":[2,2,2,38,36,4],
+"structbt__conn__remote__info.html":[2,2,2,38,26],
+"structbt__conn__remote__info.html#a2664f6ed3bd22f9a011126daf5d81376":[2,2,2,38,26,5],
+"structbt__conn__remote__info.html#a360979a15c958706157fc630fd55cbca":[2,2,2,38,26,3],
+"structbt__conn__remote__info.html#a47cc5a4b8888a0b8faaf6880c37418b8":[2,2,2,38,26,2],
+"structbt__conn__remote__info.html#a8bb514196bde5df561dbf76b68060729":[2,2,2,38,26,4],
+"structbt__conn__remote__info.html#ab73365f09cdb5ce870272546543bcfeb":[2,2,2,38,26,0]
 };

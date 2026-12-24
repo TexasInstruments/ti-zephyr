@@ -1,17 +1,5 @@
 var NAVTREEINDEX148 =
 {
-"group__subsys__tracing__apis__pm__system.html":[2,16,35,0,20],
-"group__subsys__tracing__apis__pm__system.html#ga1d8c01fe22ef0f7ac8fdfb47de55f58e":[2,16,35,0,20,0],
-"group__subsys__tracing__apis__pm__system.html#gaabc547256f20c5da3b25a14dbd047014":[2,16,35,0,20,1],
-"group__subsys__tracing__apis__poll.html":[2,16,35,0,5],
-"group__subsys__tracing__apis__poll.html#ga336dab8d86b07908e641e9845d75be70":[2,16,35,0,5,3],
-"group__subsys__tracing__apis__poll.html#ga5addc3fa68d6afe454ad7721c8fa17c4":[2,16,35,0,5,6],
-"group__subsys__tracing__apis__poll.html#ga83053d6bfc7ad8b070741f38d6606bc1":[2,16,35,0,5,0],
-"group__subsys__tracing__apis__poll.html#gaab0dc4527d89c0e0b41d21a76ecfb120":[2,16,35,0,5,4],
-"group__subsys__tracing__apis__poll.html#gac44ecc90dc3b407b09e2d45590496e17":[2,16,35,0,5,1],
-"group__subsys__tracing__apis__poll.html#gaeb1f753becfbe92f089eed23825acb4b":[2,16,35,0,5,5],
-"group__subsys__tracing__apis__poll.html#gaf8794133d6ddc29740dfc73b9edbee12":[2,16,35,0,5,2],
-"group__subsys__tracing__apis__queue.html":[2,16,35,0,9],
 "group__subsys__tracing__apis__queue.html#ga023a6fee85616ae5f32b5fa4b29d29e5":[2,16,35,0,9,21],
 "group__subsys__tracing__apis__queue.html#ga0e38a81f47c44e1be515b375f384a2d2":[2,16,35,0,9,23],
 "group__subsys__tracing__apis__queue.html#ga1c1a038ffa1da2efd495f769f12bc685":[2,16,35,0,9,5],
@@ -249,5 +237,17 @@ var NAVTREEINDEX148 =
 "group__subsys__tracing__object__tracking.html#ga1daeefb346e454d050a6e245b6b6f2ff":[2,16,35,3,4],
 "group__subsys__tracing__object__tracking.html#ga3873d31a6abf95b9c2856a0c8433113a":[2,16,35,3,6],
 "group__subsys__tracing__object__tracking.html#ga4272f3d2201ca4d8e58b5883e1943b48":[2,16,35,3,2],
-"group__subsys__tracing__object__tracking.html#ga621b13ba3f8f4236e15e8804ca38bc23":[2,16,35,3,3]
+"group__subsys__tracing__object__tracking.html#ga621b13ba3f8f4236e15e8804ca38bc23":[2,16,35,3,3],
+"group__subsys__tracing__object__tracking.html#ga6c7340c07c55f462c00d9bca7fc00a58":[2,16,35,3,1],
+"group__subsys__tracing__object__tracking.html#ga9447d0f819bf88a3c32c06e2f96f6bf0":[2,16,35,3,9],
+"group__subsys__tracing__object__tracking.html#ga9cc432d27ef4dffdc12a41e250ac8b07":[2,16,35,3,5],
+"group__subsys__tracing__object__tracking.html#gac242aa4c74285b0ab0dc34b7e7642ed2":[2,16,35,3,10],
+"group__subsys__tracing__object__tracking.html#gac5a6fc343f4bc8239c82a48ecc592fbf":[2,16,35,3,11],
+"group__subsys__tracing__object__tracking.html#gaf7aab1137a77dea2012e3e57f0ce4795":[2,16,35,3,8],
+"group__swdp__interface.html":[2,3,67],
+"group__swdp__interface.html#ga02e1b57447bd836cff26cc007ced6b59":[2,3,67,18],
+"group__swdp__interface.html#ga04d9dbfa1c6303adfbf22ea14c589a5d":[2,3,67,10],
+"group__swdp__interface.html#ga084283204c12b2eb0de05c6d72217ee7":[2,3,67,16],
+"group__swdp__interface.html#ga0c5587d14f0b68fa639558f768f24e90":[2,3,67,12],
+"group__swdp__interface.html#ga1b652fa82819ea8a393eb08b47acb33f":[2,3,67,15]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX62 =
 {
-"gd32f4xx-clocks_8h.html#a82468e78744e139664daeb68f8f181da":[4,0,5,18,4,32,65],
-"gd32f4xx-clocks_8h.html#a824f638811c4469fedc65a1e29aac8d0":[4,0,5,18,4,32,18],
-"gd32f4xx-clocks_8h.html#a82d39e45cb7402ed96ab29953f8e131f":[4,0,5,18,4,32,46],
-"gd32f4xx-clocks_8h.html#a886d3e4e09c70277b45f6afd5ae77eae":[4,0,5,18,4,32,13],
-"gd32f4xx-clocks_8h.html#a8a415ead74c233d769ac7649bbc678ee":[4,0,5,18,4,32,25],
-"gd32f4xx-clocks_8h.html#a8eaec3ec9ef667aaad9553f9a24fbbfe":[4,0,5,18,4,32,28],
-"gd32f4xx-clocks_8h.html#a8ec6e1dfab01b3652183c38eac160288":[4,0,5,18,4,32,66],
-"gd32f4xx-clocks_8h.html#a921ac30c07db5ab957c001cc0cbbdd0d":[4,0,5,18,4,32,74],
-"gd32f4xx-clocks_8h.html#a992085b45325f4ece017ca26d754b217":[4,0,5,18,4,32,15],
-"gd32f4xx-clocks_8h.html#a9bb9a4af2877fa954bda83bb8fbc39a6":[4,0,5,18,4,32,73],
-"gd32f4xx-clocks_8h.html#a9d52a01572ab9309c5ebd3a0def8542f":[4,0,5,18,4,32,56],
-"gd32f4xx-clocks_8h.html#a9d794746eea796b39b3ae55b1614d9d9":[4,0,5,18,4,32,5],
 "gd32f4xx-clocks_8h.html#a9e36e327a61c6867c787d6648b8ec2ac":[4,0,5,18,4,32,34],
 "gd32f4xx-clocks_8h.html#aa1284de659aca3a7b279c4f691147fb7":[4,0,5,18,4,32,40],
 "gd32f4xx-clocks_8h.html#aa61dad33dbaa553cdaff7c5e6d674758":[4,0,5,18,4,32,30],
@@ -249,5 +237,17 @@ var NAVTREEINDEX62 =
 "gd32vf103_8h.html#a113cfc98af5cb46151d0545cf54fe5aa":[4,0,5,18,39,10,23],
 "gd32vf103_8h.html#a12b532298a73feed3aa42ad53cf6ca79":[4,0,5,18,39,10,15],
 "gd32vf103_8h.html#a185b70daaff8ee9db604008a0d3b0029":[4,0,5,18,39,10,5],
-"gd32vf103_8h.html#a27ae8979a4889e95867ed833d9843d07":[4,0,5,18,39,10,19]
+"gd32vf103_8h.html#a27ae8979a4889e95867ed833d9843d07":[4,0,5,18,39,10,19],
+"gd32vf103_8h.html#a2a7fd67d22598a774386a49ded2a9c72":[4,0,5,18,39,10,21],
+"gd32vf103_8h.html#a2d54a57f102daf1a931e340dff46567e":[4,0,5,18,39,10,7],
+"gd32vf103_8h.html#a362e90b2303107bd5ec1cd57662e986a":[4,0,5,18,39,10,33],
+"gd32vf103_8h.html#a3757cebbf6f3557b95ad38f58eeeec6f":[4,0,5,18,39,10,10],
+"gd32vf103_8h.html#a3e5ef6ea3472891a835e1a3d2ae84454":[4,0,5,18,39,10,6],
+"gd32vf103_8h.html#a4db6ebe67389f81c9fa20bc7747df578":[4,0,5,18,39,10,9],
+"gd32vf103_8h.html#a532af4dda1790a9b56bb8c023a3d01b7":[4,0,5,18,39,10,26],
+"gd32vf103_8h.html#a58caa0f60b03f664298bd75c8f198e9b":[4,0,5,18,39,10,29],
+"gd32vf103_8h.html#a5a20c0f1febc4709b3038cb0c5ef55bc":[4,0,5,18,39,10,12],
+"gd32vf103_8h.html#a64f740c7f65d696deb5f617654be9c5d":[4,0,5,18,39,10,18],
+"gd32vf103_8h.html#a6a03a7368d1e153ddf89547962711d35":[4,0,5,18,39,10,31],
+"gd32vf103_8h.html#a846d86e02331a6b4b1cf1c7cc7132fdf":[4,0,5,18,39,10,14]
 };

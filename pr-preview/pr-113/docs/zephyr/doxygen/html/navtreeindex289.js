@@ -1,17 +1,5 @@
 var NAVTREEINDEX289 =
 {
-"stm32f1-afio_8h.html#a7dcb5bfc48d08c9d4dbe793b8d232a45":[4,0,5,18,32,86,17],
-"stm32f1-afio_8h.html#a7dcef4a23add63b6eb1254e6146dbe71":[4,0,5,18,32,86,37],
-"stm32f1-afio_8h.html#a811f621a99ec1b18a4b5fd4e52456a9f":[4,0,5,18,32,86,58],
-"stm32f1-afio_8h.html#a87f392ac52f61d12709744f1ae8470af":[4,0,5,18,32,86,43],
-"stm32f1-afio_8h.html#a8de28395b1ecc659fbe3e4b33a8aaf76":[4,0,5,18,32,86,50],
-"stm32f1-afio_8h.html#a9459d0003315751cc5969c7ce1146947":[4,0,5,18,32,86,45],
-"stm32f1-afio_8h.html#a9642c16b4169ed0552056f8ee638ceb2":[4,0,5,18,32,86,69],
-"stm32f1-afio_8h.html#a9ac0bc54a91246b78d863ba3a215ea96":[4,0,5,18,32,86,51],
-"stm32f1-afio_8h.html#a9cb1b934dd4621ebfae5115459efbd6e":[4,0,5,18,32,86,32],
-"stm32f1-afio_8h.html#a9d21e2ff45da0e873e6c8d1012c001f5":[4,0,5,18,32,86,25],
-"stm32f1-afio_8h.html#aa048c7e4fb84a22c8ad40e9c0fc5e51a":[4,0,5,18,32,86,4],
-"stm32f1-afio_8h.html#aa1aaf1eeddccdbfd3621145c709dc48d":[4,0,5,18,32,86,7],
 "stm32f1-afio_8h.html#aa60a0ba8748fc37c64efcd19947e664e":[4,0,5,18,32,86,20],
 "stm32f1-afio_8h.html#aa7a6c64fab50803704cfc5f6a3fe4c9f":[4,0,5,18,32,86,49],
 "stm32f1-afio_8h.html#aa7da41d73e1ab29fef6020695f32f773":[4,0,5,18,32,86,42],
@@ -249,5 +237,17 @@ var NAVTREEINDEX289 =
 "stm32f7__clock_8h.html#a9629b95b8e2c432e890c69727b52a4d4":[4,0,5,18,4,108,3],
 "stm32f7__clock_8h.html#a99c9026d61766ec9b91872ee64ad63eb":[4,0,5,18,4,108,55],
 "stm32f7__clock_8h.html#aa12a1d2ac790880b7148d1e5660eb941":[4,0,5,18,4,108,9],
-"stm32f7__clock_8h.html#aa6d6446aa7a1c84324475f6e8665fbb7":[4,0,5,18,4,108,17]
+"stm32f7__clock_8h.html#aa6d6446aa7a1c84324475f6e8665fbb7":[4,0,5,18,4,108,17],
+"stm32f7__clock_8h.html#aa7e82706a146d0f40dc7e9755b3be9a6":[4,0,5,18,4,108,33],
+"stm32f7__clock_8h.html#aad3773cb5fbea15e6cddf688dea3cd04":[4,0,5,18,4,108,21],
+"stm32f7__clock_8h.html#ab02a0ccbb8588979ca4742c72c59589f":[4,0,5,18,4,108,15],
+"stm32f7__clock_8h.html#ab2a3c819828eb0186ac3a3f15f4b4569":[4,0,5,18,4,108,27],
+"stm32f7__clock_8h.html#ab3a03011d2d433feaff934c3828e1f27":[4,0,5,18,4,108,37],
+"stm32f7__clock_8h.html#ab5fc05cb6aa1154c54c29b95f3154a75":[4,0,5,18,4,108,16],
+"stm32f7__clock_8h.html#aba0b033a2654f49c5114720993e92d45":[4,0,5,18,4,108,46],
+"stm32f7__clock_8h.html#abdd79c9ce90458b53e81123d181fed98":[4,0,5,18,4,108,8],
+"stm32f7__clock_8h.html#ac758c2a613841f9ef8e35b6b6bde4059":[4,0,5,18,4,108,45],
+"stm32f7__clock_8h.html#ac763945fc36124f9c978c423826faa95":[4,0,5,18,4,108,28],
+"stm32f7__clock_8h.html#aca252b1d875fbd9dce6350f1845e5439":[4,0,5,18,4,108,38],
+"stm32f7__clock_8h.html#acc0577552371fcda95685f6424ecb4b2":[4,0,5,18,4,108,32]
 };

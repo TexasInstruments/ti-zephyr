@@ -1,17 +1,5 @@
 var NAVTREEINDEX297 =
 {
-"structarm__mpu__region__attr.html":[3,0,45],
-"structarm__mpu__region__attr.html#a02565921f84b5f03f9f86c67a935b17a":[3,0,45,3],
-"structarm__mpu__region__attr.html#a77b05b42da47d398373dd747112def37":[3,0,45,1],
-"structarm__mpu__region__attr.html#a791b4f41df0ed0cb3eb5e69d944f038e":[3,0,45,0],
-"structarm__mpu__region__attr.html#a8e38b1257bba7f67148bd7868f7cde23":[3,0,45,2],
-"structarm__smccc__res.html":[3,0,46],
-"structarm__smccc__res.html#a03fc5b45240f7f297e98d05cd9c9f037":[3,0,46,1],
-"structarm__smccc__res.html#a0da7f909d80d1b859072e05790c44426":[3,0,46,6],
-"structarm__smccc__res.html#a0edc6f251808d35bf3747330d06bd155":[3,0,46,7],
-"structarm__smccc__res.html#a14b8a6dd41e29f6e6be2352e9fda32c3":[3,0,46,0],
-"structarm__smccc__res.html#a1e1278f6e1474ff238c1b8ed783e56b9":[3,0,46,3],
-"structarm__smccc__res.html#a79ba61e5ed6cd00d04ce7fcb9f0c1267":[3,0,46,4],
 "structarm__smccc__res.html#a85f198052bbbf49f156652f8747598e1":[3,0,46,5],
 "structarm__smccc__res.html#aff43435dfa582911ff6c162f515cf339":[3,0,46,2],
 "structatmel__sam__pmc__config.html":[3,0,47],
@@ -249,5 +237,17 @@ var NAVTREEINDEX297 =
 "structbt__avdtp__sep__ops.html":[3,0,86],
 "structbt__avdtp__sep__ops.html#a62cffe9d43241f5314ae04fd993d4943":[3,0,86,2],
 "structbt__avdtp__sep__ops.html#a97a6ac5f821579e2ab04ee22e738f173":[3,0,86,0],
-"structbt__avdtp__sep__ops.html#add289f4fed823f55e80fbf29b6e87e1c":[3,0,86,1]
+"structbt__avdtp__sep__ops.html#add289f4fed823f55e80fbf29b6e87e1c":[3,0,86,1],
+"structbt__avrcp__add__to__now__playing__cmd.html":[2,2,2,29,50],
+"structbt__avrcp__add__to__now__playing__cmd.html#a0dd07ff85b7cedcc8b20dfddf3ed5d91":[2,2,2,29,50,2],
+"structbt__avrcp__add__to__now__playing__cmd.html#ad73c5b034f7017f05ee3c491bf8bdc10":[2,2,2,29,50,1],
+"structbt__avrcp__add__to__now__playing__cmd.html#af0676fbaab14bfd3e3330c3c1ea701c5":[2,2,2,29,50,0],
+"structbt__avrcp__app__setting__attr__text.html":[2,2,2,29,37],
+"structbt__avrcp__app__setting__attr__text.html#a2e3311b3067919aa8feacf24c6a4e37d":[2,2,2,29,37,2],
+"structbt__avrcp__app__setting__attr__text.html#a38306c0921d308a9127befe8b14b2780":[2,2,2,29,37,0],
+"structbt__avrcp__app__setting__attr__text.html#aa2fc3a684134034a6e34b72d8aed2d94":[2,2,2,29,37,3],
+"structbt__avrcp__app__setting__attr__text.html#ac135cdad9f6db11162f11078a5a88f08":[2,2,2,29,37,1],
+"structbt__avrcp__app__setting__attr__val.html":[2,2,2,29,33],
+"structbt__avrcp__app__setting__attr__val.html#a0ca2b498edfaa0199973ece7fcf304bc":[2,2,2,29,33,1],
+"structbt__avrcp__app__setting__attr__val.html#ab6c7e9c0cf3097fff571cc93e3b2283b":[2,2,2,29,33,0]
 };

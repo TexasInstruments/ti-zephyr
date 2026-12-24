@@ -1,17 +1,5 @@
 var NAVTREEINDEX308 =
 {
-"structbt__hci__evt__le__cs__subevent__result.html#aba480f7ad78069fd8b83493fac42244e":[3,0,562,2],
-"structbt__hci__evt__le__cs__subevent__result.html#acf6f9c4e6fa5897be872d9953993517b":[3,0,562,11],
-"structbt__hci__evt__le__cs__subevent__result.html#ad08558fd68eb6c43d95a3f0f62bafff0":[3,0,562,6],
-"structbt__hci__evt__le__cs__subevent__result.html#aeda28dfb30c51ce2955e1c313069c111":[3,0,562,12],
-"structbt__hci__evt__le__cs__subevent__result.html#af8c827d508614f553b9f503d0394411b":[3,0,562,4],
-"structbt__hci__evt__le__cs__subevent__result__continue.html":[3,0,563],
-"structbt__hci__evt__le__cs__subevent__result__continue.html#a1801aeaac839831198e17b7d96a5532a":[3,0,563,7],
-"structbt__hci__evt__le__cs__subevent__result__continue.html#a2f8e1f634e28100815c881a463b51f2c":[3,0,563,2],
-"structbt__hci__evt__le__cs__subevent__result__continue.html#a3c7ac056a5898710ffbc0776ef551b4b":[3,0,563,4],
-"structbt__hci__evt__le__cs__subevent__result__continue.html#a3e5b1e8a247fff36c06447c9ff7c3bb8":[3,0,563,5],
-"structbt__hci__evt__le__cs__subevent__result__continue.html#a4126bebec093f6f4d1a22b43abec6b1c":[3,0,563,1],
-"structbt__hci__evt__le__cs__subevent__result__continue.html#a49cf181c8518fb3015a0c54f7558aa8c":[3,0,563,8],
 "structbt__hci__evt__le__cs__subevent__result__continue.html#abbddd0e27178e49abe6eef62bc094a16":[3,0,563,6],
 "structbt__hci__evt__le__cs__subevent__result__continue.html#adefb9ad1f998460a6d235ebd39bbfe4a":[3,0,563,0],
 "structbt__hci__evt__le__cs__subevent__result__continue.html#af127774b52c4e088f628999136b6cd7c":[3,0,563,3],
@@ -249,5 +237,17 @@ var NAVTREEINDEX308 =
 "structbt__hci__evt__mode__change.html#af33d9335a8e9253b481c91dbd0716e40":[3,0,603,0],
 "structbt__hci__evt__num__completed__packets.html":[3,0,604],
 "structbt__hci__evt__num__completed__packets.html#a666ed2c19596a89ab0c77275cbe18d1e":[3,0,604,1],
-"structbt__hci__evt__num__completed__packets.html#a94fb176924f7e844704be28851366052":[3,0,604,0]
+"structbt__hci__evt__num__completed__packets.html#a94fb176924f7e844704be28851366052":[3,0,604,0],
+"structbt__hci__evt__pin__code__req.html":[3,0,605],
+"structbt__hci__evt__pin__code__req.html#a8649a30cd8c7ecf9ee006ddc2e625908":[3,0,605,0],
+"structbt__hci__evt__remote__ext__features.html":[3,0,606],
+"structbt__hci__evt__remote__ext__features.html#a0191b80b4f4d5360972faa6d5edf5055":[3,0,606,1],
+"structbt__hci__evt__remote__ext__features.html#a084199f8e30669c2a1a631af26c0d69a":[3,0,606,0],
+"structbt__hci__evt__remote__ext__features.html#a4f1d489aaa5626e485d34a9ae4cf9a34":[3,0,606,4],
+"structbt__hci__evt__remote__ext__features.html#aeece2b8d46f4a3713d63df29058f2d9c":[3,0,606,3],
+"structbt__hci__evt__remote__ext__features.html#afa577407f4ded5404394f42e7c73e10b":[3,0,606,2],
+"structbt__hci__evt__remote__features.html":[3,0,607],
+"structbt__hci__evt__remote__features.html#a2cedd8392c87914272ff250a56c80574":[3,0,607,2],
+"structbt__hci__evt__remote__features.html#a70c97b9fbf7c363eab7b27f3a4e86e96":[3,0,607,0],
+"structbt__hci__evt__remote__features.html#ada0249bdb7108c5d347fea1218c4f878":[3,0,607,1]
 };

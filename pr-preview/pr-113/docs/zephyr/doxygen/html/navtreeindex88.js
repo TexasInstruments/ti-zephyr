@@ -1,17 +1,5 @@
 var NAVTREEINDEX88 =
 {
-"group__bt__obex.html#ga7cb42acb39c601375ef7c73f6be7e6af":[2,2,2,35,97],
-"group__bt__obex.html#ga805f13b12c7ce23057cb983d7159c36b":[2,2,2,35,43],
-"group__bt__obex.html#ga81b84c24a976c6c13d33eb23b0b10ae9":[2,2,2,35,25],
-"group__bt__obex.html#ga877d67e0a4135cabf8b5fddab4d014c6":[2,2,2,35,55],
-"group__bt__obex.html#ga945c0865edef9f34e2cf1e817a3b45c1":[2,2,2,35,73],
-"group__bt__obex.html#ga96981ef9187406efbd374fd623a14eaa":[2,2,2,35,65],
-"group__bt__obex.html#ga9cd4c8342f67b53a3c3177a51f8887cb":[2,2,2,35,46],
-"group__bt__obex.html#ga9e08bf74bfbf001a80f40ee2d1b1ef82":[2,2,2,35,71],
-"group__bt__obex.html#gaaa33502f3ae9f97767bd0e5e660f021f":[2,2,2,35,81],
-"group__bt__obex.html#gaaa8a9630b0bf5597ca620b864fdafa87":[2,2,2,35,52],
-"group__bt__obex.html#gab234af4e944a3e97e3459613078005a1":[2,2,2,35,79],
-"group__bt__obex.html#gab3db35da4b3daf626e89223262273fb9":[2,2,2,35,14],
 "group__bt__obex.html#gab4b0a3533c7ec044efbee05c852d4f09":[2,2,2,35,30],
 "group__bt__obex.html#gab551b01deed2c5a31f9a7a4b99045c9c":[2,2,2,35,89],
 "group__bt__obex.html#gab5dfc5988d17ef0b79b84fd4c96dc60a":[2,2,2,35,96],
@@ -249,5 +237,17 @@ var NAVTREEINDEX88 =
 "group__bt__pbp.html#ga311b1fdb0a2aa24a09e8d3b3566693ff":[2,2,2,20,3],
 "group__bt__pbp.html#ga5a334cfc19404a9d9f361b3b2424051a":[2,2,2,20,0],
 "group__bt__pbp.html#gaa496ac2a3ec9dd5fc013a1f4a804b11b":[2,2,2,20,2],
-"group__bt__pbp.html#gga2685c082fb56bfece540c9f43bf5ba47a20aff6780e8f5ec5aaf0ea5500331638":[2,2,2,20,1,1]
+"group__bt__pbp.html#gga2685c082fb56bfece540c9f43bf5ba47a20aff6780e8f5ec5aaf0ea5500331638":[2,2,2,20,1,1],
+"group__bt__pbp.html#gga2685c082fb56bfece540c9f43bf5ba47a6d059892e294eec6a097d8e2813a352e":[2,2,2,20,1,2],
+"group__bt__pbp.html#gga2685c082fb56bfece540c9f43bf5ba47aeda548305ece142429bfa97fd9f612df":[2,2,2,20,1,0],
+"group__bt__rfcomm.html":[2,2,2,36],
+"group__bt__rfcomm.html#ga11f290d34ad631afaa10caf2cefd72b9":[2,2,2,36,12],
+"group__bt__rfcomm.html#ga2fb8e3ce2a39d0a3c5bea9b3c24a7ab7":[2,2,2,36,15],
+"group__bt__rfcomm.html#ga593841aef52027598977b7b2bbd0237d":[2,2,2,36,17],
+"group__bt__rfcomm.html#ga71099379ed90d3d6ce9d4c1eed3be827":[2,2,2,36,8],
+"group__bt__rfcomm.html#ga8d7b15c80fc69a25b105aadf6f3a6a6d":[2,2,2,36,6],
+"group__bt__rfcomm.html#ga90ab80687e32da0f8164292cd63b0623":[2,2,2,36,10],
+"group__bt__rfcomm.html#ga998328b021ec53f7e291ab76856ffa18":[2,2,2,36,16],
+"group__bt__rfcomm.html#gaa70d7971435dc7e6421372d7385811b2":[2,2,2,36,13],
+"group__bt__rfcomm.html#gab38378db71d7f4631e47742ce4a5c59d":[2,2,2,36,18]
 };

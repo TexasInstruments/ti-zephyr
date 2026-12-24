@@ -1,17 +1,5 @@
 var NAVTREEINDEX271 =
 {
-"rpi-pico-rp2350b-pinctrl_8h.html#a191aa260e80ebc6565980b5222b22c2a":[4,0,5,18,32,72,134],
-"rpi-pico-rp2350b-pinctrl_8h.html#a1972bc7d810e8a4f9d46245eb54a0fbb":[4,0,5,18,32,72,144],
-"rpi-pico-rp2350b-pinctrl_8h.html#a1c853b2986160edbeaaaa56994feefbd":[4,0,5,18,32,72,106],
-"rpi-pico-rp2350b-pinctrl_8h.html#a1c921e73166f5c0a624b085fab8aa597":[4,0,5,18,32,72,60],
-"rpi-pico-rp2350b-pinctrl_8h.html#a1eb20e4fdae76831bf870bff406c346e":[4,0,5,18,32,72,29],
-"rpi-pico-rp2350b-pinctrl_8h.html#a1fa1f546ab91aef8d1f01dc7f5bdbe99":[4,0,5,18,32,72,63],
-"rpi-pico-rp2350b-pinctrl_8h.html#a217dcd916c1a5afe0d16b45858e5b6ff":[4,0,5,18,32,72,133],
-"rpi-pico-rp2350b-pinctrl_8h.html#a228077e7bfd4d66d4806619b458b5cef":[4,0,5,18,32,72,176],
-"rpi-pico-rp2350b-pinctrl_8h.html#a22c03e36421d3355a815d8246f06edec":[4,0,5,18,32,72,177],
-"rpi-pico-rp2350b-pinctrl_8h.html#a26e70a3f976c854799b2451f085ca761":[4,0,5,18,32,72,17],
-"rpi-pico-rp2350b-pinctrl_8h.html#a2a97e46858bf930945c2e03effcc035e":[4,0,5,18,32,72,14],
-"rpi-pico-rp2350b-pinctrl_8h.html#a2baa50464a888ff86badb4e1a5cbbfcf":[4,0,5,18,32,72,163],
 "rpi-pico-rp2350b-pinctrl_8h.html#a2c4a783e530fd7db22f5cea4ce1f0ed2":[4,0,5,18,32,72,166],
 "rpi-pico-rp2350b-pinctrl_8h.html#a2cf941bc91e3bfb3de8fc96dfa5fa420":[4,0,5,18,32,72,154],
 "rpi-pico-rp2350b-pinctrl_8h.html#a2d6addcb48e7247f8c99d8c54f8f6516":[4,0,5,18,32,72,80],
@@ -249,5 +237,17 @@ var NAVTREEINDEX271 =
 "rtl8752h-clocks_8h.html#a5acd92bda12d1941a9df0659024cc286":[4,0,5,18,4,88,28],
 "rtl8752h-clocks_8h.html#a65239a50059424b4fe63aab426b96c43":[4,0,5,18,4,88,25],
 "rtl8752h-clocks_8h.html#a86a2243e062e831ad1f122e0cdab3917":[4,0,5,18,4,88,2],
-"rtl8752h-clocks_8h.html#a8a06171b58e90cb213d113ec53a82081":[4,0,5,18,4,88,19]
+"rtl8752h-clocks_8h.html#a8a06171b58e90cb213d113ec53a82081":[4,0,5,18,4,88,19],
+"rtl8752h-clocks_8h.html#a8dee078f2827a2153b8840323b4616d4":[4,0,5,18,4,88,17],
+"rtl8752h-clocks_8h.html#a90a6f41b4204d319e3451d149be66a5a":[4,0,5,18,4,88,8],
+"rtl8752h-clocks_8h.html#a92725eabd4435f5fae5c298b6529add9":[4,0,5,18,4,88,12],
+"rtl8752h-clocks_8h.html#a9ac6830c64830ad357310dc57979ce3e":[4,0,5,18,4,88,3],
+"rtl8752h-clocks_8h.html#a9e14717faadb8f42ce6b92e8fd4d57e1":[4,0,5,18,4,88,21],
+"rtl8752h-clocks_8h.html#a9eb487db596aea8c099e10482844a7ae":[4,0,5,18,4,88,23],
+"rtl8752h-clocks_8h.html#aa63f1195dd67f8d5339fc330bdf9266f":[4,0,5,18,4,88,4],
+"rtl8752h-clocks_8h.html#aaff4424b876ef3c906b344943f6e67c7":[4,0,5,18,4,88,14],
+"rtl8752h-clocks_8h.html#ac6534636af673dd9ec0bb86b9ea2b8c5":[4,0,5,18,4,88,13],
+"rtl8752h-clocks_8h.html#ac9bf5225b62b8bcad391a6737f7f5bbc":[4,0,5,18,4,88,20],
+"rtl8752h-clocks_8h.html#acfeb7b3b3dbe0e642d4a025cf2e0459c":[4,0,5,18,4,88,18],
+"rtl8752h-clocks_8h.html#ad0939b3f96dfd6838c1bce2bc9abc245":[4,0,5,18,4,88,24]
 };

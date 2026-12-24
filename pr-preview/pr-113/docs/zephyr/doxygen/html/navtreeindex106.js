@@ -1,17 +1,5 @@
 var NAVTREEINDEX106 =
 {
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab4e6f770d2a8f8b0f2d2be6c392f92de":[2,3,25,24,30],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab4f0bedd5717660cc8cac2d85c6c3d18":[2,3,25,24,10],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab880a7156e489d5f7b8f78550e72b166":[2,3,25,24,0],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ab9deb0dd6d4e878eff6413ddc34bb36c":[2,3,25,24,14],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aba8b891a643ca567966d091963be4615":[2,3,25,24,13],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35abe28432b566619d8c6cce5e5034e5333":[2,3,25,24,28],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ac4b4e30c097a4ef49f21549a799e1e13":[2,3,25,24,2],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ac8c015227c6d6c2441ea811faa543b5a":[2,3,25,24,32],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad14b4b7a25141346bfefc507c588a238":[2,3,25,24,6],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad3319083735295454bc59b742988cfca":[2,3,25,24,41],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad99ea62f91b40c8926cda944928e3631":[2,3,25,24,22],
-"group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ad9b6bb998bea0bc983ab8a6c452d52a1":[2,3,25,24,33],
 "group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35ae34962d6db346e02f175894843ce0e1e":[2,3,25,24,36],
 "group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35aee0a1576a6e07708e1cde59597b49662":[2,3,25,24,35],
 "group__espi__interface.html#ggab65a0951a8912d9de398cfec0aef7d35af10e9e5b320301b2fe923e6793adbeaf":[2,3,25,24,34],
@@ -249,5 +237,17 @@ var NAVTREEINDEX106 =
 "group__ethernet__mdio.html#gga304f668820ee91a63512c174e405b492a2b901e2c23d60d424ec9c9d2610483dd":[2,2,7,14,1,80,4],
 "group__ethernet__mdio.html#gga304f668820ee91a63512c174e405b492ad6ad469f50d382878c1d1b57c2a6a371":[2,2,7,14,1,80,2],
 "group__ethernet__mdio.html#gga304f668820ee91a63512c174e405b492af969ce4b1ebc4dd291edc4c14f6c551f":[2,2,7,14,1,80,3],
-"group__ethernet__mgmt.html":[2,2,7,17]
+"group__ethernet__mgmt.html":[2,2,7,17],
+"group__ethernet__mgmt.html#ga039b86d955331f483386b04ec51c3b4d":[2,2,7,17,0],
+"group__ethernet__mgmt.html#ga07ea7707f01d0c34724e0a71c463f1ad":[2,2,7,17,1],
+"group__ethernet__mgmt.html#gac02c1f616aee2a7381aa6eebba3f799f":[2,2,7,17,2],
+"group__ethernet__mgmt.html#gaf7fe2fdca74cd547a4d015bfe0dd7536":[2,2,7,17,3],
+"group__ethernet__mii.html":[2,2,7,14,2],
+"group__ethernet__mii.html#ga017891e6a6cb799e2795d27d482bacf1":[2,2,7,14,2,79],
+"group__ethernet__mii.html#ga028ddaf632ced31e57249883c90ed921":[2,2,7,14,2,2],
+"group__ethernet__mii.html#ga02d2b86da4062c296c154013b255d720":[2,2,7,14,2,7],
+"group__ethernet__mii.html#ga090c828a41acfc824b56ec2a9a57082a":[2,2,7,14,2,64],
+"group__ethernet__mii.html#ga0c456682a2aa1e678b753edc90dd7173":[2,2,7,14,2,73],
+"group__ethernet__mii.html#ga0c5b114330969ddfeb8a042b33561bb4":[2,2,7,14,2,42],
+"group__ethernet__mii.html#ga0dd8421740c52ecd5e6a53e969d2e48a":[2,2,7,14,2,86]
 };

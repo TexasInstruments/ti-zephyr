@@ -1,17 +1,5 @@
 var NAVTREEINDEX310 =
 {
-"structbt__hci__rp__le__big__terminate__sync.html#ad4d1d4238402ef829a1ff9ed3b1dc050":[3,0,650,1],
-"structbt__hci__rp__le__conn__cte__req__enable.html":[3,0,651],
-"structbt__hci__rp__le__conn__cte__req__enable.html#a1e76e7a6da194a433c1fa6ac2bc36b80":[3,0,651,1],
-"structbt__hci__rp__le__conn__cte__req__enable.html#af00adb07a144156a37fb5fc47ca61ccb":[3,0,651,0],
-"structbt__hci__rp__le__conn__cte__rsp__enable.html":[3,0,652],
-"structbt__hci__rp__le__conn__cte__rsp__enable.html#a8a21bc015408cc77c5d229cd77289dcc":[3,0,652,1],
-"structbt__hci__rp__le__conn__cte__rsp__enable.html#ab16f226d871d7d55c3f900614d59d8a1":[3,0,652,0],
-"structbt__hci__rp__le__conn__param__req__neg__reply.html":[3,0,653],
-"structbt__hci__rp__le__conn__param__req__neg__reply.html#a3804e64f9e8693e3e5899067212f6873":[3,0,653,1],
-"structbt__hci__rp__le__conn__param__req__neg__reply.html#ac88f44127c0a1b9b191a27cc003c1052":[3,0,653,0],
-"structbt__hci__rp__le__conn__param__req__reply.html":[3,0,654],
-"structbt__hci__rp__le__conn__param__req__reply.html#a2f0a9f5b087d1f12c100ef4521e015ff":[3,0,654,1],
 "structbt__hci__rp__le__conn__param__req__reply.html#a3e598cd87d5298a1cc62ac79a4f34a6e":[3,0,654,0],
 "structbt__hci__rp__le__default__past__param.html":[3,0,655],
 "structbt__hci__rp__le__default__past__param.html#a292e2d655c77e8cda0d01fc07b43b8c4":[3,0,655,0],
@@ -249,5 +237,17 @@ var NAVTREEINDEX310 =
 "structbt__hci__rp__le__test__end.html#a9e283118e4ea48b0df66a4cd1c1cf9a1":[3,0,706,0],
 "structbt__hci__rp__mesh__advertise.html":[3,0,707],
 "structbt__hci__rp__mesh__advertise.html#a0b88358de3223b528cdd424db25f05a0":[3,0,707,0],
-"structbt__hci__rp__mesh__advertise.html#a1514ae798eb501a0fcb02a48d222d62e":[3,0,707,2]
+"structbt__hci__rp__mesh__advertise.html#a1514ae798eb501a0fcb02a48d222d62e":[3,0,707,2],
+"structbt__hci__rp__mesh__advertise.html#aa5a8760133b1f1554797f91a9c4cd8e3":[3,0,707,1],
+"structbt__hci__rp__mesh__advertise__cancel.html":[3,0,708],
+"structbt__hci__rp__mesh__advertise__cancel.html#abcc6cd11403b34f04ff4e128628d7484":[3,0,708,1],
+"structbt__hci__rp__mesh__advertise__cancel.html#ac8a13ab9c91a88859803dcf9f80658af":[3,0,708,2],
+"structbt__hci__rp__mesh__advertise__cancel.html#afd121f3bb6d3453e7ec0bd9b895a3ccb":[3,0,708,0],
+"structbt__hci__rp__mesh__advertise__timed.html":[3,0,709],
+"structbt__hci__rp__mesh__advertise__timed.html#a15527bfd94e49f654b15fc188aa7c83a":[3,0,709,1],
+"structbt__hci__rp__mesh__advertise__timed.html#a17b39cd87b8392ef1ac7d721a55f6fab":[3,0,709,0],
+"structbt__hci__rp__mesh__advertise__timed.html#a84554f3b501a48373e9f58875e6a46be":[3,0,709,2],
+"structbt__hci__rp__mesh__get__opts.html":[3,0,710],
+"structbt__hci__rp__mesh__get__opts.html#a06de566ae223d750a4d367575ca2a8a0":[3,0,710,0],
+"structbt__hci__rp__mesh__get__opts.html#a1fbb06dca694411d58af86dee7a547fc":[3,0,710,3]
 };

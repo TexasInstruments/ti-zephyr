@@ -1,17 +1,5 @@
 var NAVTREEINDEX318 =
 {
-"structbt__tbs__client__cb.html#a36d8ea1717e57b9440e9b58e9411422a":[2,2,2,21,4,1],
-"structbt__tbs__client__cb.html#a41242d76c976eef102d480965f977537":[2,2,2,21,4,0],
-"structbt__tbs__client__cb.html#a7f64cf8e3d0bc4ec21c44bd4fea6d7ee":[2,2,2,21,4,21],
-"structbt__tbs__client__cb.html#a803d8268ee1271f41aec68f6d9b811bf":[2,2,2,21,4,18],
-"structbt__tbs__client__cb.html#a88cb69ef54c9399bceb5641202eeabce":[2,2,2,21,4,3],
-"structbt__tbs__client__cb.html#a90acde153f8893b5cba891884529d86c":[2,2,2,21,4,5],
-"structbt__tbs__client__cb.html#a91c61b29c16a43fd3f781fd7e0ab4618":[2,2,2,21,4,11],
-"structbt__tbs__client__cb.html#a94c3bfc1e88518de9e29e947064ec8dc":[2,2,2,21,4,17],
-"structbt__tbs__client__cb.html#a96df90461159f97f5dc8cbb72cd0cbc4":[2,2,2,21,4,16],
-"structbt__tbs__client__cb.html#aa78425597fe7fd0db09d69c3ed757293":[2,2,2,21,4,19],
-"structbt__tbs__client__cb.html#abfd4542a0781ff5676a191249f121e91":[2,2,2,21,4,7],
-"structbt__tbs__client__cb.html#ad2089050db76453b7f9c51c3d2fa4d17":[2,2,2,21,4,8],
 "structbt__tbs__client__cb.html#ae8e5cbe52cbb300e1cd919d24c85c4df":[2,2,2,21,4,20],
 "structbt__tbs__client__cb.html#ae95494a76e1f3275f48204dcd4798712":[2,2,2,21,4,4],
 "structbt__tbs__instance.html":[2,2,2,21,5],
@@ -249,5 +237,17 @@ var NAVTREEINDEX318 =
 "structcellular__evt__modem__comms__check__result.html":[2,3,10,4],
 "structcellular__evt__modem__comms__check__result.html#a86871d448e51af8535fffa445606f9a7":[2,3,10,4,0],
 "structcellular__evt__modem__info.html":[2,3,10,2],
-"structcellular__evt__modem__info.html#a4dde2a070347472bff450618ec6edc58":[2,3,10,2,0]
+"structcellular__evt__modem__info.html#a4dde2a070347472bff450618ec6edc58":[2,3,10,2,0],
+"structcellular__evt__registration__status.html":[2,3,10,3],
+"structcellular__evt__registration__status.html#a24432c0d1d942d08e4d7daa55c3fce51":[2,3,10,3,0],
+"structcellular__network.html":[2,3,10,1],
+"structcellular__network.html#a9313dcce10911b0febd56022c380f283":[2,3,10,1,0],
+"structcellular__network.html#ab54057fc7cea1387c5ad3694103b0686":[2,3,10,1,1],
+"structcellular__network.html#ad7afde61da3322e80f935c2b963eacf0":[2,3,10,1,2],
+"structcfb__font.html":[2,3,20,1,0],
+"structcfb__font.html#a204e414d8b0add418fb92914402d14e2":[2,3,20,1,0,2],
+"structcfb__font.html#a4ac3e8578e577909058fdcd8bce62f3b":[2,3,20,1,0,0],
+"structcfb__font.html#a79ca54ef1b7928c9bde7bc4d730aa417":[2,3,20,1,0,4],
+"structcfb__font.html#ab58695cca74151c86f442366bd80a039":[2,3,20,1,0,5],
+"structcfb__font.html#abe8771187455817e8085a42820079aea":[2,3,20,1,0,1]
 };

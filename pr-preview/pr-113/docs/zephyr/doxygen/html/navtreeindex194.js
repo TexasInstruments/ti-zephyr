@@ -1,17 +1,5 @@
 var NAVTREEINDEX194 =
 {
-"memory-attr_8h.html#a6090422ffdac9177b6a6528b3ea4cc77":[4,0,5,18,24,5,9],
-"memory-attr_8h.html#a74b1e3dceed92cf63ed018e971c89573":[4,0,5,18,24,5,7],
-"memory-attr_8h.html#a971bc033e3971ff32aec78a917590f1a":[4,0,5,18,24,5,4],
-"memory-attr_8h.html#aa180a5da02572a4fe600573e2521abbe":[4,0,5,18,24,5,1],
-"memory-attr_8h.html#aaefc7bf33d8fa6d5151338cd23b84474":[4,0,5,18,24,5,3],
-"memory-attr_8h.html#acedd7086cb2240a69896611c58a654a1":[4,0,5,18,24,5,15],
-"memory-attr_8h.html#ada810aa72a8c0f34fcab7ffe3a3a582e":[4,0,5,18,24,5,6],
-"memory-attr_8h.html#adf502f055c516d85610d8a9b5bb7e546":[4,0,5,18,24,5,5],
-"memory-attr_8h.html#ae3f39518836c19ee2616f0ad11fda5dc":[4,0,5,18,24,5,14],
-"memory-attr_8h_source.html":[4,0,5,18,24,5],
-"memory_8h.html":[4,0,5,63,8],
-"memory_8h.html#a1890a7a1b7137b009e8488049ab36bf4":[4,0,5,63,8,0],
 "memory_8h.html#a7fe2ce11ffa483afa33d95b7cf61520b":[4,0,5,63,8,3],
 "memory_8h.html#ab548b9bcc4479f33f3d8b8467dc6855f":[4,0,5,63,8,1],
 "memory_8h.html#ad3a6f591da88d9781fd08c197a7f933b":[4,0,5,63,8,2],
@@ -249,5 +237,17 @@ var NAVTREEINDEX194 =
 "microchip-xec-gpio_8h.html#a688c8edaad7b3db35d7191d562424dc7":[4,0,5,18,14,19,74],
 "microchip-xec-gpio_8h.html#a68eb797554de2b3c92ed17732195aa0c":[4,0,5,18,14,19,150],
 "microchip-xec-gpio_8h.html#a69780b1dea7c5ffca5954349149bd4fe":[4,0,5,18,14,19,176],
-"microchip-xec-gpio_8h.html#a69c98ccc691eadd9142b429436324393":[4,0,5,18,14,19,186]
+"microchip-xec-gpio_8h.html#a69c98ccc691eadd9142b429436324393":[4,0,5,18,14,19,186],
+"microchip-xec-gpio_8h.html#a69ef26a4d2437e8557622ec68e46385a":[4,0,5,18,14,19,125],
+"microchip-xec-gpio_8h.html#a6a3361eaad0cf9915c5bb3b8df2c0f80":[4,0,5,18,14,19,172],
+"microchip-xec-gpio_8h.html#a6a882eb1ff47ee44182f2d121fb57dc9":[4,0,5,18,14,19,90],
+"microchip-xec-gpio_8h.html#a6c42d0c8511c167cdad033f3169ad666":[4,0,5,18,14,19,151],
+"microchip-xec-gpio_8h.html#a6c8670db8e8f84a6b39a6ac26f04ca68":[4,0,5,18,14,19,129],
+"microchip-xec-gpio_8h.html#a6d504e1f77cf43177618fae361261e8c":[4,0,5,18,14,19,107],
+"microchip-xec-gpio_8h.html#a6eee564d7b986ac59536d30162b0bec7":[4,0,5,18,14,19,122],
+"microchip-xec-gpio_8h.html#a70927ebb1c2bc9ecfaf928456110f582":[4,0,5,18,14,19,31],
+"microchip-xec-gpio_8h.html#a710d26adfdf2f48ce6d114cf6fdb7694":[4,0,5,18,14,19,15],
+"microchip-xec-gpio_8h.html#a7178d359db7762e03d6401edc86b7329":[4,0,5,18,14,19,100],
+"microchip-xec-gpio_8h.html#a73c788c00891484a1465485584b6618b":[4,0,5,18,14,19,95],
+"microchip-xec-gpio_8h.html#a76bbea75eac4cc2c72d8bb7938529df9":[4,0,5,18,14,19,66]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX302 =
 {
-"structbt__conn__pairing__feat.html#a49f9f02e232e91f7f7a530aa7f226cba":[2,2,2,38,36,5],
-"structbt__conn__pairing__feat.html#a68005cea273c8e76c086502001b258b0":[2,2,2,38,36,2],
-"structbt__conn__pairing__feat.html#a70adc125b875348ec8d273dea3b470d8":[2,2,2,38,36,1],
-"structbt__conn__pairing__feat.html#abe1d7d4bd9f4b551a2d0c69adc75bd40":[2,2,2,38,36,3],
-"structbt__conn__pairing__feat.html#af9a977b1e0f9d4eada26a82d92eaec54":[2,2,2,38,36,0],
-"structbt__conn__pairing__feat.html#afb03164960db62b4b4cf70d3f0134099":[2,2,2,38,36,4],
-"structbt__conn__remote__info.html":[2,2,2,38,26],
-"structbt__conn__remote__info.html#a2664f6ed3bd22f9a011126daf5d81376":[2,2,2,38,26,5],
-"structbt__conn__remote__info.html#a360979a15c958706157fc630fd55cbca":[2,2,2,38,26,3],
-"structbt__conn__remote__info.html#a47cc5a4b8888a0b8faaf6880c37418b8":[2,2,2,38,26,2],
-"structbt__conn__remote__info.html#a8bb514196bde5df561dbf76b68060729":[2,2,2,38,26,4],
-"structbt__conn__remote__info.html#ab73365f09cdb5ce870272546543bcfeb":[2,2,2,38,26,0],
 "structbt__conn__remote__info.html#ae75530b09c6dea416630a4a19a1d64cc":[2,2,2,38,26,1],
 "structbt__conn__sco__info.html":[2,2,2,38,21],
 "structbt__conn__sco__info.html#aad5fc309d1ffccda38c07b40ac028dd1":[2,2,2,38,21,1],
@@ -249,5 +237,17 @@ var NAVTREEINDEX302 =
 "structbt__gmap__cb.html":[2,2,2,11,1],
 "structbt__gmap__cb.html#a72c25ae277e04d419f41733d0b11aefc":[2,2,2,11,1,0],
 "structbt__gmap__feat.html":[2,2,2,11,0],
-"structbt__gmap__feat.html#a0ef9878ffcd04a6b88cc8364173cfc10":[2,2,2,11,0,1]
+"structbt__gmap__feat.html#a0ef9878ffcd04a6b88cc8364173cfc10":[2,2,2,11,0,1],
+"structbt__gmap__feat.html#a3793984ce81ff90aab8eb6ad635e24d5":[2,2,2,11,0,3],
+"structbt__gmap__feat.html#a7e57da1f8aa0a6ac8e7f929f5ba7e9cd":[2,2,2,11,0,2],
+"structbt__gmap__feat.html#a918d35e89da086321d728f61deb0c962":[2,2,2,11,0,0],
+"structbt__goep.html":[2,2,2,31,3],
+"structbt__goep.html#a544311366e15a0bf45d0807bc2c4cfa5":[2,2,2,31,3,1],
+"structbt__goep.html#a8ff09a1652dca4c9d10c6bbef7c73c5f":[2,2,2,31,3,2],
+"structbt__goep.html#ab18558b7044522c18db4646d733e5fca":[2,2,2,31,3,0],
+"structbt__goep.html#abca52709a4b2535eccecb632a1a6f29d":[2,2,2,31,3,3],
+"structbt__goep__transport__l2cap__server.html":[2,2,2,31,1,0],
+"structbt__goep__transport__l2cap__server.html#a514125628a8d90cb8c50982c2f2c133d":[2,2,2,31,1,0,1],
+"structbt__goep__transport__l2cap__server.html#a7441985cb5ce8e2f961dcd5c5175f9c8":[2,2,2,31,1,0,0],
+"structbt__goep__transport__l2cap__server.html#a8003824bb36da572b290fcb3a55b6c59":[2,2,2,31,1,0,2]
 };

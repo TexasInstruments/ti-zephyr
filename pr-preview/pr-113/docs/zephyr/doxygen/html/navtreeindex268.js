@@ -1,17 +1,5 @@
 var NAVTREEINDEX268 =
 {
-"renesas__rztn__clock_8h.html#acb0c67c8ccf4f350fa9e593be41b5e4c":[4,0,5,18,4,83,35],
-"renesas__rztn__clock_8h.html#acc33b854201c1951b5534980ba564d36":[4,0,5,18,4,83,7],
-"renesas__rztn__clock_8h.html#ad349058746955b709abb4173c7d1c91d":[4,0,5,18,4,83,38],
-"renesas__rztn__clock_8h.html#ad6f3f46c9f89d2a038a6eab2e529320b":[4,0,5,18,4,83,27],
-"renesas__rztn__clock_8h.html#ada90ef536bf0aba81ee545f72253502b":[4,0,5,18,4,83,22],
-"renesas__rztn__clock_8h.html#adcd9e1a23c9c9fa857f93dca2c6fb2dc":[4,0,5,18,4,83,33],
-"renesas__rztn__clock_8h.html#ae1e0140035db269b0c15f11703cda080":[4,0,5,18,4,83,1],
-"renesas__rztn__clock_8h.html#ae26e6a19b9874cdf48dba7f3940c717e":[4,0,5,18,4,83,53],
-"renesas__rztn__clock_8h.html#ae6ee5caddca3729e9211862967c7652e":[4,0,5,18,4,83,31],
-"renesas__rztn__clock_8h.html#ae7b8b535feda190b5e2ccc42540f5e12":[4,0,5,18,4,83,51],
-"renesas__rztn__clock_8h.html#af0fa2e160de5dad74810b664af883e70":[4,0,5,18,4,83,15],
-"renesas__rztn__clock_8h.html#af22fb58317528ced8ad8cdfc399ad2ac":[4,0,5,18,4,83,54],
 "renesas__rztn__clock_8h.html#af878d4d2101e50fabe4f9a383a320941":[4,0,5,18,4,83,59],
 "renesas__rztn__clock_8h.html#af9f63991d415890baef866a59ccf93a9":[4,0,5,18,4,83,11],
 "renesas__rztn__clock_8h_source.html":[4,0,5,18,4,83],
@@ -249,5 +237,17 @@ var NAVTREEINDEX268 =
 "riscv__imsic_8h.html#adbb09b02e59c5d73c4583200abd6771e":[4,0,5,16,25,27,9],
 "riscv__imsic_8h.html#adc114716a4c64dd87a4550775e971051":[4,0,5,16,25,27,24],
 "riscv__imsic_8h.html#adee490aeb4aaced6bea1c98d9742de54":[4,0,5,16,25,27,12],
-"riscv__imsic_8h.html#ae4a110ab82d244d53d7a0b81e2156f1a":[4,0,5,16,25,27,27]
+"riscv__imsic_8h.html#ae4a110ab82d244d53d7a0b81e2156f1a":[4,0,5,16,25,27,27],
+"riscv__imsic_8h.html#ae83343d5bd53df62b4e24ae21bc07929":[4,0,5,16,25,27,4],
+"riscv__imsic_8h.html#aea2af8fa5091c82d20a0532cb20da163":[4,0,5,16,25,27,2],
+"riscv__imsic_8h.html#aea72b1ce11f8f0469afd3c9374b2f918":[4,0,5,16,25,27,6],
+"riscv__imsic_8h.html#af7761dfefb1ee23d18e17fba25c6ce9b":[4,0,5,16,25,27,17],
+"riscv__imsic_8h_source.html":[4,0,5,16,25,27],
+"riscv__plic_8h.html":[4,0,5,16,25,28],
+"riscv__plic_8h.html#a1208afc18002e5c1d2539958a0331647":[4,0,5,16,25,28,1],
+"riscv__plic_8h.html#a2fe43faade1720a6046550e1175d6351":[4,0,5,16,25,28,6],
+"riscv__plic_8h.html#a69dafac67e153be3be5f209050bd27ad":[4,0,5,16,25,28,3],
+"riscv__plic_8h.html#a94ba6fdef8d90dae8b184f902519d248":[4,0,5,16,25,28,0],
+"riscv__plic_8h.html#aa2f97f63d37ae4fc381d79bdf78a274d":[4,0,5,16,25,28,4],
+"riscv__plic_8h.html#aa6aaaff9f5af0f4acbbea187f13a5e6b":[4,0,5,16,25,28,5]
 };

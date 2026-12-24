@@ -1,17 +1,5 @@
 var NAVTREEINDEX182 =
 {
-"lis2de12_8h.html#a9e527343fd8f40e87698ab4f2095a09c":[4,0,5,18,40,24,3],
-"lis2de12_8h.html#aa14ef617b90cb5f8453eab1837eeb5d7":[4,0,5,18,40,24,7],
-"lis2de12_8h.html#aa751bddcce56dba2fe8209bd919692ef":[4,0,5,18,40,24,11],
-"lis2de12_8h.html#ab0d6486440d1a759bf86311237803814":[4,0,5,18,40,24,4],
-"lis2de12_8h.html#ab5e906715ed2c45f4794a9d069d56921":[4,0,5,18,40,24,9],
-"lis2de12_8h.html#abb6ab746392ec390affcff0b63208fcd":[4,0,5,18,40,24,8],
-"lis2de12_8h.html#ad0a75e097c965995ed8e46cf93585cf6":[4,0,5,18,40,24,5],
-"lis2de12_8h.html#aeb564c25b94d793c58cb0c54ce04acf5":[4,0,5,18,40,24,6],
-"lis2de12_8h_source.html":[4,0,5,18,40,24],
-"lis2ds12_8h.html":[4,0,5,18,40,26],
-"lis2ds12_8h.html#a07c6d9c6b044b749eed4db77d899d5ce":[4,0,5,18,40,26,3],
-"lis2ds12_8h.html#a11f5aede52debdbc639791b28777504a":[4,0,5,18,40,26,5],
 "lis2ds12_8h.html#a18ee240515cce324ee31ff7d8201a933":[4,0,5,18,40,26,14],
 "lis2ds12_8h.html#a191a8680a6dff5ed459fbfd24aa04c2f":[4,0,5,18,40,26,9],
 "lis2ds12_8h.html#a304edbdda283cb5274988054c969ca43":[4,0,5,18,40,26,4],
@@ -249,5 +237,17 @@ var NAVTREEINDEX182 =
 "log__core_8h.html#ab0f4745bf6824181306e2f71b3c9612e":[4,0,5,29,9,5],
 "log__core_8h.html#ab2e628ee35c240d79a5e622fa1209008":[4,0,5,29,9,27],
 "log__core_8h.html#ab3a03740685cbdaa375e2bde8247fdc6":[4,0,5,29,9,19],
-"log__core_8h.html#ab81a1401935513819384b85948e3d09c":[4,0,5,29,9,28]
+"log__core_8h.html#ab81a1401935513819384b85948e3d09c":[4,0,5,29,9,28],
+"log__core_8h.html#ac618493585bc226f18f36b6a2ad7e8d5":[4,0,5,29,9,0],
+"log__core_8h.html#ad1f7d41b1af28ba81ea63d24c9b690cc":[4,0,5,29,9,18],
+"log__core_8h.html#ad3865db594c20dff3d20e02b954d7a51":[4,0,5,29,9,13],
+"log__core_8h.html#ad7a2f00a0b9d7961f6f246b828ec8c63":[4,0,5,29,9,12],
+"log__core_8h.html#ad9fb171d1afec420ff46f6e0e4b0481d":[4,0,5,29,9,25],
+"log__core_8h.html#add313a51d2d73b99ad0d00fc5184312f":[4,0,5,29,9,14],
+"log__core_8h.html#add353f5f883b7edee6428adb7fb7e4d5":[4,0,5,29,9,26],
+"log__core_8h_source.html":[4,0,5,29,9],
+"log__ctrl_8h.html":[4,0,5,29,10],
+"log__ctrl_8h_source.html":[4,0,5,29,10],
+"log__frontend_8h.html":[4,0,5,29,11],
+"log__frontend_8h.html#a10b0e6f2dd38be09465b6356586f6745":[4,0,5,29,11,0]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX67 =
 {
-"group__arch-coredump.html#ga31bcb446604666c8f4d05ccfcbc00441":[2,13,0,5,1],
-"group__arch-coredump.html#gad53d55d1e9bf8c15137e204bc05d2732":[2,13,0,5,2],
-"group__arch-coredump.html#gae997cb3dc249bec6d5166145f37d9292":[2,13,0,5,0],
-"group__arch-gdbstub.html":[2,13,0,11],
-"group__arch-gdbstub.html#ga0ef78d7e193e98549d9665632e53d5ca":[2,13,0,11,6],
-"group__arch-gdbstub.html#ga21c8a32d35c4d267b8306d595ff1d726":[2,13,0,11,2],
-"group__arch-gdbstub.html#ga2aa577d5e55c8b739e2be6187336aaf0":[2,13,0,11,9],
-"group__arch-gdbstub.html#ga5317106a8022bea2a0d42af0789cc016":[2,13,0,11,4],
-"group__arch-gdbstub.html#ga734041433f69030ad98439d10ef56ad6":[2,13,0,11,8],
-"group__arch-gdbstub.html#ga9c130421feeee919651828511743b346":[2,13,0,11,1],
-"group__arch-gdbstub.html#gaa3216e9f381f974c374a6399af5cdba5":[2,13,0,11,5],
-"group__arch-gdbstub.html#gab1111c30383cbf30d5eb66711c326642":[2,13,0,11,3],
 "group__arch-gdbstub.html#gab6f42110cf2340132bf2b3916810c01d":[2,13,0,11,0],
 "group__arch-gdbstub.html#gad717b520d774294bbda78a56cddcaeff":[2,13,0,11,7],
 "group__arch-interface.html":[2,13,0],
@@ -249,5 +237,17 @@ var NAVTREEINDEX67 =
 "group__arduino-nano-header.html#ga00146922e39ec336fe0a0b3583e7a68d":[2,5,16,0,3,13],
 "group__arduino-nano-header.html#ga022d876929eb1a11ae97b44f940b6c90":[2,3,32,0,0,3,17],
 "group__arduino-nano-header.html#ga022d876929eb1a11ae97b44f940b6c90":[2,5,16,0,3,17],
-"group__arduino-nano-header.html#ga05006a5cac6c6d23f3f410e3944a3f3f":[2,3,32,0,0,3,20]
+"group__arduino-nano-header.html#ga05006a5cac6c6d23f3f410e3944a3f3f":[2,3,32,0,0,3,20],
+"group__arduino-nano-header.html#ga05006a5cac6c6d23f3f410e3944a3f3f":[2,5,16,0,3,20],
+"group__arduino-nano-header.html#ga05d6a731e786b1ee4d71b5040a0aeda0":[2,3,32,0,0,3,3],
+"group__arduino-nano-header.html#ga05d6a731e786b1ee4d71b5040a0aeda0":[2,5,16,0,3,3],
+"group__arduino-nano-header.html#ga0bdb76dea18413d7b2caf8e019c54c63":[2,3,32,0,0,3,5],
+"group__arduino-nano-header.html#ga0bdb76dea18413d7b2caf8e019c54c63":[2,5,16,0,3,5],
+"group__arduino-nano-header.html#ga10a83c38772c7ae983016fdbd1cafc43":[2,3,32,0,0,3,10],
+"group__arduino-nano-header.html#ga10a83c38772c7ae983016fdbd1cafc43":[2,5,16,0,3,10],
+"group__arduino-nano-header.html#ga29f1925e185fd39754ae12345ef1a1ad":[2,3,32,0,0,3,19],
+"group__arduino-nano-header.html#ga29f1925e185fd39754ae12345ef1a1ad":[2,5,16,0,3,19],
+"group__arduino-nano-header.html#ga3e01c2288e909f71f8333b952025a2c3":[2,3,32,0,0,3,8],
+"group__arduino-nano-header.html#ga3e01c2288e909f71f8333b952025a2c3":[2,5,16,0,3,8],
+"group__arduino-nano-header.html#ga42e92f22c118d61eba6c28fe8d398896":[2,3,32,0,0,3,23]
 };
