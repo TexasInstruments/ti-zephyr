@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: Apache-2.0
-.. Copyright (c) 2026 Texas Instruments Incorporated
+.. SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
 
 .. _ble_mesh_blob_shell:
 

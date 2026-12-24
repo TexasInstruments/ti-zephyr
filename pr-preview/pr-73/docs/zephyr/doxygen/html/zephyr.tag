@@ -7240,17 +7240,17 @@
       <arglist>(void)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_cached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>ga9ed1c303508eb68db80f14fdb6eb7faa</anchor>
+      <anchor>gac71f7d75165de9402a2df3edaa1556aa</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
-      <type>bool</type>
+      <type>_Bool</type>
       <name>arch_cache_is_ptr_uncached</name>
       <anchorfile>group__arch-cache.html</anchorfile>
-      <anchor>gab6bdf8089dce42e4463f761bae56e652</anchor>
+      <anchor>ga5f69fb79310089a3d40bc5b4f08bdd5e</anchor>
       <arglist>(void *ptr)</arglist>
     </member>
     <member kind="function">
@@ -30342,8 +30342,8 @@
       <type>int</type>
       <name>bt_bap_broadcast_sink_sync</name>
       <anchorfile>group__bt__bap__broadcast__sink.html</anchorfile>
-      <anchor>gaaf18a6f7d2897f85b8012c1fa0513c09</anchor>
-      <arglist>(struct bt_bap_broadcast_sink *sink, uint32_t indexes_bitfield, struct bt_bap_stream *streams[], const uint8_t broadcast_code[0x10])</arglist>
+      <anchor>gacadebb5ce8aab5f5b8f1ff7e0fa57805</anchor>
+      <arglist>(struct bt_bap_broadcast_sink *sink, uint32_t indexes_bitfield, struct bt_bap_stream *streams[], const uint8_t broadcast_code[BT_ISO_BROADCAST_CODE_SIZE])</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -30475,8 +30475,8 @@
       <type>int</type>
       <name>bt_bap_broadcast_assistant_set_broadcast_code</name>
       <anchorfile>group__bt__bap.html</anchorfile>
-      <anchor>gabfbe52e8d1daa9411fb43781a199cac4</anchor>
-      <arglist>(struct bt_conn *conn, uint8_t src_id, const uint8_t broadcast_code[0x10])</arglist>
+      <anchor>gabcec07689c13a996bcb9d2d417347dbb</anchor>
+      <arglist>(struct bt_conn *conn, uint8_t src_id, const uint8_t broadcast_code[BT_ISO_BROADCAST_CODE_SIZE])</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -137373,7 +137373,7 @@
       <anchor>ga4f6e56a0a4f9fd984d3993cf819281d8</anchor>
       <arglist></arglist>
     </member>
-    <m<member kind="enumeration">
+    <member kind="enumeration">
       <type></type>
       <name>bmp5_powermode</name>
       <anchorfile>group__bmp581__interface.html</anchorfile>
@@ -145235,13 +145235,6 @@
     <path>zephyr/drivers/sensor/</path>
     <filename>veml6046_8h.html</filename>
     <includes id="veml60xx-common_8h" name="veml60xx-common.h" local="no" import="no" module="no" objc="no">zephyr/drivers/sensor/veml60xx-common.h</includes>
-    <member kind="define">
-      <type>#define</type>
-      <name>ZEPHYR_INCLUDE_DRIVERS_SENSOR_VEML6046_H_</name>
-      <anchorfile>veml6046_8h.html</anchorfile>
-      <anchor>a8b1aa2eefaeeaf17b6e4b5f1dcf72429</anchor>
-      <arglist></arglist>
-    </member>
     <member kind="enumeration">
       <type></type>
       <name>veml6046_pdd</name>
@@ -157345,7 +157338,7 @@
   <compound kind="file">
     <name>ads1x4s0x_adc.h</name>
     <path>zephyr/dt-bindings/adc/</path>
-    <filename>ads1x4s0xadc_8h.html</filename>
+    <filename>ads1x4s0x__adc_8h.html</filename>
     <member kind="define">
       <type>#define</type>
       <name>ADS1X4S0X_CONFIG_DR_2_5</name>
@@ -159235,7 +159228,7 @@
       <type>#define</type>
       <name>GAU_ADC_TEMPP</name>
       <anchorfile>nxp_00gau-adc_8h.html</anchorfile>
-      <anchor>a09d03e8754e1b0fc8dc5930b0b935c7cca</anchor>
+      <anchor>a09d03e8754e1b0fc8dc5930b935c7cca</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -163428,7 +163421,7 @@
     <member kind="define">
       <type>#define</type>
       <name>ASPEED_CLK_GRP_0_OFFSET</name>
-      <anchorfilest10x0__clock_8h.html</anchorfile>
+      <anchorfile>ast10x0__clock_8h.html</anchorfile>
       <anchor>a037d8cf6fe0039675c6d0b3ace4421d9</anchor>
       <arglist></arglist>
     </member>
@@ -165004,7 +164997,7 @@
       <type>#define</type>
       <name>ESP32_RTC_SLOW_CLK_SRC_RC_FAST_D256</name>
       <anchorfile>esp32__clock_8h.html</anchorfile>
-      <anchor>aaec50946dbdadaabaf2199e795a389634e</anchor>
+      <anchor>aaec50946dbdaabaf2199e795a389634e</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -171140,7 +171133,7 @@
     <member kind="define">
       <type>#define</type>
       <name>GD32_CLOCK_USBFS</name>
-    <anchorfile>gd32f403-clocks_8h.html</anchorfile>
+      <anchorfile>gd32f403-clocks_8h.html</anchorfile>
       <anchor>ae11c1f5ccf256d32377eb9a6f07026f2</anchor>
       <arglist></arglist>
     </member>
@@ -174543,7 +174536,7 @@
     <member kind="define">
       <type>#define</type>
       <name>IFX_PATH_PSOC4_PUMP_GND</name>
-      <anchorfile>ifx__clock__source__pspsoc4xx_8h.html</anchorfile>
+      <anchorfile>ifx__clock__source__psoc4xx_8h.html</anchorfile>
       <anchor>ab22636fa0990e9d297d1e2b03e3ecb27</anchor>
       <arglist></arglist>
     </member>
@@ -177049,7 +177042,7 @@
       <type>#define</type>
       <name>IMX_CCM_LPUART7_CLK</name>
       <anchorfile>imx__ccm_8h.html</anchorfile>
-      <anchor>a4f2f07925d50b73cdc218d1f99ced8</anchor>
+      <anchor>a4f2f07925d50b73cdc218d1f99cedf98</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -178816,7 +178809,7 @@
       <type>#define</type>
       <name>CLOCK_MCHP_GCLKGEN_ID_GEN0</name>
       <anchorfile>mchp__pic32cm__jh__clock_8h.html</anchorfile>
-      <anchor>adc7c730b78bbb79a2de524288fb8f2a90f</anchor>
+      <anchor>adc730b78bbb79a2de524288fb8f2a90f</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -190168,7 +190161,7 @@
       <type>#define</type>
       <name>NUMAKER_CLK_CLKSEL0_HCLKSEL_Pos</name>
       <anchorfile>numaker__m46x__clock_8h.html</anchorfile>
-      <anchor>a222c77f1b55f0230c37bd5335616ec</anchor>
+      <anchor>a222c77f1b55f0230c37bd5335616e31c</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -191960,7 +191953,7 @@
       <type>#define</type>
       <name>NUMAKER_CLK_CLKSEL3_SC1SEL_HIRC</name>
       <anchorfile>numaker__m46x__clock_8h.html</anchorfile>
-      <anchor>a40d22aade311a018b9f95336cb0baaa6<6</anchor>
+      <anchor>a40d22aade311a018b9f95336cb0baaa6</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -194569,7 +194562,7 @@
       <type>#define</type>
       <name>NUMAKER_CLK_SDHSEL_SDH0SEL_APLL1_DIV2</name>
       <anchorfile>numaker__m55m1x__clock_8h.html</anchorfile>
-      <anchor>a52b72adee38d2bd8cb75702d5b15e8</anchor>
+      <anchor>a52b72adee38d2bd8cb75702d5b15e768</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -196588,7 +196581,7 @@
       <anchor>a828d0bf788e94877cc72093529d965f1</anchor>
       <arglist></arglist>
     </member>
-      <member kind="define">
+    <member kind="define">
       <type>#define</type>
       <name>NUMAKER_PMC_NPD1</name>
       <anchorfile>numaker__m55m1x__clock_8h.html</anchorfile>
@@ -197531,7 +197524,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>N_S32_ADC0_CLK</name>
+      <name>NXP_S32_ADC0_CLK</name>
       <anchorfile>nxp__s32k146__clock_8h.html</anchorfile>
       <anchor>a89fe6bb1365a3895449da72ccd517223</anchor>
       <arglist></arglist>
@@ -203462,7 +203455,7 @@
       <name>NXP_S32_P4_PSI5_189K_CLK</name>
       <anchorfile>nxp__s32z2__clock_8h.html</anchorfile>
       <anchor>ad48ea0e82a482982976fcc0751613e70</anchor>
-      <arglist></ararglist>
+      <arglist></arglist>
     </member>
     <member kind="define">
       <type>#define</type>
@@ -203818,7 +203811,7 @@
       <type>#define</type>
       <name>NXP_S32_RTU1_REG_INTF_CLK</name>
       <anchorfile>nxp__s32z2__clock_8h.html</anchorfile>
-      <anchor>adec5a3a5f480d4932f0a9de9d2e570</anchor>
+      <anchor>adec5a3a5f480d49b032f0a9de9d2e570</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -205780,7 +205773,7 @@
     <member kind="define">
       <type>#define</type>
       <name>RZ_CLOCK_SD2CLK</name>
-      <anchorfile>renesas__rzg__clock_8h.html</a/anchorfile>
+      <anchorfile>renesas__rzg__clock_8h.html</anchorfile>
       <anchor>a9b9efa69cb954f3bd2e590974f2f5b68</anchor>
       <arglist></arglist>
     </member>
@@ -206248,7 +206241,7 @@
       <type>#define</type>
       <name>RZ_CLOCK_PCLKSCI2</name>
       <anchorfile>renesas__rztn__clock_8h.html</anchorfile>
-      <anchor>a5c6230ef0616f4836b8555c686e82e</anchor>
+      <anchor>a5c6230ef0616f4836b8555c686e89b2e</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -222799,7 +222792,7 @@
     <member kind="define">
       <type>#define</type>
       <name>UART5_SEL</name>
-      <anchorfile>stm32u3__clock_8h.html</ananchorfile>
+      <anchorfile>stm32u3__clock_8h.html</anchorfile>
       <anchor>a136c2c36c89ebdf2c5b97686bbce0209</anchor>
       <arglist>(val)</arglist>
     </member>
@@ -260372,7 +260365,7 @@
       <type>#define</type>
       <name>RA_ELC_EVENT_GPT5_CAPTURE_COMPARE_A</name>
       <anchorfile>ra2a1-elc_8h.html</anchorfile>
-      <anchor>adc4aceff99f296b06938254f9dcc1f2f</ancr>
+      <anchor>adc4aceff99f296b06938254f9dcc1f2f</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -260498,7 +260491,7 @@
       <type>#define</type>
       <name>RA_ELC_EVENT_SCI0_RXI_OR_ERI</name>
       <anchorfile>ra2a1-elc_8h.html</anchorfile>
-      <anchor>ad52a4c7660a4e609976f7045305f8caca7</anchor>
+      <anchor>ad52a4c7660a4e609976f7045305f8ca7</anchor>
       <arglist></arglist>
     </member>
     <member kind="define">
@@ -264579,7 +264572,7 @@
       <arglist></arglist>
     </member>
     <member kind="define">
-      <te>#define</type>
+      <type>#define</type>
       <name>RA_ELC_EVENT_AGT2_INT</name>
       <anchorfile>ra4e1-elc_8h.html</anchorfile>
       <anchor>aace60e1ca05855c0838298c51510943d</anchor>
@@ -265043,7 +265036,7 @@
     <member kind="define">
       <type>#define</type>
       <name>RA_ELC_EVENT_GPT4_PC</name>
-      <anchchorfile>ra4e1-elc_8h.html</anchorfile>
+      <anchorfile>ra4e1-elc_8h.html</anchorfile>
       <anchor>af3ae1988661f1d68bd7cd5e36fb387f6</anchor>
       <arglist></arglist>
     </member>
@@ -267294,7 +267287,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>RA_ELC_EVENT_GPT0OMPARE_C</name>
+      <name>RA_ELC_EVENT_GPT0_COMPARE_C</name>
       <anchorfile>ra4e2-elc_8h.html</anchorfile>
       <anchor>a6d7c9090c21a8a0c497356050d649ec6</anchor>
       <arglist></arglist>
@@ -268328,7 +268321,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>RA_ELC_EVENT_AGT0_COMPMPARE_A</name>
+      <name>RA_ELC_EVENT_AGT0_COMPARE_A</name>
       <anchorfile>ra4l1-elc_8h.html</anchorfile>
       <anchor>a015e6f8aed4b467f4554e6887b4d9ec9</anchor>
       <arglist></arglist>
@@ -532821,7 +532814,7 @@
     </member>
     <member kind="function">
       <type>void</type>
-      <name>tp_call_phase_dis_cb</name>
+      <name>gptp_call_phase_dis_cb</name>
       <anchorfile>group__gptp.html</anchorfile>
       <anchor>ga29bf157d06a5ec5bb5a2a8a0e986709d</anchor>
       <arglist>(void)</arglist>
@@ -541937,7 +541930,7 @@
       <name>net_context_accept</name>
       <anchorfile>group__net__context.html</anchorfile>
       <anchor>ga1b056999d9ab8f2d3b3c0f4788f36cdd</anchor>
-      <arglist>(struct net_context *context, net_tcp_accept_cb_t cb, k_timeout_t timeout, void *user_d_data)</arglist>
+      <arglist>(struct net_context *context, net_tcp_accept_cb_t cb, k_timeout_t timeout, void *user_data)</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -542069,7 +542062,7 @@
     <includes id="hostname_8h" name="hostname.h" local="no" import="no" module="no" objc="no">zephyr/net/hostname.h</includes>
     <class kind="struct">net_event_ipv6_addr</class>
     <class kind="struct">net_event_ipv6_nbr</class>
-    <class kind="struct">net_event_ipv6_rte</class>
+    <class kind="struct">net_event_ipv6_route</class>
     <class kind="struct">net_event_ipv6_prefix</class>
     <class kind="struct">net_event_l4_hostname</class>
     <class kind="struct">net_event_ipv6_pe_filter</class>
@@ -569576,24 +569569,24 @@
       <arglist>(name, num_bits)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static _Bool</type>
+      <type>static bool</type>
       <name>atomic_test_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga153c7d3a124e95ddf29e6f65bd124e44</anchor>
+      <anchor>ga190ddc108f45e7649689753c08658eae</anchor>
       <arglist>(const atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static _Bool</type>
+      <type>static bool</type>
       <name>atomic_test_and_clear_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga4878e529d511f7e11db63fa5728bd352</anchor>
+      <anchor>ga53159437721084da0ec8ee70ec212472</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static _Bool</type>
+      <type>static bool</type>
       <name>atomic_test_and_set_bit</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga042174774d12e52519be91ee6aeaf2ec</anchor>
+      <anchor>ga7ff45e13aa5f8be5d7a550e49f5c720b</anchor>
       <arglist>(atomic_t *target, int bit)</arglist>
     </member>
     <member kind="function" static="yes">
@@ -569614,21 +569607,21 @@
       <type>static void</type>
       <name>atomic_set_bit_to</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>ga694d6953cc75e92a4d8e387256c0a2ed</anchor>
-      <arglist>(atomic_t *target, int bit, _Bool val)</arglist>
+      <anchor>gad749f16ca51ffc26e7303988de1b8dbf</anchor>
+      <arglist>(atomic_t *target, int bit, bool val)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>atomic_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gaef275bd78e093e5b5177ef725d0f570a</anchor>
+      <anchor>gab879da5aa1ffcc317adc664c016586f7</anchor>
       <arglist>(atomic_t *target, atomic_val_t old_value, atomic_val_t new_value)</arglist>
     </member>
     <member kind="function">
-      <type>_Bool</type>
+      <type>bool</type>
       <name>atomic_ptr_cas</name>
       <anchorfile>group__atomic__apis.html</anchorfile>
-      <anchor>gac83bb88616b79ffcfff140377bea983d</anchor>
+      <anchor>ga98f03db5ef2b36ff3412506a7f6d9558</anchor>
       <arglist>(atomic_ptr_t *target, atomic_ptr_val_t old_value, atomic_ptr_val_t new_value)</arglist>
     </member>
     <member kind="function">
@@ -610993,7 +610986,7 @@
     </member>
     <member kind="function">
       <type>psa_status_t</type>
-      <name>psa_get</name>
+      <name>psa_its_get</name>
       <anchorfile>internal__trusted__storage_8h.html</anchorfile>
       <anchor>a387d450b2a21673fba6c56e66c74b5f7</anchor>
       <arglist>(psa_storage_uid_t uid, size_t data_offset, size_t data_size, void *p_data, size_t *p_data_length)</arglist>
@@ -613216,7 +613209,7 @@
     </member>
     <member kind="define">
       <type>#define</type>
-      <name>DECLARE_FUNC_VOID_OID_N</name>
+      <name>DECLARE_FUNC_VOID_N</name>
       <anchorfile>fff_8h.html</anchorfile>
       <anchor>a748f971c722172983ee913eddcd314be</anchor>
       <arglist>(N,...)</arglist>
@@ -620572,7 +620565,7 @@
       <name>list_player_app_setting_vals</name>
       <anchorfile>structbt__avrcp__tg__cb.html</anchorfile>
       <anchor>acd0d716aa960230b3e8f7c5c0bdb9b19</anchor>
-      <arglist>)(struct bt_avrcp_tg *tg, uint8_t tid, uint8_t attr_iarglist>
+      <arglist>)(struct bt_avrcp_tg *tg, uint8_t tid, uint8_t attr_id)</arglist>
     </member>
     <member kind="variable">
       <type>void(*</type>
@@ -621043,8 +621036,8 @@
       <type>uint8_t</type>
       <name>broadcast_code</name>
       <anchorfile>structbt__bap__broadcast__source__param.html</anchorfile>
-      <anchor>a4fa06bcfe0f01d093dc855ede503e6c7</anchor>
-      <arglist>[0x10]</arglist>
+      <anchor>a6a05b6448f55cf5f52f90e44d83146dc</anchor>
+      <arglist>[BT_ISO_BROADCAST_CODE_SIZE]</arglist>
     </member>
     <member kind="variable">
       <type>uint8_t</type>
@@ -621415,8 +621408,8 @@
       <type>void(*</type>
       <name>broadcast_code</name>
       <anchorfile>structbt__bap__scan__delegator__cb.html</anchorfile>
-      <anchor>a92da6e5c59d7944cc6e910425337de80</anchor>
-      <arglist>)(struct bt_conn *conn, const struct bt_bap_scan_delegator_recv_state *recv_state, const uint8_t broadcast_code[0x10])</arglist>
+      <anchor>a78d011c817e60725a0ef14c68bd655cd</anchor>
+      <arglist>)(struct bt_conn *conn, const struct bt_bap_scan_delegator_recv_state *recv_state, const uint8_t broadcast_code[BT_ISO_BROADCAST_CODE_SIZE])</arglist>
     </member>
     <member kind="variable">
       <type>int(*</type>
@@ -621542,8 +621535,8 @@
       <type>uint8_t</type>
       <name>bad_code</name>
       <anchorfile>structbt__bap__scan__delegator__recv__state.html</anchorfile>
-      <anchor>acc044fafc882b449ee6fcd0c6c995b36</anchor>
-      <arglist>[0x10]</arglist>
+      <anchor>a1c268bb7b340c874935f186c0ba2a253</anchor>
+      <arglist>[BT_ISO_BROADCAST_CODE_SIZE]</arglist>
     </member>
     <member kind="variable">
       <type>uint8_t</type>
@@ -725763,8 +725756,8 @@
       <type>int</type>
       <name>bt_bap_broadcast_sink_sync</name>
       <anchorfile>group__bt__bap__broadcast__sink.html</anchorfile>
-      <anchor>gaaf18a6f7d2897f85b8012c1fa0513c09</anchor>
-      <arglist>(struct bt_bap_broadcast_sink *sink, uint32_t indexes_bitfield, struct bt_bap_stream *streams[], const uint8_t broadcast_code[0x10])</arglist>
+      <anchor>gacadebb5ce8aab5f5b8f1ff7e0fa57805</anchor>
+      <arglist>(struct bt_bap_broadcast_sink *sink, uint32_t indexes_bitfield, struct bt_bap_stream *streams[], const uint8_t broadcast_code[BT_ISO_BROADCAST_CODE_SIZE])</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -732292,8 +732285,8 @@
       <type>int</type>
       <name>bt_bap_broadcast_assistant_set_broadcast_code</name>
       <anchorfile>group__bt__bap.html</anchorfile>
-      <anchor>gabfbe52e8d1daa9411fb43781a199cac4</anchor>
-      <arglist>(struct bt_conn *conn, uint8_t src_id, const uint8_t broadcast_code[0x10])</arglist>
+      <anchor>gabcec07689c13a996bcb9d2d417347dbb</anchor>
+      <arglist>(struct bt_conn *conn, uint8_t src_id, const uint8_t broadcast_code[BT_ISO_BROADCAST_CODE_SIZE])</arglist>
     </member>
     <member kind="function">
       <type>int</type>
@@ -879837,8 +879830,8 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-
-</tagfile>
-inpage</docanchor>
+nner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
+</tagfile>
+d>
 </tagfile>
