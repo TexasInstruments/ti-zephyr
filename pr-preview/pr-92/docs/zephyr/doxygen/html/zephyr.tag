@@ -645632,8 +645632,8 @@
       <type>uint8_t</type>
       <name>missing</name>
       <anchorfile>structbt__mesh__blob__target__pull.html</anchorfile>
-      <anchor>af6343d963c94e89420f391644044bc22</anchor>
-      <arglist>[DIV_ROUND_UP(0, 8)]</arglist>
+      <anchor>a19fc9a8a0b5202887e7fd73028805774</anchor>
+      <arglist>[DIV_ROUND_UP(CONFIG_BT_MESH_BLOB_CHUNK_COUNT_MAX, 8)]</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -879837,6 +879837,5 @@
     <docanchor file="index.html" title="Introduction">md__2home_2runner_2work_2ti-zephyr_2ti-zephyr_2zephyr_2doc_2__doxygen_2mainpage</docanchor>
   </compound>
 </tagfile>
-doc_2__doxygen_2mainpage</docanchor>
-  </compound>
+und>
 </tagfile>

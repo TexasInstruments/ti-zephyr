@@ -1,4 +1,4 @@
-.. Copyright (c) 2026 Texas Instruments Incorporated
+.. SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
 .. SPDX-License-Identifier: Apache-2.0
 
 .. _ti-zephyr-sample-esl-ap-cli:
@@ -69,8 +69,9 @@ Requirements
 Building and Running
 ********************
 
-Build the sample for one of ``lp_em_cc2745r10_q1/cc2745r10_q1``,
-``lp_em_cc2745r10_q1/cc2755r10``, ``lp_em_cc2755p10`` or ``lp_em_cc2755p20``:
+Build the sample for one of ``lp_em_cc2341r10``,
+``lp_em_cc2745r10_q1/cc2745r10_q1``, ``lp_em_cc2745r10_q1/cc2755r10``,
+``lp_em_cc2755p10`` or ``lp_em_cc2755p20``:
 
 .. code-block:: console
 
