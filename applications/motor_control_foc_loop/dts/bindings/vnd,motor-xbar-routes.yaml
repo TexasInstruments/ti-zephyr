@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
+# SPDX-License-Identifier: LicenseRef-TI-TFL
+
+description: |
+  Application-local consumer node that carries the XBAR routing needed by the
+  motor-control FOC loop (fault inputs -> PWM trip zones).
+
+  NOTE-MT: this binding exists only because "zephyr,user" has no binding, so a
+  "mux-states" property cannot be placed on it (the dts parser would not know
+  the property is a phandle-array). The MCPWM driver does not consume
+  mux-states itself, so the application walks the entries once at boot and
+  calls mux_state_apply() for each (see main.c, motor_apply_xbar_routes()).
+  If the MCPWM driver later learns to apply XBAR routes on its own, this
+  binding and the "mtr1_xbar_routes" node in the overlay can be deleted.
+
+compatible: "vnd,motor-xbar-routes"
+
+include: [base.yaml, mux-consumer.yaml]
