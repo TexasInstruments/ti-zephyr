@@ -24,6 +24,16 @@ concurrency:
 
 jobs:
   check_compliance:
+    # Skipped only for the weekly promotion's own push to main: the App
+    # Zephyr-CICD-Promotion pushing a "ci: pin zephyr to" commit that
+    # changes west.yml alone. The rest of that push was checked on next.
+    if: >-
+      github.event_name != 'push' || github.ref_name != 'main' ||
+      github.event.sender.login != 'zephyr-cicd-promotion[bot]' ||
+      !startsWith(github.event.head_commit.message, 'ci: pin zephyr to ') ||
+      join(github.event.head_commit.modified, ',') != 'west.yml' ||
+      join(github.event.head_commit.added, ',') != '' ||
+      join(github.event.head_commit.removed, ',') != ''
     runs-on: ubuntu-24.04
     name: Run compliance checks on patch series
     steps:
