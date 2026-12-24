@@ -37,6 +37,10 @@ Supported Boards
      - CC2340R5MODA (module)
      - Arm Cortex-M0+ @ 48 MHz
      - `CC2340R5 <https://www.ti.com/product/CC2340R5>`_
+   * - ``lp_em_cc2341r10``
+     - CC2341R10
+     - Arm Cortex-M0+ @ 48 MHz
+     - `CC2340R5 <https://www.ti.com/product/CC2340R5>`_
 
 Board Documentation
 *******************
@@ -64,6 +68,9 @@ opens the matching section of that page.
    * - ``lp_em_cc2340r5moda``
      - :ws-doc:`CC2340R5MODA LaunchPad <zephyr/boards/ti/lp_em_cc2340r5moda/doc/index.html>`
      - :ws-doc:`Supported features <zephyr/boards/ti/lp_em_cc2340r5moda/doc/index.html#supported-features>`
+   * - ``lp_em_cc2341r10``
+     - :ws-doc:`CC2341R10 LaunchPad <zephyr/boards/ti/lp_em_cc2341r10/doc/index.html>`
+     - :ws-doc:`Supported features <zephyr/boards/ti/lp_em_cc2341r10/doc/index.html#supported-features>`
 
 Resources
 *********
