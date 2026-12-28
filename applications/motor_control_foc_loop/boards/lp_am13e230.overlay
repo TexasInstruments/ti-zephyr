@@ -1,0 +1,240 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
+ * SPDX-License-Identifier: LicenseRef-TI-TFL
+ */
+
+#include <zephyr/dt-bindings/gpio/gpio.h>
+#include <zephyr/dt-bindings/mux/ti_am13e2_xbar_in.h>
+#include <zephyr/dt-bindings/mux/ti_am13e2_xbar_pwm.h>
+
+/*
+ * NOTE-MT: replaces what SysConfig (ti_sdk_dl_config.[ch]) generated in the SDK solution.
+ * Every SysConfig-generated "MTR1_*" symbol is replaced by a node/alias below.
+ */
+
+/ {
+	aliases {
+		mtr1-pwm = &mcpwm4;
+	};
+
+	/* NOTE-MT: merged with the board's own zephyr,user (dac, dac-channel-id, dac-resolution).
+	 * zephyr,user has no binding, so only "*-gpios" phandle properties are usable here. These give
+	 * the C code a runtime handle (port/pin/polarity) only; the pad itself is set up by the
+	 * gpio-hog nodes further down. */
+	zephyr,user {
+		gate-enable-gpios = <&gpioa 3 GPIO_ACTIVE_HIGH>;   /* DRV8323 ENABLE, SysConfig GATE_EN  */
+		gate-cal-gpios    = <&gpiob 11 GPIO_ACTIVE_HIGH>;  /* DRV8323 CAL,    SysConfig GATE_CAL */
+		isr-timing-gpios  = <&gpioa 23 GPIO_ACTIVE_HIGH>;  /* scope pin,      SysConfig ISR_TIMING */
+	};
+
+	/* NOTE-MT: consumer node for the XBAR routes (see dts/bindings/vnd,motor-xbar-routes.yaml).
+	 * main.c applies each entry once at boot with mux_state_apply(). */
+	mtr1_xbar_routes: mtr1-xbar-routes {
+		compatible = "vnd,motor-xbar-routes";
+		status = "okay";
+		mux-states =
+			/* INPUTXBAR2 <- GPIO36 (PB4, DRV8323 nFAULT), raw pad signal */
+			<&xbar1 1 AM13E2_XBAR_IN_STATE(36, 1)>,
+			/* TRIP2 (TZ2 / OST2, gate-driver fault) <- INPUTXBAR2 */
+			<&xbar_pwm AM13E2_XBAR_PWM_INPUTXBAR2(1) 1>,
+			/* TRIP3 (TZ3 / OST3, over-current) <- CMPSS0/1/2 CTRIPH */
+			<&xbar_pwm AM13E2_XBAR_PWM_CMPSS0_CTRIPH(2) 1>,
+			<&xbar_pwm AM13E2_XBAR_PWM_CMPSS1_CTRIPH(2) 1>,
+			<&xbar_pwm AM13E2_XBAR_PWM_CMPSS2_CTRIPH(2) 1>;
+		/* TODO-MT: (1) The SDK also inverts the CMPSS->TRIP3 path (DL_XBAR PWM invert). The xbar-pwm
+		 * driver has no invert control; either add one, or set ti,invert-output on the comparators
+		 * (done below) and verify the resulting polarity against the SDK.
+		 * (2) TRIP1 (TZ1 / OST1, "motor stop") is fed in the SDK by INPUTXBAR1 driven to a constant
+		 * LOW (DL_XBAR_DRIVE_LOW) so software can later flip it. The xbar-in driver rejects pin >= 128,
+		 * so constant HIGH/LOW (0xFE/0xFF in the SDK) cannot be programmed. Needs a driver API that
+		 * can drive an INPUTXBAR channel to a constant level at run time. Not routed here.
+		 * (3) CMPSS0/1/2 CTRIPOUTH -> OUTPUTXBAR5 -> PA11 -> ECAP1 (IPD pulse timing) is not routed:
+		 * there is no ECAP driver/DT node. */
+	};
+};
+
+&pinctrl {
+	status = "okay";
+};
+
+&xbar1 {
+	status = "okay";
+};
+
+&xbar_pwm {
+	status = "okay";
+};
+
+/*
+ * NOTE-MT: pad configuration formerly done by SYSCFG_DL_init(). The DRV8323 enable/cal pads are
+ * hogged because HAL_enableDRV8323() runs before HAL_DRV8323_Init() in the application start-up
+ * order, so the pad must already be an output when the first HAL_setGPIO*() call is made.
+ * Requires CONFIG_GPIO_HOGS=y.
+ */
+&gpioa {
+	gate_en_hog: gate-en-hog {
+		gpio-hog;
+		gpios = <3 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+		output-high;
+		line-name = "GATE_EN";
+	};
+
+	isr_timing_hog: isr-timing-hog {
+		gpio-hog;
+		gpios = <23 GPIO_ACTIVE_HIGH>;
+		output-low;
+		line-name = "ISR_TIMING";
+	};
+};
+
+&gpiob {
+	gate_cal_hog: gate-cal-hog {
+		gpio-hog;
+		gpios = <11 GPIO_ACTIVE_HIGH>;
+		output-low;
+		line-name = "GATE_CAL";
+	};
+
+	gate_mode_hog: gate-mode-hog {
+		gpio-hog;
+		gpios = <7 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
+		output-low;
+		line-name = "GATE_MODE";
+	};
+
+	gate_gain_hog: gate-gain-hog {
+		gpio-hog;
+		gpios = <12 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "GATE_GAIN";
+	};
+
+	fault_output_hog: fault-output-hog {
+		gpio-hog;
+		gpios = <6 GPIO_ACTIVE_HIGH>;
+		output-low;
+		line-name = "FAULT_OUTPUT";
+	};
+
+	/* NOTE-MT: PB4 (nFAULT) is also routed to INPUTXBAR2 through xbar1 with the "raw" pad
+	 * selection, so it is configured as a plain GPIO input here and no extra pinctrl is applied.
+	 * If the xbar driver turns out to need a pinctrl state on the pad, remove this hog. */
+	nfault_hog: nfault-hog {
+		gpio-hog;
+		gpios = <4 GPIO_ACTIVE_HIGH>;
+		input;
+		line-name = "nFAULT";
+	};
+};
+
+/*
+ * Motor 1 PWM: MCPWM4 channels 1/2/3 A+B -> DRV8323RH INHx/INLx.
+ * Values come from the SysConfig MCPWM4 instance of the SDK solution.
+ */
+&mcpwm4 {
+	pinctrl-0 = <&mcpwm4_1a_pb3 &mcpwm4_1b_pa7
+		     &mcpwm4_2a_pb1 &mcpwm4_2b_pa2
+		     &mcpwm4_3a_pb2 &mcpwm4_3b_pa25>;
+	pinctrl-names = "default";
+
+	symmetric;
+	ti,deadband-mode = "ahc";
+	ti,deadband-red = <20>;
+	ti,deadband-fed = <10>;
+
+	/* One-shot trips: OST1 motor stop, OST2 gate-driver fault, OST3 over-current. */
+	ti,tz-ost-mask = <0x7>;
+	ti,tz-action-a = "high-z";
+	ti,tz-action-b = "low";
+
+	/* TODO-MT: the SDK also configures, per MCPWM4 instance, the ADC start-of-conversion (SOCA)
+	 * on TBCTR_U_CMPC (event source = counter up-compare C) with a pulse every 1 event, and a
+	 * CMPCS compare value that HAL_setOffsetTrigger() rewrites at run time (shadow-only fast
+	 * path). The MCPWM binding has no properties for SOC generation; needs ti,soc-* properties
+	 * plus a run-time "set SOC compare" API. Until then the ADC cannot be triggered by PWM. */
+
+	status = "okay";
+};
+
+/*
+ * NOTE-MT: over-current comparators, one per phase (SysConfig: U=CMPSS2/PA30, V=CMPSS1/PA27,
+ * W=CMPSS0/PA17). Only the HIGH comparator is used. The comparator driver is enabled; the
+ * positive input is selected in the analog subsystem and has no pinctrl binding yet.
+ *
+ * TODO-MT: no public AM13 API for (a) writing the high DAC at run time (needed by
+ * HAL_Set_PhHighCompVal), (b) clearing the filter latch (HAL_clear_CMPHigh_FaultStatus),
+ * (c) reading the filtered status. See hal.h for the stubs.
+ *
+ * ti,filter-clock-divider: the SDK's samplePrescale=1 is the raw register value; this driver
+ * writes (divider - 1), so the equivalent here is 2. Verify against the TRM.
+ */
+&cmpss0 {
+	status = "okay";
+};
+
+&cmpss1 {
+	status = "okay";
+};
+
+&cmpss2 {
+	status = "okay";
+};
+
+&cmpss0_h {
+	ti,negative-input = "dac";
+	ti,reference-level = <1800>;
+	ti,invert-output;
+	ti,ctrip-source = "filter";
+	ti,filter-samples = <8>;
+	ti,filter-threshold = <8>;
+	ti,filter-clock-divider = <2>;
+	ti,async-path;
+	ti,latch-clear-on-sync;
+	ti,pwm-sync-source = <4>;
+	status = "okay";
+};
+
+&cmpss1_h {
+	ti,negative-input = "dac";
+	ti,reference-level = <1800>;
+	ti,invert-output;
+	ti,ctrip-source = "filter";
+	ti,filter-samples = <8>;
+	ti,filter-threshold = <8>;
+	ti,filter-clock-divider = <2>;
+	ti,async-path;
+	ti,latch-clear-on-sync;
+	ti,pwm-sync-source = <4>;
+	status = "okay";
+};
+
+&cmpss2_h {
+	ti,negative-input = "dac";
+	ti,reference-level = <1800>;
+	ti,invert-output;
+	ti,ctrip-source = "filter";
+	ti,filter-samples = <8>;
+	ti,filter-threshold = <8>;
+	ti,filter-clock-divider = <2>;
+	ti,async-path;
+	ti,latch-clear-on-sync;
+	ti,pwm-sync-source = <4>;
+	status = "okay";
+};
+
+/*
+ * NOTE-MT: ADC placeholders, intentionally NOT enabled.
+ * Enabling adc0 makes the hsadc driver install its own ISR on IRQ 8, which would collide with
+ * the application's motor1CtrlISR (the FOC loop runs from the ADC0 INT1 interrupt at priority 0).
+ * SysConfig mapping (all sequences SEQ1, triggered by PWM4 SOCA, sample window 19, prescale /2.5):
+ *   adc0: SOC0 IW PA17, SOC1 VU PA16, INT1 continuous
+ *   adc1: SOC0 IV PA27, SOC1 VV PA18
+ *   adc2: SOC0 IU PA30, SOC1 VW PA28, SOC2 VDC PA26
+ * TODO-MT: needs either an ADC driver hook for "call this function on INT1 from ISR context",
+ * or a decision that the app owns the ISR and the driver only does init.
+ *
+ * NOTE-MT: UART for MotorVision (PA0 TX at 7,812,500 baud, RX IRQ on FIFO-not-empty) clashes
+ * with the board console (unicomm4 on PA0/PA1 at 115200). Not configured here.
+ *
+ * TODO-MT: ECAP1 (IPD pulse capture, input OUTPUTXBAR5 on PA11) has no DT node or driver.
+ */
