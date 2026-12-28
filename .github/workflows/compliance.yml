@@ -23,17 +23,53 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  promotion_check:
+    # The weekly promotion's own push to main (the variable
+    # PROMOTION_TI_ZEPHYR_MAIN_BRANCH, if set): the App Zephyr-CICD-Promotion
+    # pushing a "ci: pin zephyr to" commit that changes west.yml alone, on top
+    # of a commit of next, where the rest of that push was checked. Workflows
+    # do not get the changed files in the push event, so git reads them.
+    runs-on: ubuntu-24.04
+    name: Find the weekly promotion commit
+    outputs:
+      skip: ${{ steps.pin.outputs.skip }}
+    steps:
+    - name: Checkout the code
+      id: checkout
+      if: >-
+        github.event_name == 'push' &&
+        github.ref_name == (vars.PROMOTION_TI_ZEPHYR_MAIN_BRANCH || 'main') &&
+        github.event.sender.login == 'zephyr-cicd-promotion[bot]' &&
+        startsWith(github.event.head_commit.message, 'ci: pin zephyr to ')
+      uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      with:
+        ref: ${{ github.sha }}
+        fetch-depth: 0
+        persist-credentials: false
+
+    - name: Check the promotion commit
+      id: pin
+      if: steps.checkout.outcome == 'success'
+      env:
+        NEXT_BRANCH: ${{ vars.PROMOTION_TI_ZEPHYR_NEXT_BRANCH || 'next' }}
+      run: |
+        skip=false
+        if ! git rev-parse -q --verify "HEAD~1^{commit}" > /dev/null; then
+          echo "The promotion commit has no parent: compliance runs"
+        elif [ "$(git diff --no-renames --name-status HEAD~1 HEAD)" != $'M\twest.yml' ]; then
+          echo "The promotion commit changes more than west.yml: compliance runs"
+        elif ! git merge-base --is-ancestor HEAD~1 "origin/${NEXT_BRANCH}" 2> /dev/null; then
+          echo "The commit under the promotion commit is not on ${NEXT_BRANCH}: compliance runs"
+        else
+          skip=true
+          echo "::notice ::Promotion commit on a commit of ${NEXT_BRANCH}: compliance not run"
+        fi
+        echo "skip=${skip}" >> "$GITHUB_OUTPUT"
+
   check_compliance:
-    # Skipped only for the weekly promotion's own push to main: the App
-    # Zephyr-CICD-Promotion pushing a "ci: pin zephyr to" commit that
-    # changes west.yml alone. The rest of that push was checked on next.
-    if: >-
-      github.event_name != 'push' || github.ref_name != 'main' ||
-      github.event.sender.login != 'zephyr-cicd-promotion[bot]' ||
-      !startsWith(github.event.head_commit.message, 'ci: pin zephyr to ') ||
-      join(github.event.head_commit.modified, ',') != 'west.yml' ||
-      join(github.event.head_commit.added, ',') != '' ||
-      join(github.event.head_commit.removed, ',') != ''
+    needs: promotion_check
+    # Runs also when promotion_check failed: only a found promotion commit skips.
+    if: ${{ !cancelled() && needs.promotion_check.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04
     name: Run compliance checks on patch series
     steps:
