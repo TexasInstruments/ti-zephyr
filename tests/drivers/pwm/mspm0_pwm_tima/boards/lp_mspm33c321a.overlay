@@ -1,0 +1,34 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Texas Instruments Incorporated
+ * SPDX-License-Identifier: LicenseRef-TI-TFL
+ *
+ * TIMA0_0 CCP0 on PA8 and its complementary output CCP0N on PA9, both through
+ * the dead band generator. Wire two jumpers to plain GPIO inputs:
+ *
+ *   PA8 (CCP0)  -> PA24
+ *   PA9 (CCP0N) -> PA25
+ */
+
+#include <zephyr/dt-bindings/pwm/pwm.h>
+
+/ {
+	zephyr,user {
+		pwms = <&pwma0_0 0 0 PWM_POLARITY_NORMAL>;
+		sense-gpios = <&gpioa 24 0>, <&gpioa 25 0>;
+	};
+};
+
+&tima0_0 {
+	status = "okay";
+};
+
+&pwma0_0 {
+	pinctrl-0 = <&tima0_0_ccp0_pa8 &tima0_0_ccp0_cmpl_pa9>;
+	pinctrl-names = "default";
+	ti,cc-index = <0>;
+	ti,pwm-mode = "EDGE_ALIGN";
+	ti,period = <1000>;
+	ti,deadband-rise = <100>;
+	ti,deadband-fall = <50>;
+	status = "okay";
+};
